@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>教學科技與 AI 每日彙整｜2026-12-11</title>
+<style>
+  :root { --ink:#1c1a17; --paper:#fffdf6; --accent:#b3261e; --gold:#e8a100; --card:#ffffff; --line:#e5ddd0; --muted:#6b6259; --use-bg:#f4efe4; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif; line-height:1.7; }
+  .wrap { max-width:860px; margin:0 auto; padding:24px 18px 60px; }
+  header.masthead { border-bottom:4px double var(--ink); padding-bottom:14px; margin-bottom:8px; text-align:center; }
+  .masthead .kicker { font-size:13px; letter-spacing:.35em; color:var(--muted); }
+  .masthead h1 { font-size:34px; margin:6px 0 2px; line-height:1.25; }
+  .masthead .date { font-size:15px; color:var(--muted); }
+  .toolbar { display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin:18px 0 6px; }
+  .toolbar input[type="search"] { flex:1 1 220px; padding:9px 12px; font-size:15px; border:1.5px solid var(--line); border-radius:8px; background:#fff; }
+  .toolbar select { padding:9px 10px; font-size:14px; border:1.5px solid var(--line); border-radius:8px; background:#fff; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin:10px 0 4px; }
+  .chip { border:1.5px solid var(--line); background:#fff; border-radius:999px; padding:5px 13px; font-size:14px; cursor:pointer; }
+  .chip.active { background:var(--ink); color:#fff; border-color:var(--ink); }
+  h2.sec { font-size:22px; border-left:6px solid var(--accent); padding-left:10px; margin:30px 0 12px; }
+  h2.sec small { font-size:13px; color:var(--muted); font-weight:normal; margin-left:8px; }
+  .top3 { display:grid; gap:12px; }
+  .card { background:var(--card); border:1.5px solid var(--line); border-radius:12px; padding:18px 20px; margin-bottom:14px; }
+  .card.top { border:2px solid var(--accent); }
+  .card .rank { display:inline-block; background:var(--accent); color:#fff; font-size:12px; border-radius:6px; padding:2px 8px; margin-bottom:6px; }
+  .card h3 { margin:4px 0 8px; font-size:19px; line-height:1.45; }
+  .card .meta { font-size:13px; color:var(--muted); margin-bottom:8px; }
+  .card .meta .cat { display:inline-block; background:#f0e9dc; border-radius:6px; padding:1px 8px; margin-right:6px; }
+  .card p { margin:8px 0; }
+  .use { background:var(--use-bg); border-left:4px solid var(--gold); border-radius:0 8px 8px 0; padding:10px 14px; margin-top:12px; font-size:15px; }
+  .use b { display:block; font-size:14px; margin-bottom:2px; }
+  .src { font-size:14px; margin-top:10px; }
+  .src a { color:#1a5fb4; word-break:break-all; }
+  .none { color:var(--muted); border:1.5px dashed var(--line); border-radius:12px; padding:14px 18px; margin-bottom:14px; background:#fff; }
+  .empty { display:none; text-align:center; color:var(--muted); padding:30px 0; }
+  footer { border-top:3px double var(--ink); margin-top:40px; padding-top:16px; }
+  footer h2 { font-size:18px; margin:0 0 8px; }
+  footer ul { padding-left:20px; }
+  footer li { margin:4px 0; }
+  footer a { color:#1a5fb4; }
+  footer .note { font-size:13px; color:var(--muted); margin-top:12px; }
+  @media (max-width:600px){ .masthead h1{font-size:26px;} .card h3{font-size:17px;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <div class="kicker">MUSE 每日晨報</div>
+    <h1>教學科技與 AI 每日彙整</h1>
+    <div class="date">2026 年 12 月 11 日（星期五）｜過去 24 小時為主，重大消息放寬到 48 小時</div>
+  </header>
+
+  <div class="toolbar">
+    <input type="search" id="q" placeholder="搜尋標題與內文…" aria-label="搜尋">
+    <select id="sort" aria-label="排序">
+      <option value="new">日期：新到舊</option>
+      <option value="old">日期：舊到新</option>
+    </select>
+  </div>
+  <div class="chips" id="chips"></div>
+
+  <section id="top3">
+    <h2 class="sec">今日最值得看的 3 則</h2>
+    <div class="top3" id="top3list"></div>
+  </section>
+
+  <div id="sections"></div>
+  <div class="empty" id="empty">找不到符合的內容，換個關鍵字或分類試試。</div>
+
+  <footer>
+    <h2>往期列表</h2>
+    <ul>
+      <li><a href="archive/2026-12-11.html">2026-12-11（本期）</a></li>
+      <li>2026-12-10：測試期，尚未正式上架，待確認後再決定是否保留。</li>
+    </ul>
+    <p class="note">資料來源皆為各平台官方公告或可信報導，摘要為繁體中文編譯，原始連結附於每則下方。沒有消息的平台如實標示「今日無重大更新」，不硬湊。</p>
+  </footer>
+</div>
+
+<script>
+const ITEMS = [
+{rank:0,top:true,cat:"AI 教學應用與 Agent",platform:"Google",date:"2026-12-09",title:"Gemini Agent 與 Minis 進駐 Google Workspace：給目標就幫你跨 App 跑完多步驟工作",summary:"Google 把 Gemini Agent 直接嵌進 Workspace，給一個目標就能跨 Gmail、Docs、Sheets、Slides、Drive、Chat 完成多步驟工作，還能排程、關上筆電繼續跑。新推出的 Minis 是專門化小代理，分個人版和團隊版，團隊版甚至有自己的信箱、雲端硬碟和行事曆。先開放 Business Standard／Plus 自助訂戶，教育版帳號這波還不在名單內。",use:"學校行政先受惠，老師可以請 Agent 幫忙整理家長來信、把名單彙整成班級通訊錄、排定段考監考表這類跨檔案雜事，省下來的時間回來備課。但要注意這波不含 Google Workspace for Education，學校帳號暫時用不到，先用個人帳號體驗流程就好；讓 Minis 碰學生個資前一定要先看學校的 AI 使用規定，約 10 分鐘設定、每次任務檢查一次產出。",url:"https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"},
+{rank:1,top:true,cat:"AI 新功能",platform:"Google",date:"2026-12-08",title:"Nano Banana 3 正式推出：從生圖變成精修編輯器",summary:"Google DeepMind 推出 Nano Banana 3，重點不再是畫得更漂亮，而是能精準修圖：點一下、圈選或用文字就能單獨改一個物件、把平面圖拆成背景／物件／文字圖層、輸出透明底 PNG、按色碼換色、按字體改字，還能放大到 8K。同步登上 Gemini App、Google Flow、Gemini API、Google 搜尋與 Adobe、Figma 等工具。",use:"正好是 Nano Banana 3 課程的升級版練習：同一張圖讓學生直接點選改一個物件、拆圖層、輸出透明底貼紙，不必重畫。美術、國語海報課 15–20 分鐘就能做一組班級貼紙；要注意免費額度與生成張數，先讓學生在小圖上試，確定效果再放大輸出。",url:"https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"},
+{rank:2,top:true,cat:"AI 新功能",platform:"Google",date:"2026-12-09",title:"Gemini Notebook 升級 Gemini 4：幻覺少 93%，還能一鍵關掉聯網",summary:"Gemini Notebook（舊名 NotebookLM）的對話升級到 Gemini 4 推理模型，Google 內部測試說幻覺減少 93%、引用準確率提升 21%、複雜問題快 33%。同時所有用戶都拿到一個新開關，可以把聯網搜尋完全關掉，讓回答只依據上傳的資料。要注意 Gemini 4 升級目前只給 Google AI 付費訂戶，免費版何時能用還沒說。",use:"備課時把課文、學習單、評量規準丟進 Notebook 做專屬題庫，關掉聯網開關就不怕 AI 亂補網路資料，答案只出自老師給的教材，適合國中社會、自然科做單元複習題組，約 20 分鐘建好一本筆記。提醒學生免費版目前還沒吃到 Gemini 4，回答品質跟老師示範的會有差，課堂示範時先說明。",url:"https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/"},
+{rank:3,top:false,cat:"AI 教學應用與 Agent",platform:"Google",date:"2026-12-10",title:"Gemini in Chrome 的 Skills 大升級：用對話建立技能、用到就自動套用",summary:"Gemini in Chrome 的 Skills 功能升級三點：可用對話方式建立技能，不用自己寫指令；技能可附加參考檔案，像是寫作風格指南、檢核表；Gemini 會在判斷技能符合目前網頁與任務時自動套用，不必手動呼叫。技能採開放 SKILL.md 格式、可匯入匯出，上限 100 個，今天起向桌機版 Chrome 全球推送。",use:"資訊課或國文課可以帶學生做一個「作文檢核技能」：把班級寫作規準、常用錯字表存成參考檔，之後開任何寫作網頁 Gemini 都會自動按規準提醒，約 15 分鐘設定一次、之後每次寫作都能用。注意技能會掃描提示注入內容，提醒學生不要從不明網站匯入技能檔。",url:"https://www.macrumors.com/2026/12/10/chrome-gemini-improvements/"},
+{rank:4,top:false,cat:"AI 教學應用與 Agent",platform:"Google",date:"2026-12-09",title:"Gemini Notebook 新增漫畫工具：筆記一鍵變漫畫",summary:"Gemini Notebook 同步新增 Comic 工具，可用 Nano Banana 3 把筆記或想法變成漫畫，用來說故事或解釋核心概念。官方還沒說明適用方案、推出時程、每則漫畫的格數上限或解析度。",use:"國小中高年級國語或社會課，把課文重點變成四格漫畫當作課前預習或課後複習，學生看圖就能回想情節，約 10 分鐘生成、5 分鐘全班討論。要注意漫畫格數與畫面細節還不確定，先自己試一則再帶進課堂，別直接承諾學生人人都能做。",url:"https://explainx.ai/blog/nano-banana-3-layers-transparent-backgrounds-8k-gemini-google-december-2026"},
+{rank:5,top:false,cat:"AI 新功能",platform:"Google",date:"2026-12-08",title:"Google Pics 升級 Nano Banana 3：圖層編輯＋一鍵去背",summary:"Google Workspace 官方部落格宣布 Google Pics 升級 Nano Banana 3，新增圖層式精修（物件可獨立移動、縮放、旋轉、裁切）、一鍵移除背景成透明底、物件一鍵移除／替換，以及可混搭的靈感圖庫。Rapid Release 網域 12/8 起陸續推送，Scheduled Release 從 12/15 起。",use:"美術或資訊課做班級海報、學習單插圖時，老師先示範一鍵去背＋圖層移動，學生就能自己把照片主角抽出來貼到新背景，約 15 分鐘完成一張作品。注意學校網域如果是 Scheduled Release 要等到 12/15 之後才看得到，先確認自己帳號有沒有拿到更新。",url:"https://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html"},
+{rank:6,top:false,cat:"AI 新功能",platform:"Google",date:"2026-12-10",title:"Gemini App 連結應用破 70 個：待辦、會議摘要都能在對話裡辦好",summary:"Gemini App 新增一批連結應用，總數突破 70 個，涵蓋待辦（Any.do）、會議摘要（ReadAI）、網域查詢、冥想、藥價比價等，例行雜事可以在同一個對話完成，不必切換 App。Apple Health 的健身數據整合則預告稍後推出。",use:"老師備課雜事可以少開幾個分頁：例如請 Gemini 順手把待辦記下來、把家長座談的會議錄音摘要成重點，約 5 分鐘設定一次連結。要注意連結應用會讀取第三方帳號資料，先看學校對帳號串接的規定，學生個資不要放進去。",url:"https://news.ondevice-tools.com/articles/gemini-connected-apps/"},
+{rank:7,top:false,cat:"Canva",platform:"Canva",date:"2026-12-08",title:"Canva 推出 AI 助理 Cora：一個對話完成整個設計專案",summary:"Canva 推出新一代 AI 創意助理 Cora，取代原有的 Canva AI。Cora 是單一 AI 代理，能從一句話需求出發，橫跨簡報、文件、試算表、白板、網站、社群貼文與影片，做出整套可編輯的設計，還可連接 Gmail、Slack、Zoom 取得背景資料、使用或建立 Brand Kit，複雜專案可在關閉筆電後繼續背景執行。即日起向全球 Free 與 Pro 用戶逐步開放。",use:"班級成果發表、校慶海報這類要一次生多種成品的任務，可以一句話請 Cora 生出簡報＋海報＋社群貼文的整套草稿，老師再帶學生逐頁修，約 20 分鐘生出初稿。要注意 AI 生出的文字、圖片仍要人工校對，學生作品不能直接交；Brand Kit 這類功能要看學校方案有沒有開。",url:"https://www.digitaltrends.com/computing/canvas-new-cora-ai-agent-can-create-edit-and-manage-entire-design-projects-for-you/"},
+{rank:8,top:false,cat:"Wayground",platform:"Wayground",date:"近期（官方未標示日期）",title:"Wayground：掃描紙本答案，併入同一份線上成績報告",summary:"印出題目給沒裝置或請假的學生作答，再用 Wayground for Teachers App 掃描紙本，系統自動批改，紙本與線上成績合併在同一份報告，學生會標示為 Scanned 或 Online。官方更新頁列為 New，但頁面沒有標示個別發布日期。",use:"班上有學生沒帶裝置、或段考補考用紙本時，不用再分開登記成績：考完直接掃描，紙本線上成績同一份報告就能看到，約 5 分鐘處理一班。要注意掃描辨識對手寫字跡、塗改比較敏感，批改完先抽查幾份再公布成績。",url:"https://updates.wayground.com/publications/scan-paper-answers-into-the-same-report-as-your-online-students"},
+{rank:9,top:false,cat:"Padlet",platform:"Padlet",date:"2026-12-10",title:"Padlet 提醒：padlet.org 舊網域資料 12/31 永久刪除",summary:"Padlet for Schools 的 padlet.org 網域已於 2026-10-16 停止存取，仍留在舊網域的資料將於 2026-12-31 永久刪除；學校帳號已遷移至 padlet.com，如有舊資料未遷移須在年底前聯繫客服取回。這是說明文章的更新，不是新功能，但對還在用舊網域的學校是重要提醒。",use:"這不是課堂活動，是年底前必做的檢查：老師先確認自己的班級看板都在 padlet.com 上，舊網域如果還有學生作品、學習歷程，趕快在 12/31 前備份或聯繫客服，約 10 分鐘檢查一次帳號。已經全數在 padlet.com 的老師就不用擔心。",url:"https://padlet.help/l/en/article/gbax9wyefn-padlet-for-schools"},
+{rank:10,top:false,cat:"LoiLoNote",platform:"LoiLoNote",date:"2026-12-09",title:"LoiLoNote 開設官方 note 帳號：定期分享授業實践與新功能活用法",summary:"LoiLo 於 12 月 9 日開設「ロイロノート・スクール」官方 note，定期發表全國學校的授業實践、導入事例、教育活動取材報導，以及新功能介紹與具體活用方法；目前已公開英語與國語的 AI 活用取組み、六ヶ所村立南小學校事例等文章。LoiLoNote School 在國內外導入校約 1 萬 4,000 校。",use:"備課想偷學別校做法時，直接去這個 note 帳號找同科目的實践文章，英語、國語的 AI 活用案例可以直接照著改，約 10 分鐘找一篇、照著做一節課。要注意文章是日文寫的，搭配瀏覽器翻譯看，專有名詞先對照一下再用進課堂。",url:"https://reseed.resemom.jp/article/2026/12/10/14756.html"},
+{rank:11,top:false,cat:"AI 教學應用與 Agent",platform:"AI",date:"2026-12-10",title:"台師大「AI Agent Literacy」開放課程更新到第 13 週",summary:"台師大 2026 年試點的開放課程 AI Agent Literacy，教學生指揮 AI 程式代理並檢查、修正其產出，而不是照單全收。每週 1–5 分鐘微學習影片＋瀏覽器內實作電腦＋專題作業，截至 12 月已發布第 1–13 週、54 支影片（約 169 分鐘），全英文版第 1–8 週已上線，全部開放授權。",use:"資訊課老師想帶學生認識 AI Agent，可以直接拿這套開放課程當教材：每週挑一支 1–5 分鐘影片＋瀏覽器實作，不用自己架環境，約一節課做一個主題。要注意內容是英文，國中生需要老師先翻譯重點或挑中文說明再帶；也可以當老師自己進修 Agent 的免費教材。",url:"https://github.com/bigmoumou/AI-Agent-Literacy"},
+{rank:12,top:false,cat:"教學方法",platform:"教學方法",date:"2026-12-10",title:"學生拒絕做功課時，五個維持關係又能推動學習的策略",summary:"Edutopia 刊登的教師實務分享，針對學生拒絕寫作業、拒絕參與的常見困境，提出五招：用低風險的非學科暖身開場、先接住學生的真實反應再提問、用正向語言重新框定要求、把任務切成微型步驟建立動能，以及讓拒絕參與的學生暫時擔任觀察、記錄等課堂角色，避免正面權力對抗。",use:"班上有學生卡住不動時，先別急著催交：用 2 分鐘非學科暖身開場、把任務切到「先寫一行就好」這種微型步驟，學生動起來再慢慢加量，適合各科、每天都能用。要注意這是關係優先的做法，別把它當成放水，任務量還是要照進度補回來。",url:"https://fe.prod.glef.io/article/overcoming-work-refusal-classroom"},
+{rank:13,top:false,cat:"教學方法",platform:"教學方法",date:"2026-12-10",title:"放假前學生心浮氣躁，四個維持專注的做法",summary:"Teq 針對感恩節到寒假之間學生心浮氣躁的時段，提出四個做法：用 Lumio 把現有簡報變成遊戲化互動、以專題式學習把節慶能量導入真實挑戰、改採 10 分鐘微型教學＋5 分鐘小組任務的節奏，以及在科目轉換間安排 2 分鐘伸展、節奏拍手或呼吸等大腦休息活動。",use:"12 月底、寒假前那幾週最適合用：把一節課切成 10 分鐘講解＋5 分鐘小組任務，中間穿插 2 分鐘伸展，學生比較坐得住，各科都適用。要注意 Lumio、專題式學習都需要事前準備，第一次用先挑一節課試水溫，別整週一次全換。",url:"https://www.teq.com/supporting-student-focus-high-distraction-times/"},
+{rank:14,top:false,cat:"教學方法",platform:"教學方法",date:"2026-12-09",title:"新手冊教老師把數位工具配上實證教學法",summary:"Every Learner Everywhere 發布開放授權手冊《Getting Started With Digitally Enabled, Evidence-Based Teaching Practices》，整理八種數位賦能的實證教學法：主動學習、啟動先備知識、數據導向教學、形成性評量、營造歸屬感、教學透明化、後設認知與自我調節、同儕合作，每種都附教師實例與低門檻起步做法。",use:"想系統性調整教法但不知道從哪開始的老師，可以先挑一種，例如「形成性評量」那章，照著低門檻做法用一節課試試，約 30 分鐘讀完一章、下週就能用。要注意手冊以大學教學為主，中小學老師要自己把例子換成國中小情境再用。",url:"https://educationnews.io/news/new-guidebook-shows-college-faculty-how-to-get-more-from-digital-tools-by-pairing-them-wit/"}
+];
+const NO_UPDATE = ["Wordwall","Kahoot"];
+const ORDER = ["AI 新功能","AI 教學應用與 Agent","Canva","Wayground","Padlet","LoiLoNote","Wordwall","Kahoot","教學方法"];
+let activeCat = "全部";
+const chipsEl = document.getElementById("chips");
+["全部","今日重點",...ORDER].forEach(c=>{
+  const b=document.createElement("button"); b.className="chip"+(c==="全部"?" active":""); b.textContent=c;
+  b.onclick=()=>{activeCat=c; document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("active",x===b)); render();};
+  chipsEl.appendChild(b);
+});
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;");}
+function cardHTML(it){
+  return `<article class="card${it.top?" top":""}" data-date="${it.date}" data-cat="${esc(it.cat)}">
+    ${it.top?`<span class="rank">今日重點 ${it.rank+1}</span>`:""}
+    <h3>${esc(it.title)}</h3>
+    <div class="meta"><span class="cat">${esc(it.cat)}</span>${esc(it.platform)}｜${esc(it.date)}</div>
+    <p>${esc(it.summary)}</p>
+    <div class="use"><b>課堂上可以這樣用</b>${esc(it.use)}</div>
+    <div class="src">來源：<a href="${it.url}" target="_blank" rel="noopener">${it.url}</a></div>
+  </article>`;
+}
+function render(){
+  const q=(document.getElementById("q").value||"").trim().toLowerCase();
+  const sort=document.getElementById("sort").value;
+  let items=[...ITEMS];
+  if(activeCat==="今日重點") items=items.filter(i=>i.top);
+  else if(activeCat!=="全部") items=items.filter(i=>i.cat===activeCat);
+  if(q) items=items.filter(i=>(i.title+" "+i.summary+" "+i.use+" "+i.cat+" "+i.platform).toLowerCase().includes(q));
+  items.sort((a,b)=> sort==="new" ? (b.date<a.date?-1:b.date>a.date?1:b.rank-a.rank) : (a.date<b.date?-1:a.date>b.date?1:a.rank-b.rank));
+  const top3=document.getElementById("top3list");
+  const showTop = activeCat==="全部"||activeCat==="今日重點";
+  document.getElementById("top3").style.display = showTop ? "" : "none";
+  if(showTop){
+    let t3=ITEMS.filter(i=>i.top);
+    if(q) t3=t3.filter(i=>(i.title+" "+i.summary+" "+i.use).toLowerCase().includes(q));
+    top3.innerHTML=t3.map(cardHTML).join("") || `<p class="none">本區沒有符合搜尋的內容。</p>`;
+  } else top3.innerHTML="";
+  const secs=document.getElementById("sections");
+  let html="";
+  ORDER.forEach(cat=>{
+    const list=items.filter(i=>i.cat===cat && !i.top);
+    const inScope = activeCat==="全部"||activeCat===cat;
+    if(!inScope) return;
+    if(list.length===0 && !NO_UPDATE.includes(cat)) return;
+    html+=`<h2 class="sec">${esc(cat)}${NO_UPDATE.includes(cat)?"<small>今日無重大更新</small>":""}</h2>`;
+    if(list.length) html+=list.map(cardHTML).join("");
+    else html+=`<div class="none">今日無重大更新。</div>`;
+  });
+  secs.innerHTML=html;
+  const anyVisible = (showTop && top3.children.length>0) || secs.innerHTML.trim()!=="";
+  document.getElementById("empty").style.display = anyVisible ? "none" : "block";
+  if(!anyVisible) secs.innerHTML="";
+}
+document.getElementById("q").addEventListener("input",render);
+document.getElementById("sort").addEventListener("change",render);
+render();
+</script>
+</body>
+</html>
