@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>教學科技與 AI 每日彙整｜2026-12-13</title>
+<title>教學科技與 AI 每日彙整｜2026-12-14</title>
 <style>
   :root { --ink:#1c1a17; --paper:#fffdf6; --accent:#b3261e; --gold:#e8a100; --card:#ffffff; --line:#e5ddd0; --muted:#6b6259; --use-bg:#f4efe4; }
   * { box-sizing:border-box; }
@@ -49,7 +49,7 @@
 <header class="masthead">
 <div class="kicker">MUSE 每日晨報</div>
 <h1>教學科技與 AI 每日彙整</h1>
-<div class="date">2026 年 12 月 13 日（星期日）｜過去 24 小時為主，重大消息放寬到 48 小時，補收消息另有標示</div>
+<div class="date">2026 年 12 月 14 日（星期一）｜過去 24 小時為主，重大消息放寬到 48 小時</div>
 </header>
 <div class="toolbar">
 <input type="search" id="q" placeholder="搜尋標題與內文…" aria-label="搜尋">
@@ -58,27 +58,27 @@
 <div class="chips" id="chips"></div>
 <section id="top3">
 <h2 class="sec">今日最值得看的 3 則</h2>
-<div class="top3" id="top3list"><article class="card top" data-date="2026-12-11" data-cat="AI 新功能" data-rank="0" data-top="1">
+<div class="top3" id="top3list"><article class="card top" data-date="2026-12-13" data-cat="AI 新功能" data-rank="0" data-top="1">
 <span class="rank">今日重點 1</span>
-<h3>ChatGPT 自訂 GPT 正式退場：做給學生用的連結先檢查</h3>
-<div class="meta"><span class="cat">AI 新功能</span>ChatGPT｜2026-12-11</div>
-<p>一般帳號的自訂 GPT 與其頁面已無法開啟，舊對話還保留，替代方案是 Plugins：原指令變成 skill、知識檔案變成參考檔、已連接的 app 會帶過去，但自訂 actions、選用模型與分享設定不會移轉。一般帳號已不能在介面內遷移，沒備份的要靠舊對話重建；FedRAMP 與獲准延期的 Enterprise 工作區到 2027-02-28。</p>
-<div class="use"><b>課堂上可以這樣用</b>先花 10 分鐘把你分享給學生的 GPT 連結逐一點開檢查，失效的先在班級群組公告替代方式，別等上課才發現。重建時把原指令和知識檔案先存一份在自己的雲端硬碟，以後換平台不用重寫。注意這是第三方遷移指南整理，細節以 OpenAI 官方公告為準。</div>
-<div class="src">來源：<a href="https://promptwises.com/guides/migrate-custom-gpts" target="_blank" rel="noopener">https://promptwises.com/guides/migrate-custom-gpts</a></div>
+<h3>Gemini Notebook（原 NotebookLM）換上 Gemini 4，還能關掉網路搜尋</h3>
+<div class="meta"><span class="cat">AI 新功能</span>Google Gemini Notebook｜2026-12-13</div>
+<p>Gemini Notebook 的聊天改用 Gemini 4 推理模型，推送給 Google AI 訂閱用戶；Google 自家 NotebookBench 稱幻覺減少 93%、引用頻率提升 21%，都是官方自測、未經獨立驗證。同時新增「完全關閉網路搜尋」開關，免費帳號也能用，讓回答只根據自己上傳的來源；筆記本最多可放 600 個來源。</p>
+<div class="use"><b>課堂上可以這樣用</b>國高中社會、自然科把課本章節 PDF 加老師講義放進同一個筆記本，關掉網路搜尋，讓學生只能根據教材問問題並檢查引用出處，約 15 分鐘。注意 Gemini 4 只給訂閱戶，免費版只有關搜尋開關；93% 是官方自測，仍要教學生點引用回原文核對。</div>
+<div class="src">來源：<a href="https://aiexplorershub.com/news/2026-12-13-google-moves-gemini-notebook-chat-to-gemini-4-and-reports-93-percent-fewer-hallu/" target="_blank" rel="noopener">https://aiexplorershub.com/news/2026-12-13-google-moves-gemini-notebook-chat-to-gemini-4-and-reports-93-percent-fewer-hallu/</a></div>
 </article><article class="card top" data-date="2026-12-12" data-cat="AI 教學應用與 Agent" data-rank="1" data-top="1">
 <span class="rank">今日重點 2</span>
-<h3>Claude Code「Learning」學習模式：關鍵幾行留給學生自己寫</h3>
-<div class="meta"><span class="cat">AI 教學應用與 Agent</span>Anthropic Claude Code｜2026-12-12</div>
-<p>Anthropic 開發者關係團隊 12/12 公開示範 Learn by Doing 輸出風格，在 Claude Code v2.1.269 以上用 /output-style learning 開啟。例行程式 Claude 自己寫，遇到真正的設計決策（錯誤處理、資料結構、商業邏輯）就停下來，留 TODO(human) 和一張小任務卡（背景、你要寫什麼、要考慮什麼），等你寫完先給講評再繼續。</p>
-<div class="use"><b>課堂上可以這樣用</b>國中資訊科技、高中程式課可以直接借這個概念：讓 AI 先搭好骨架，把關鍵判斷留給學生寫並說明理由，一堂課做一個小任務剛好。注意這是開發者工具的示範功能，學生帳號與學校裝置能不能用要先確認，重點是「AI 留白讓學生動手」的設計。</div>
-<div class="src">來源：<a href="https://toolnavs.com/article/4230-claude-code-learning-mode-demoed-the-key-lines-are-left-for-you-to-write-then-it" target="_blank" rel="noopener">https://toolnavs.com/article/4230-claude-code-learning-mode-demoed-the-key-lines-are-left-for-you-to-write-then-it</a></div>
-</article><article class="card top" data-date="2026-12-12" data-cat="AI 新功能" data-rank="2" data-top="1">
+<h3>Claude Artifacts 新增「共享儲存」：可做全班共用的小工具</h3>
+<div class="meta"><span class="cat">AI 教學應用與 Agent</span>Claude Artifacts｜2026-12-12</div>
+<p>Claude Artifacts 以前每個人看到的是自己的資料副本，現在創作者可選「共享儲存」，全班共用同一份排行榜、報名表或即時計票（上限 100 MB、25,000 筆紀錄），並會事先告知使用者資料會被他人看見。同日 SDK 也內建瀏覽器工具組，方便做能操作瀏覽器的 agent。</p>
+<div class="use"><b>課堂上可以這樣用</b>國小高年級到高中綜合、資訊課，老師做一個全班即時投票或闖關排行榜，學生開連結就能一起填，約 10 分鐘設定。注意共享資料大家都看得到，不要放學生成績和個資，先確認誰能讀、誰能寫。</div>
+<div class="src">來源：<a href="https://toolnavs.com/article/4246-claude-platform-update-browser-toolset-built-into-the-sdk-shared-storage-for-art" target="_blank" rel="noopener">https://toolnavs.com/article/4246-claude-platform-update-browser-toolset-built-into-the-sdk-shared-storage-for-art</a></div>
+</article><article class="card top" data-date="2026-12-13" data-cat="AI 教學應用與 Agent" data-rank="2" data-top="1">
 <span class="rank">今日重點 3</span>
-<h3>Gemini Live 改版：邊講邊打字，不用切模式</h3>
-<div class="meta"><span class="cat">AI 新功能</span>Google Gemini Live｜2026-12-12</div>
-<p>Gemini App 裡的 Gemini Live 新介面開始廣泛推出，Android 與 iOS 都看得到。以前要選語音或打字，現在可以在同一個 Live 對話中點「Ask Gemini」打字，語音同時保持待命；Gemini 唸打字問題的回答時，也能直接用語音插話問下一題。從 Gemini 首頁啟動 Live 才有新介面，從 Android overlay 啟動還是舊版。</p>
-<div class="use"><b>課堂上可以這樣用</b>英文口說或自然觀察課，老師示範時可以邊講邊打專有名詞進去查，不用中斷對話，一次示範大概 5 分鐘。注意推出是分階段的，你的手機還沒看到新介面很正常，別為了它改上課流程。</div>
-<div class="src">來源：<a href="https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/" target="_blank" rel="noopener">https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/</a></div>
+<h3>英國資訊課綱草案：5 歲起學 AI 概念，程式課可用 AI 但要自己驗證</h3>
+<div class="meta"><span class="cat">AI 教學應用與 Agent</span>英國教育部（課綱草案）｜2026-12-13</div>
+<p>草案把資訊課分成數位素養、演算法與程式、資料與 AI 三大軸，低年級就初步認識「餵給系統的資料如何影響輸出」。最值得看的是：學生在程式課可以用生成式 AI 幫忙寫程式，但必須自己測試、抓錯、除錯，AI 是工具，驗證責任在學生。諮詢至 2027-02-07，預計 2028 年 9 月實施。</p>
+<div class="use"><b>課堂上可以這樣用</b>國小資訊、國中科技課可以直接套這個規則：允許用 AI 產生程式或文案，但繳交時要附「我測了什麼、改了哪裡」三行紀錄，約 5 分鐘。注意這仍是草案，教師培訓經費未定，不要寫成英國已全面實施。</div>
+<div class="src">來源：<a href="https://infobusinesswire.com/articles/uk-rewrites-computing-curriculum-around-ai-starting-at-age-five" target="_blank" rel="noopener">https://infobusinesswire.com/articles/uk-rewrites-computing-curriculum-around-ai-starting-at-age-five</a></div>
 </article></div>
 </section>
 <div id="sections"><section class="catsec" data-cat="Wordwall">
@@ -94,129 +94,116 @@
 <h2 class="sec">Padlet<small>今日無重大更新</small></h2>
 <div class="none">今日無重大更新。</div>
 </section><section class="catsec" data-cat="LoiLoNote">
-<h2 class="sec">LoiLoNote</h2>
-<article class="card" data-date="2026-12-09" data-cat="LoiLoNote" data-rank="7" data-top="0">
-
-<h3>LoiLoNote 開設官方 note：全國授業實踐與新功能都在這裡發（補收）</h3>
-<div class="meta"><span class="cat">LoiLoNote</span>LoiLoNote｜2026-12-09</div>
-<p>這是 12/09 發布、前幾期漏收的補收消息：LoiLo 開設官方 note，發布全國授業實踐、教育活動取材、新功能與活用方法，官方 note 為 note.com/loilonote。內容以日文為主。</p>
-<div class="use"><b>課堂上可以這樣用</b>有用 LoiLoNote 的老師可以把官方 note 加書籤，找日本老師的課堂實踐案例當備課參考，一次瀏覽 10 分鐘。注意是日文內容，看圖和流程為主，功能名稱和台灣版介面可能對不起來，先對照自己帳號。</div>
-<div class="src">來源：<a href="https://prtimes.jp/main/html/rd/p/000000272.000024975.html" target="_blank" rel="noopener">https://prtimes.jp/main/html/rd/p/000000272.000024975.html</a></div>
-</article>
+<h2 class="sec">LoiLoNote<small>今日無重大更新</small></h2>
+<div class="none">今日無重大更新。</div>
 </section><section class="catsec" data-cat="Canva">
-<h2 class="sec">Canva</h2>
-<article class="card" data-date="2026-12-08" data-cat="Canva" data-rank="6" data-top="0">
-
-<h3>Canva 推出 AI 代理 Cora：一個助理跨簡報、網站、白板做完整個專案（補收）</h3>
-<div class="meta"><span class="cat">Canva</span>Canva｜2026-12-08</div>
-<p>這是 12/08 發布、前幾期漏收的補收消息：Canva 推出單一 AI 代理 Cora，可跨簡報、網站、白板、影片、試算表等格式承接整個專案，產出保持可編輯。分 Standard／Premium／Ultra 三級，先開放 Free／Pro／Business，Education 版尚未開放（依說明中心整理報導）。</p>
-<div class="use"><b>課堂上可以這樣用</b>先不用急著改備課習慣，Education 版還沒開；可以先想想哪些教材是「一份內容要變簡報又變學習單」的，以後 Cora 開放教育版時最省事。注意免費與 Pro 帳號的額度分級不同，別拿個人帳號試完就假設全班都能用。</div>
-<div class="src">來源：<a href="https://www.canva.com/newsroom/news/cora-ai-creative-partner/" target="_blank" rel="noopener">https://www.canva.com/newsroom/news/cora-ai-creative-partner/</a></div>
-</article>
+<h2 class="sec">Canva<small>今日無重大更新</small></h2>
+<div class="none">今日無重大更新。</div>
 </section><section class="catsec" data-cat="AI 新功能">
 <h2 class="sec">AI 新功能</h2>
-<article class="card" data-date="2026-12-11" data-cat="AI 新功能" data-rank="0" data-top="1">
+<article class="card" data-date="2026-12-13" data-cat="AI 新功能" data-rank="0" data-top="1">
 
-<h3>ChatGPT 自訂 GPT 正式退場：做給學生用的連結先檢查</h3>
-<div class="meta"><span class="cat">AI 新功能</span>ChatGPT｜2026-12-11</div>
-<p>一般帳號的自訂 GPT 與其頁面已無法開啟，舊對話還保留，替代方案是 Plugins：原指令變成 skill、知識檔案變成參考檔、已連接的 app 會帶過去，但自訂 actions、選用模型與分享設定不會移轉。一般帳號已不能在介面內遷移，沒備份的要靠舊對話重建；FedRAMP 與獲准延期的 Enterprise 工作區到 2027-02-28。</p>
-<div class="use"><b>課堂上可以這樣用</b>先花 10 分鐘把你分享給學生的 GPT 連結逐一點開檢查，失效的先在班級群組公告替代方式，別等上課才發現。重建時把原指令和知識檔案先存一份在自己的雲端硬碟，以後換平台不用重寫。注意這是第三方遷移指南整理，細節以 OpenAI 官方公告為準。</div>
-<div class="src">來源：<a href="https://promptwises.com/guides/migrate-custom-gpts" target="_blank" rel="noopener">https://promptwises.com/guides/migrate-custom-gpts</a></div>
-</article><article class="card" data-date="2026-12-12" data-cat="AI 新功能" data-rank="2" data-top="1">
-
-<h3>Gemini Live 改版：邊講邊打字，不用切模式</h3>
-<div class="meta"><span class="cat">AI 新功能</span>Google Gemini Live｜2026-12-12</div>
-<p>Gemini App 裡的 Gemini Live 新介面開始廣泛推出，Android 與 iOS 都看得到。以前要選語音或打字，現在可以在同一個 Live 對話中點「Ask Gemini」打字，語音同時保持待命；Gemini 唸打字問題的回答時，也能直接用語音插話問下一題。從 Gemini 首頁啟動 Live 才有新介面，從 Android overlay 啟動還是舊版。</p>
-<div class="use"><b>課堂上可以這樣用</b>英文口說或自然觀察課，老師示範時可以邊講邊打專有名詞進去查，不用中斷對話，一次示範大概 5 分鐘。注意推出是分階段的，你的手機還沒看到新介面很正常，別為了它改上課流程。</div>
-<div class="src">來源：<a href="https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/" target="_blank" rel="noopener">https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/</a></div>
+<h3>Gemini Notebook（原 NotebookLM）換上 Gemini 4，還能關掉網路搜尋</h3>
+<div class="meta"><span class="cat">AI 新功能</span>Google Gemini Notebook｜2026-12-13</div>
+<p>Gemini Notebook 的聊天改用 Gemini 4 推理模型，推送給 Google AI 訂閱用戶；Google 自家 NotebookBench 稱幻覺減少 93%、引用頻率提升 21%，都是官方自測、未經獨立驗證。同時新增「完全關閉網路搜尋」開關，免費帳號也能用，讓回答只根據自己上傳的來源；筆記本最多可放 600 個來源。</p>
+<div class="use"><b>課堂上可以這樣用</b>國高中社會、自然科把課本章節 PDF 加老師講義放進同一個筆記本，關掉網路搜尋，讓學生只能根據教材問問題並檢查引用出處，約 15 分鐘。注意 Gemini 4 只給訂閱戶，免費版只有關搜尋開關；93% 是官方自測，仍要教學生點引用回原文核對。</div>
+<div class="src">來源：<a href="https://aiexplorershub.com/news/2026-12-13-google-moves-gemini-notebook-chat-to-gemini-4-and-reports-93-percent-fewer-hallu/" target="_blank" rel="noopener">https://aiexplorershub.com/news/2026-12-13-google-moves-gemini-notebook-chat-to-gemini-4-and-reports-93-percent-fewer-hallu/</a></div>
 </article>
 </section><section class="catsec" data-cat="AI 教學應用與 Agent">
 <h2 class="sec">AI 教學應用與 Agent</h2>
 <article class="card" data-date="2026-12-12" data-cat="AI 教學應用與 Agent" data-rank="1" data-top="1">
 
-<h3>Claude Code「Learning」學習模式：關鍵幾行留給學生自己寫</h3>
-<div class="meta"><span class="cat">AI 教學應用與 Agent</span>Anthropic Claude Code｜2026-12-12</div>
-<p>Anthropic 開發者關係團隊 12/12 公開示範 Learn by Doing 輸出風格，在 Claude Code v2.1.269 以上用 /output-style learning 開啟。例行程式 Claude 自己寫，遇到真正的設計決策（錯誤處理、資料結構、商業邏輯）就停下來，留 TODO(human) 和一張小任務卡（背景、你要寫什麼、要考慮什麼），等你寫完先給講評再繼續。</p>
-<div class="use"><b>課堂上可以這樣用</b>國中資訊科技、高中程式課可以直接借這個概念：讓 AI 先搭好骨架，把關鍵判斷留給學生寫並說明理由，一堂課做一個小任務剛好。注意這是開發者工具的示範功能，學生帳號與學校裝置能不能用要先確認，重點是「AI 留白讓學生動手」的設計。</div>
-<div class="src">來源：<a href="https://toolnavs.com/article/4230-claude-code-learning-mode-demoed-the-key-lines-are-left-for-you-to-write-then-it" target="_blank" rel="noopener">https://toolnavs.com/article/4230-claude-code-learning-mode-demoed-the-key-lines-are-left-for-you-to-write-then-it</a></div>
-</article><article class="card" data-date="2026-12-10" data-cat="AI 教學應用與 Agent" data-rank="3" data-top="0">
+<h3>Claude Artifacts 新增「共享儲存」：可做全班共用的小工具</h3>
+<div class="meta"><span class="cat">AI 教學應用與 Agent</span>Claude Artifacts｜2026-12-12</div>
+<p>Claude Artifacts 以前每個人看到的是自己的資料副本，現在創作者可選「共享儲存」，全班共用同一份排行榜、報名表或即時計票（上限 100 MB、25,000 筆紀錄），並會事先告知使用者資料會被他人看見。同日 SDK 也內建瀏覽器工具組，方便做能操作瀏覽器的 agent。</p>
+<div class="use"><b>課堂上可以這樣用</b>國小高年級到高中綜合、資訊課，老師做一個全班即時投票或闖關排行榜，學生開連結就能一起填，約 10 分鐘設定。注意共享資料大家都看得到，不要放學生成績和個資，先確認誰能讀、誰能寫。</div>
+<div class="src">來源：<a href="https://toolnavs.com/article/4246-claude-platform-update-browser-toolset-built-into-the-sdk-shared-storage-for-art" target="_blank" rel="noopener">https://toolnavs.com/article/4246-claude-platform-update-browser-toolset-built-into-the-sdk-shared-storage-for-art</a></div>
+</article><article class="card" data-date="2026-12-13" data-cat="AI 教學應用與 Agent" data-rank="2" data-top="1">
 
-<h3>Gemini in Chrome Skills 三項更新：會自己套用你存好的技能（補收）</h3>
-<div class="meta"><span class="cat">AI 教學應用與 Agent</span>Google Gemini in Chrome｜2026-12-10</div>
-<p>這是 12/10 官方宣布、超出 48 小時窗的補收消息：Skills 現在可以附參考檔案（例如評分規準、教案格式範本）、可以用聊天的方式請 Gemini 幫你建技能，而且 Gemini 會在適合的網頁上自動套用你存好的技能，每個技能可個別開關，敏感動作如寄信仍會先確認。支援 SKILL.md 匯入與下載。</p>
-<div class="use"><b>課堂上可以這樣用</b>把每週重複的備課或批改流程存成一個技能，附上你的評分規準範本，下次開網頁就自動套用，先花 20 分鐘建一個最常用的試試。注意自動套用前先確認它抓的是哪個技能，涉及學生資料的頁面先別開自動套用。</div>
-<div class="src">來源：<a href="https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/" target="_blank" rel="noopener">https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/</a></div>
-</article><article class="card" data-date="2026-12-11" data-cat="AI 教學應用與 Agent" data-rank="4" data-top="0">
+<h3>英國資訊課綱草案：5 歲起學 AI 概念，程式課可用 AI 但要自己驗證</h3>
+<div class="meta"><span class="cat">AI 教學應用與 Agent</span>英國教育部（課綱草案）｜2026-12-13</div>
+<p>草案把資訊課分成數位素養、演算法與程式、資料與 AI 三大軸，低年級就初步認識「餵給系統的資料如何影響輸出」。最值得看的是：學生在程式課可以用生成式 AI 幫忙寫程式，但必須自己測試、抓錯、除錯，AI 是工具，驗證責任在學生。諮詢至 2027-02-07，預計 2028 年 9 月實施。</p>
+<div class="use"><b>課堂上可以這樣用</b>國小資訊、國中科技課可以直接套這個規則：允許用 AI 產生程式或文案，但繳交時要附「我測了什麼、改了哪裡」三行紀錄，約 5 分鐘。注意這仍是草案，教師培訓經費未定，不要寫成英國已全面實施。</div>
+<div class="src">來源：<a href="https://infobusinesswire.com/articles/uk-rewrites-computing-curriculum-around-ai-starting-at-age-five" target="_blank" rel="noopener">https://infobusinesswire.com/articles/uk-rewrites-computing-curriculum-around-ai-starting-at-age-five</a></div>
+</article><article class="card" data-date="2026-12-13" data-cat="AI 教學應用與 Agent" data-rank="3" data-top="0">
 
-<h3>Claude Dispatch 全面退場：Agent 任務改走雲端 Cowork／Projects</h3>
-<div class="meta"><span class="cat">AI 教學應用與 Agent</span>Anthropic Claude Cowork｜2026-12-11</div>
-<p>用手機傳訊息叫家裡電腦上的 Claude 做事的 Dispatch 已停用，本機排程任務也不再跑。替代是雲端 Cowork（電腦關機也能跑，但碰不到本機檔案）與 beta 中的 Projects（能碰本機資料夾，但電腦要醒著連線）。Dispatch 的記憶與對話不會自動搬，要在通知出現後至少 30 天內到 Settings &gt; Desktop app 自己複製或下載。趨勢很清楚：Agent 從遙控自己的電腦往雲端常駐移。</p>
-<div class="use"><b>課堂上可以這樣用</b>有用 Dispatch 排程整理教材的老師，先檢查自己的排程還在不在跑，並把記憶與對話下載備份，大概 15 分鐘。注意搬到雲端後碰不到本機檔案，教材檔案要先想好放哪裡，別把學生成績放進雲端任務。</div>
-<div class="src">來源：<a href="https://support.claude.com/en/articles/13947068-what-happened-to-dispatch-in-claude-cowork" target="_blank" rel="noopener">https://support.claude.com/en/articles/13947068-what-happened-to-dispatch-in-claude-cowork</a></div>
-</article><article class="card" data-date="2026-12-11" data-cat="AI 教學應用與 Agent" data-rank="5" data-top="0">
+<h3>ChatGPT 被發現正在測試「互動教學 agent」：先前測、只給提示</h3>
+<div class="meta"><span class="cat">AI 教學應用與 Agent</span>ChatGPT（測試中）｜2026-12-13</div>
+<p>從 ChatGPT 的設定層發現新的教學 agent 指令：用 LessonExercise 元件上互動課、先做前測評估、聊天回覆只給簡短提示與澄清，並追蹤學習進度。屬未公開的測試配置，OpenAI 尚未正式宣布，不要當成已上線功能。</p>
+<div class="use"><b>課堂上可以這樣用</b>先不用急著用，當趨勢觀察就好：AI 家教從「給答案」走向「先前測、只給提示、追蹤進度」。老師可先用現有工具模仿這個流程，設計一節 30 分鐘的提示式練習。注意這是設定檔挖掘，不是官方功能。</div>
+<div class="src">來源：<a href="https://think.resoneo.com/chatgpt-experiments/weekly/2026-W50/" target="_blank" rel="noopener">https://think.resoneo.com/chatgpt-experiments/weekly/2026-W50/</a></div>
+</article><article class="card" data-date="2026-12-13" data-cat="AI 教學應用與 Agent" data-rank="4" data-top="0">
 
-<h3>教授用 Claude 跑完整場制裁戰爭遊戲，還公開做法</h3>
-<div class="meta"><span class="cat">AI 教學應用與 Agent</span>Anthropic Claude（課堂實例）｜2026-12-11</div>
-<p>Daniel McDowell 在 20 人的地緣經濟課上，讓 Claude 設計制裁模擬情境、每回合替四個學生「國家」（美、歐、中、俄）評分、並寫回合間的新聞，學生決策會改變走向而不是照真實歷史走。他把 playbook 和第一回合的隊伍資料表都公開了。屬教授自述、未經同儕審查。</p>
-<div class="use"><b>課堂上可以這樣用</b>國中社會、高中公民或歷史老師可以抄這個架構改成自己的模擬活動：AI 當裁判和新聞台，學生分組做決策，一場大概兩節課。注意 AI 評分的理由要公開給學生看、老師保留最後裁決，別讓學生覺得分數是黑箱。</div>
-<div class="src">來源：<a href="https://substratics.com/intake/2026-12-12/" target="_blank" rel="noopener">https://substratics.com/intake/2026-12-12/</a></div>
+<h3>社群 Skill「Teach」更新：用 /teach 做跨次的個人化小課程</h3>
+<div class="meta"><span class="cat">AI 教學應用與 Agent</span>Claude 社群 Skill「Teach」｜2026-12-13</div>
+<p>Teach 會在資料夾裡建立學習目標、可信來源清單與學習紀錄，產生一課一小步的互動 HTML 教材，含即時回饋測驗，並用提取練習與間隔重複幫忙記住；下次開啟會接續上次進度。免費、MIT 授權，屬社群作品，非 Anthropic 官方。</p>
+<div class="use"><b>課堂上可以這樣用</b>高中資訊或教師自學，先拿一個主題（例如試算表函數）試跑一課，約 20 分鐘，看它產生的測驗品質。注意需用指令安裝，來源清單要自己檢查；其中一個安全稽核給了警告，敏感資料的專案先別用。</div>
+<div class="src">來源：<a href="https://collectivebrain.de/en/skills/mattpocock-teach/" target="_blank" rel="noopener">https://collectivebrain.de/en/skills/mattpocock-teach/</a></div>
+</article><article class="card" data-date="2026-12-13" data-cat="AI 教學應用與 Agent" data-rank="5" data-top="0">
+
+<h3>印度宣布 1,000 所公立學校推 AI 虛擬教室，2027 年 4 月起</h3>
+<div class="meta"><span class="cat">AI 教學應用與 Agent</span>印度 Jharkhand 邦政府｜2026-12-13</div>
+<p>計畫在 1,000 所公立學校導入 AI 虛擬教室，7 間攝影棚由學科專家線上教數學、科學、英文；課後學生用按答器做選擇題，AI 分析弱點，老師據此安排補救教學。2,000 名教師將受訓，五年內逐步接手。</p>
+<div class="use"><b>課堂上可以這樣用</b>借鏡流程就好：上完一節課用 5 題即時測驗抓弱點、隔天開頭 10 分鐘補救，適用國中小數學、自然、英文。注意這是國外政策宣布、2027 才上路，成效未驗證，不要寫成已證實有效。</div>
+<div class="src">來源：<a href="https://theworldofai.org/ai-news/fafac890/" target="_blank" rel="noopener">https://theworldofai.org/ai-news/fafac890/</a></div>
+</article><article class="card" data-date="2026-12-12" data-cat="AI 教學應用與 Agent" data-rank="6" data-top="0">
+
+<h3>DeepLearning.AI 新課談適應型 Agent：重點轉向狀態管理與錯誤復原</h3>
+<div class="meta"><span class="cat">AI 教學應用與 Agent</span>DeepLearning.AI｜2026-12-12</div>
+<p>新課程「Building Adaptive AI Agents」教如何做適應型 agent：跨步驟保持狀態、依中間結果動態選工具、出錯時復原與重新規劃路徑，強調可除錯、可重用的工程方法，而不是單次提示詞技巧。反映 Agent 開發從炫技轉向穩定性。</p>
+<div class="use"><b>課堂上可以這樣用</b>教師增能或高中進階資訊，挑「錯誤復原」概念做一節討論：讓學生設計一個會失敗的自動流程，再想備援步驟，約 30 分鐘。注意課程對象是開發者，中小學課堂只能取概念，別直接照搬程式內容。</div>
+<div class="src">來源：<a href="https://quanqiugou.com/en/AI-Product-Updates/agent-trends/articles/deeplearningai-launches-adaptive-ai-agent-course-multi-step-task-orchestration-and-dynamic-decision-making-move-into-engineering-education-uzii" target="_blank" rel="noopener">https://quanqiugou.com/en/AI-Product-Updates/agent-trends/articles/deeplearningai-launches-adaptive-ai-agent-course-multi-step-task-orchestration-and-dynamic-decision-making-move-into-engineering-education-uzii</a></div>
 </article>
 </section><section class="catsec" data-cat="教學方法">
 <h2 class="sec">教學方法</h2>
-<article class="card" data-date="2026-12-11" data-cat="教學方法" data-rank="8" data-top="0">
+<article class="card" data-date="2026-12-13" data-cat="教學方法" data-rank="7" data-top="0">
 
-<h3>學生主導討論：先找出「卡住的點」，再用提問互助</h3>
-<div class="meta"><span class="cat">教學方法</span>Edutopia｜2026-12-11</div>
-<p>美國華盛頓州 Harrison Middle School 八年級 AVID 選修課每週兩次進行學生主導討論：學生前一天先從其他科目作業找出自己的「混淆點」，再以 4–6 人小組依引導腳本互相提問，由學生主持人控場，目標不是直接給答案，而是釐清思考。文章指出此做法有助提升學生信心，但屬單一課堂實例，未提供學習成效量化數據。</p>
-<div class="use"><b>課堂上可以這樣用</b>國中數學、自然老師可以在段考前一週試一次：學生先寫下自己卡住的一題，小組輪流提問 20 分鐘，老師只巡視不給答案。注意主持人要先訓練提問腳本，不然很容易變成直接抄答案。</div>
-<div class="src">來源：<a href="https://www.edutopia.org/video/working-through-academic-challenges-in-student-led-tutorials" target="_blank" rel="noopener">https://www.edutopia.org/video/working-through-academic-challenges-in-student-led-tutorials</a></div>
-</article><article class="card" data-date="2026-12-11" data-cat="教學方法" data-rank="9" data-top="0">
+<h3>本土語言沉浸式學習：用台語叫賣、介紹古蹟</h3>
+<div class="meta"><span class="cat">教學方法</span>自由時報｜2026-12-13</div>
+<p>教育部國教署「台灣台語／閩東語沉浸式教學計畫」至 115 學年度已有 135 校參與。高雄燕巢國中把台語融入食農、烹飪與市集行銷；台南永福國小讓學生以台語撰寫並進行校園古蹟導覽。屬政策計畫與學校實例報導，未提供語言能力前後測或對照組證據。</p>
+<div class="use"><b>課堂上可以這樣用</b>國小高年級至國中本土語文、社會或彈性課程，安排 2 節課：第一節認識校園或社區景點並分組寫 1 分鐘導覽稿，第二節輪流用本土語導覽並互評。注意學生家庭語言背景不同，提供詞彙鷹架與雙語提示，別把流利程度當唯一評分標準。</div>
+<div class="src">來源：<a href="https://news.ltn.com.tw/news/life/breakingnews/5671383" target="_blank" rel="noopener">https://news.ltn.com.tw/news/life/breakingnews/5671383</a></div>
+</article><article class="card" data-date="2026-12-13" data-cat="教學方法" data-rank="8" data-top="0">
 
-<h3>同儕輔導能提升中學數學表現？後設分析效果大、但差異也大</h3>
-<div class="meta"><span class="cat">教學方法</span>Multidisciplinary Reviews｜2026-12-11</div>
-<p>後設分析納入 2020–2024 年 11 項中學數學同儕輔導研究，整體效果量 g=1.25 與 g=1.50，顯示可能有明顯正向效果；但研究間異質性極高（I²=94.80%），代表效果很受輔導設計與內容影響，不能直接推論任何同儕輔導都有效。</p>
-<div class="use"><b>課堂上可以這樣用</b>國中數學老師安排小老師時，重點放在設計：先給小老師提示卡、規定只能提問不能直接寫答案，一次 15 分鐘。注意別把程度落差太大的學生硬配一組，輔導者自己也要有收穫才做得久。</div>
-<div class="src">來源：<a href="https://www.researchgate.net/publication/419182147_The_effectiveness_of_peer_tutoring_in_improving_students&#x27;_mathematics_performance_A_meta-_analysis" target="_blank" rel="noopener">https://www.researchgate.net/publication/419182147_The_effectiveness_of_peer_tutoring_in_improving_students&#x27;_mathematics_performance_A_meta-_analysis</a></div>
-</article><article class="card" data-date="2026-12-12" data-cat="教學方法" data-rank="10" data-top="0">
+<h3>防詐不只用說的：台師大打造 10 套遊戲化防詐教材</h3>
+<div class="meta"><span class="cat">教學方法</span>自由時報｜2026-12-13</div>
+<p>台師大大傳所與兆豐證券、台灣電信產業發展協會合作，製作 20 部金融與電信防詐影片及 10 套桌遊，涵蓋投資、AI 科技與人際信任詐騙，預計以公開授權免費提供。屬教材發表與成果報導，未呈現學生使用後的辨識能力數據。</p>
+<div class="use"><b>課堂上可以這樣用</b>國中至高中資訊科技、公民、綜合活動或媒體素養課程，用 40–50 分鐘：先玩一輪桌遊，再請學生指出情境中的「急迫、保密、保證獲利、要求轉帳」等警訊。注意正式使用前確認公開授權版本是否已釋出，也不要要求學生揭露家中財務或受騙經驗。</div>
+<div class="src">來源：<a href="https://news.ltn.com.tw/news/life/breakingnews/5671679" target="_blank" rel="noopener">https://news.ltn.com.tw/news/life/breakingnews/5671679</a></div>
+</article><article class="card" data-date="2026-12-13" data-cat="教學方法" data-rank="9" data-top="0">
 
-<h3>阿富汗女孩用 WhatsApp 同儕教學：學生教了約 75% 的課</h3>
-<div class="meta"><span class="cat">教學方法</span>NeoTeo｜2026-12-12</div>
-<p>Behdukht Online Academy 表示其服務阿富汗 12 省、7–12 年級女孩，超過 200 名學生在晚間上課，約 75% 課程由學生以 WhatsApp 語音訊息、短影片與筆記互教，例如 12 年級教 7–10 年級。Amnesty 指出課程多為自學導向，網路與裝置仍是障礙，數字主要來自機構自述，宜謹慎看待。</p>
-<div class="use"><b>課堂上可以這樣用</b>台灣老師可以借的是形式：讓高年級學生錄 3 分鐘語音或短影片教低年級一個概念，放在班級群組當複習素材，錄一次大概 20 分鐘含準備。注意學生影音公開前要取得同意，內容要先看過再發布。</div>
-<div class="src">來源：<a href="https://www.neoteo.com/en/how-behdukht-uses-whatsapp-to-help-afghan-girls-study" target="_blank" rel="noopener">https://www.neoteo.com/en/how-behdukht-uses-whatsapp-to-help-afghan-girls-study</a></div>
+<h3>學生感受到老師支持，英語學習投入較高；愉悅情緒是重要中介</h3>
+<div class="meta"><span class="cat">教學方法</span>Humanities and Social Sciences Communications｜2026-12-13</div>
+<p>研究調查中國大陸 6 所學校、597 名中學生，以問卷與結構方程模型分析英語學習。學生感受到的教師支持與學習投入呈正相關，學習愉悅具有中介作用，焦慮的中介效果較小。屬橫斷面問卷分析，能說明關聯，不能證明因果。</p>
+<div class="use"><b>課堂上可以這樣用</b>國中至高中英語課，每節保留 5 分鐘做低壓力開口活動，例如同儕互問、搶答前先小組討論，並以具體回饋指出學生做對的策略。注意不要把「讓課堂有趣」等同於降低要求，仍要保留可達成的挑戰與形成性回饋。</div>
+<div class="src">來源：<a href="https://www.nature.com/articles/s41599-026-10090-1" target="_blank" rel="noopener">https://www.nature.com/articles/s41599-026-10090-1</a></div>
+</article><article class="card" data-date="2026-12-13" data-cat="教學方法" data-rank="10" data-top="0">
+
+<h3>AR 加上教師引導，學習障礙學生自然科即時測驗表現較佳</h3>
+<div class="meta"><span class="cat">教學方法</span>Scientific Reports｜2026-12-13</div>
+<p>沙烏地阿拉伯 36 名四年級學習障礙學生參與「動物」單元研究，18 人接受標記式 AR、教師示範、引導提問與結構化練習，18 人接受一般教學；AR 組在課程成就與視覺思考即時後測較高。屬小型非隨機準實驗，無法分離 AR 本身與教師引導、重複練習的貢獻。</p>
+<div class="use"><b>課堂上可以這樣用</b>國小中高年級自然或特教融合課程，選動物分類、植物構造等需要觀察特徵的單元，進行 20–30 分鐘：老師先示範觀察重點，再讓學生掃描模型、依提示比較特徵，最後用分類卡檢核。注意減少畫面裝飾與同時呈現的資訊量，並準備紙本圖片當備案。</div>
+<div class="src">來源：<a href="https://www.nature.com/articles/s41598-026-84437-8" target="_blank" rel="noopener">https://www.nature.com/articles/s41598-026-84437-8</a></div>
 </article><article class="card" data-date="2026-12-12" data-cat="教學方法" data-rank="11" data-top="0">
 
-<h3>彰化兩校獲教學卓越獎金質獎：鹿港在地課程與艾草五感探索</h3>
-<div class="meta"><span class="cat">教學方法</span>中央社訊息平台｜2026-12-12</div>
-<p>鹿東國小把鹿港歷史、建築與特產做成戶外、閱讀、食農、美感「OREA 四軸課程」，並用 I-PLAY 模組設計生活情境實境解謎；永靖國小附幼以艾草種植、病蟲害問題解決、美食與桌遊創作，帶幼兒五感探索並向社區長者分享。兩校獲教育部 115 年度教學卓越獎金質獎；此為縣府訊息稿，屬成果宣傳，未附學習成效評估。</p>
-<div class="use"><b>課堂上可以這樣用</b>國小綜合、社會老師可以參考「在地素材變課程」的切法：先盤點學校周邊一個歷史或產業主題，設計一條戶外加閱讀的路線，一學期做一個單元就好。注意這是成果宣傳稿，學架構就好，成效要自己在班上驗證。</div>
-<div class="src">來源：<a href="https://www.cna.com.tw/postwrite/chi/452831" target="_blank" rel="noopener">https://www.cna.com.tw/postwrite/chi/452831</a></div>
-</article><article class="card" data-date="2026-12-11" data-cat="教學方法" data-rank="12" data-top="0">
-
-<h3>不用 3C 的國文課：逐段複習、個別提問與口語複述</h3>
-<div class="meta"><span class="cat">教學方法</span>Vocus（台灣老師分享）｜2026-12-11</div>
-<p>台灣老師分享一堂只用課本、黑板、紙筆的國文課（〈與宋元思書〉），透過逐段複習、個別提問、口語複述與隨堂評量，讓學生專注被看見；即使偶爾瞄黑板才答得出來，也被視為真實學習歷程的一步。屬教師個人課堂反思，無對照或量化成效，價值在形成性評量與教學鷹架的實作描寫。</p>
-<div class="use"><b>課堂上可以這樣用</b>國中國文、英文老師下次複習課可以試試全程不用投影：逐段提問加口語複述，一節課走完一篇。注意提問要輪流點到不同程度的學生，答不出來時給鷹架而不是直接跳過。</div>
-<div class="src">來源：<a href="https://vocus.cc/article/6b1a3e08fd897800018f5c6e" target="_blank" rel="noopener">https://vocus.cc/article/6b1a3e08fd897800018f5c6e</a></div>
-</article><article class="card" data-date="2026-12-13" data-cat="教學方法" data-rank="13" data-top="0">
-
-<h3>AI 時代的人文教學：哪些困難該保留、背誦為何仍有價值</h3>
-<div class="meta"><span class="cat">教學方法</span>Vocus（台灣老師分享）｜2026-12-13</div>
-<p>珍妮老師整理黃國珍與新加坡教授對談：AI 能降低知識取得門檻，但教師仍要判斷哪些學習困難有助獨立思考、哪些只是多餘障礙，並依學生與科目調整；背誦仍有訓練語感與文字敏感度的價值，但應選對內容、避免用懲罰讓學生厭惡背誦。屬講座心得整理，非研究證據，適合當教學判斷的討論引子。</p>
-<div class="use"><b>課堂上可以這樣用</b>國語、國文老師設計 AI 輔助作業前，先列一張表：哪些步驟可以交給 AI、哪些要學生自己熬過去，開學第一週跟學生講清楚，大概花一節課討論。注意背誦內容選短而值得的，別用背誦當處罰。</div>
-<div class="src">來源：<a href="https://vocus.cc/article/6b1d7cf1fd8978000171202e" target="_blank" rel="noopener">https://vocus.cc/article/6b1d7cf1fd8978000171202e</a></div>
+<h3>學生用 AI 會不會只想抄答案？先自己想，再讓 AI 引導與修正</h3>
+<div class="meta"><span class="cat">教學方法</span>AIF《AI 邊界》｜2026-12-12</div>
+<p>文章節錄《啟動孩子自主學習力的 13 把關鍵鑰匙》，整合新北市 6 年、23 所學校與 25 個教師社群經驗，提出「精準下指令、質疑查證、為自己負責」三層引導，並以先自行寫實驗報告、再請 AI 修正的課堂案例說明差異。屬實務經驗整理與專書節錄，不是單一控制實驗。</p>
+<div class="use"><b>課堂上可以這樣用</b>國中至高中數學、自然或國文寫作課，安排 25–35 分鐘：學生先獨立作答 10 分鐘，再要求 AI「不要直接給答案，只提出下一個提示」，最後寫下接受或拒絕 AI 建議的理由。注意保存原始作答與修正紀錄，評量重點放在推理與查證。</div>
+<div class="src">來源：<a href="https://edge.aif.tw/book-13-keys-to-unlocking-childrens-self-directed-learning/" target="_blank" rel="noopener">https://edge.aif.tw/book-13-keys-to-unlocking-childrens-self-directed-learning/</a></div>
 </article>
 </section></div>
 <div class="empty" id="empty">找不到符合的內容，換個關鍵字或分類試試。</div>
 <footer>
 <h2>往期列表</h2>
 <ul>
-<li><a href="archive/2026-12-13.html">2026-12-13（最新一期）</a></li>
+<li><a href="archive/2026-12-14.html">2026-12-14（最新一期）</a></li>
+<li><a href="archive/2026-12-13.html">2026-12-13</a></li>
 <li><a href="archive/2026-12-12.html">2026-12-12</a></li>
 <li><a href="archive/2026-12-11.html">2026-12-11</a></li>
 <li><a href="archive/2026-12-10.html">2026-12-10（第一期）</a></li>
 </ul>
-<p class="note">資料來源皆為各平台官方公告或可信報導，摘要為繁體中文編譯，原始連結附於每則下方。沒有消息的平台如實標示「今日無重大更新」，不硬湊；週末六個教學平台都沒有新的官方更新，Canva 與 LoiLoNote 為前幾期漏收的補收消息，已標明日期。</p>
+<p class="note">資料來源皆為各平台官方公告或可信報導，摘要為繁體中文編譯，原始連結附於每則下方。週末六個教學平台都沒有新的官方更新，如實標示「今日無重大更新」，不硬湊。順帶一提：Wordwall 冬季訂閱 9 折優惠到 12 月 18 日截止（12/03 公布），本來就想升級的老師可以留意。</p>
 </footer>
 </div>
 <script>
@@ -274,6 +261,7 @@ function sortCards(container, sort){
 document.getElementById("q").addEventListener("input",render);
 document.getElementById("sort").addEventListener("change",render);
 render();
+
 
 
 </script>
