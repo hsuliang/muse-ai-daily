@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>教學科技與 AI 每日彙整｜2026-12-17</title>
+<style>
+  :root { --ink:#1c1a17; --paper:#fffdf6; --accent:#b3261e; --gold:#e8a100; --card:#ffffff; --line:#e5ddd0; --muted:#6b6259; --use-bg:#f4efe4; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif; line-height:1.7; }
+  .wrap { max-width:860px; margin:0 auto; padding:24px 18px 60px; }
+  header.masthead { border-bottom:4px double var(--ink); padding-bottom:14px; margin-bottom:8px; text-align:center; }
+  .masthead .kicker { font-size:13px; letter-spacing:.35em; color:var(--muted); }
+  .masthead h1 { font-size:34px; margin:6px 0 2px; line-height:1.25; }
+  .masthead .date { font-size:15px; color:var(--muted); }
+  .toolbar { display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin:18px 0 6px; }
+  .toolbar input[type="search"] { flex:1 1 220px; padding:9px 12px; font-size:15px; border:1.5px solid var(--line); border-radius:8px; background:#fff; }
+  .toolbar select { padding:9px 10px; font-size:14px; border:1.5px solid var(--line); border-radius:8px; background:#fff; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin:10px 0 4px; }
+  .chip { border:1.5px solid var(--line); background:#fff; border-radius:999px; padding:5px 13px; font-size:14px; cursor:pointer; }
+  .chip.active { background:var(--ink); color:#fff; border-color:var(--ink); }
+  h2.sec { font-size:22px; border-left:6px solid var(--accent); padding-left:10px; margin:30px 0 12px; }
+  h2.sec small { font-size:13px; color:var(--muted); font-weight:normal; margin-left:8px; }
+  .top3 { display:grid; gap:12px; }
+  .card { background:var(--card); border:1.5px solid var(--line); border-radius:12px; padding:18px 20px; margin-bottom:14px; }
+  .card.top { border:2px solid var(--accent); }
+  .card .rank { display:inline-block; background:var(--accent); color:#fff; font-size:12px; border-radius:6px; padding:2px 8px; margin-bottom:6px; }
+  .card h3 { margin:4px 0 8px; font-size:19px; line-height:1.45; }
+  .card .meta { font-size:13px; color:var(--muted); margin-bottom:8px; }
+  .card .meta .cat { display:inline-block; background:#f0e9dc; border-radius:6px; padding:1px 8px; margin-right:6px; }
+  .card p { margin:8px 0; }
+  .use { background:var(--use-bg); border-left:4px solid var(--gold); border-radius:0 8px 8px 0; padding:10px 14px; margin-top:12px; font-size:15px; }
+  .use b { display:block; font-size:14px; margin-bottom:2px; }
+  .src { font-size:14px; margin-top:10px; }
+  .src a { color:#1a5fb4; word-break:break-all; }
+  .none { color:var(--muted); border:1.5px dashed var(--line); border-radius:12px; padding:14px 18px; margin-bottom:14px; background:#fff; }
+  .empty { display:none; text-align:center; color:var(--muted); padding:30px 0; }
+  footer { border-top:3px double var(--ink); margin-top:40px; padding-top:16px; }
+  footer h2 { font-size:18px; margin:0 0 8px; }
+  footer ul { padding-left:20px; }
+  footer li { margin:4px 0; }
+  footer a { color:#1a5fb4; }
+  footer .note { font-size:13px; color:var(--muted); margin-top:12px; }
+  @media (max-width:600px){ .masthead h1{font-size:26px;} .card h3{font-size:17px;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="masthead">
+<div class="kicker">MUSE 每日晨報</div>
+<h1>教學科技與 AI 每日彙整</h1>
+<div class="date">2026 年 12 月 17 日（星期四）｜過去 24 小時為主，重大消息放寬到 48 小時</div>
+</header>
+<div class="toolbar">
+<input type="search" id="q" placeholder="搜尋標題與內文…" aria-label="搜尋">
+<select id="sort" aria-label="排序"><option value="new">日期：新到舊</option><option value="old">日期：舊到新</option></select>
+</div>
+<div class="chips" id="chips"></div>
+<section id="top3">
+<h2 class="sec">今日最值得看的 3 則</h2>
+<div class="top3" id="top3list"><article class="card top" data-date="2026-12-16" data-cat="AI 教學應用與 Agent" data-rank="0" data-top="1">
+<span class="rank">今日重點 1</span>
+<h3>Google 讓 K-12 學校可保留 Search、關掉 AI Overviews／AI Mode／Lens</h3>
+<div class="meta"><span class="cat">AI 教學應用與 Agent</span>Google Search／Gemini for Education｜2026-12-16</div>
+<p>未來幾個月，全球 K-12 管理員可依年級等學生群組，選擇不含 AI Overviews、AI Mode、Lens 的 Search，保留 Web、Images、Videos、News、Books 分頁；家長也能用 Family Link 設定。Google 同時試辦 Search 的 Guided Learning，逐步帶學生解題，但是否啟用由學校決定，Gemini 對學校仍預設關閉。台灣屬「全球 K-12」範圍，但官方未給台灣學校上線日期。</p>
+<div class="use"><b>課堂上可以這樣用</b>中小學資訊、國語、社會、自然查資料課，先用無 AI 摘要的 Search 練關鍵字與來源判讀，約 15–20 分鐘；高年級再對照 Guided Learning 的步驟。注意這是管理員設定，不是老師個人帳號按鈕，且尚未正式推出，不要先向家長承諾日期。</div>
+<div class="src">來源：<a href="https://blog.google/products-and-platforms/products/education/ai-products-controls/" target="_blank" rel="noopener">https://blog.google/products-and-platforms/products/education/ai-products-controls/</a></div>
+</article><article class="card top" data-date="2026-12-15" data-cat="Canva" data-rank="1" data-top="1">
+<span class="rank">今日重點 2</span>
+<h3>Canva Dream Lab 大改版：15+ 個 AI 模型一站生成圖片、影片與音樂</h3>
+<div class="meta"><span class="cat">Canva</span>Canva Dream Lab｜2026-12-15</div>
+<p>Canva 12/15 宣布（12/16 媒體報導）Dream Lab 從生圖擴充成圖片、影片、音訊一體的生成工作室，整合 15 個以上 Canva 與第三方模型，包含 OpenAI、ByteDance、ElevenLabs、MiniMax、Kling 等。可以先生成關鍵畫面，再轉成影片、加上音樂或音效，最後回到 Canva 編輯器剪輯、加字幕與調整尺寸。官方宣布目前開放 Free、Pro、Business 用戶，未把 Education 列入開放名單，學校帳號不一定看得到。</p>
+<div class="use"><b>課堂上可以這樣用</b>國小高年級到國中，國語／英語故事創作、自然科概念短片、社會科情境重現。老師先用個人 Free 帳號做一支 15–30 秒示範片（例如「水循環」分鏡圖轉影片），課堂花 10 分鐘播放並拆解分鏡與提示詞，學生再用紙本分鏡表設計自己的版本。先確認學校 Education 帳號是否真的有此功能，不要直接排成學生上機作業；不要上傳學生照片或個資；生成影片播出前老師要先看完。</div>
+<div class="src">來源：<a href="https://www.canva.com/newsroom/news/dream-lab-video-generation/" target="_blank" rel="noopener">https://www.canva.com/newsroom/news/dream-lab-video-generation/</a></div>
+</article><article class="card top" data-date="2026-12-17" data-cat="AI 教學應用與 Agent" data-rank="2" data-top="1">
+<span class="rank">今日重點 3</span>
+<h3>個人帳號 Gems 今天移除並轉成 Skills，教育帳號延至 2027 年 6 月</h3>
+<div class="meta"><span class="cat">AI 教學應用與 Agent</span>Gemini Gems／Skills｜2026-12-17</div>
+<p>18 歲以上個人 Google 帳號的 Gems 自 11-17 起唯讀，12-17 移除，Google 會自動轉成 Skills；Skills 不需 Google AI 訂閱即可使用，但每個 Skill 檔案上限 100MB，音訊、影片、舊 Office 格式與壓縮檔等可能不轉移。Workspace 教育帳號預計 2027 年 6 月才轉換。</p>
+<div class="use"><b>課堂上可以這樣用</b>有用個人帳號做「出題助教」「作文回饋」等 Gems 的中小學老師，今天先檢查 Customize → Skills 是否完整轉移，並備份指令與附件，約 15–30 分鐘。注意學校教育帳號不用跟著慌，但個人帳號未轉移的檔案在移除後可能拿不回。</div>
+<div class="src">來源：<a href="https://promptsaver.com/blog/gemini-gems-to-skills" target="_blank" rel="noopener">https://promptsaver.com/blog/gemini-gems-to-skills</a></div>
+</article></div>
+</section>
+<div id="sections"><section class="catsec" data-cat="Wordwall">
+<h2 class="sec">Wordwall<small>今日無重大更新</small></h2>
+<div class="none">今日無重大更新。</div>
+</section><section class="catsec" data-cat="Kahoot">
+<h2 class="sec">Kahoot</h2>
+<article class="card" data-date="2026-12-16" data-cat="Kahoot" data-rank="3" data-top="0">
+
+<h3>Kahoot AI 出題多了 Deep Dive：讓 AI 想久一點，出情境式、較嚴謹的題目</h3>
+<div class="meta"><span class="cat">Kahoot</span>Kahoot 官方說明｜2026-12-16</div>
+<p>Kahoot 官方更新頁 12/15 更新、AI 出題說明頁 12/16 更新：AI 產生器新增進階推理設定「Deep Dive」，給模型更多思考時間，適合複雜主題與情境式評量。建立模式可選 Quick（快）或 Deep dive（等久一點、題目品質較好），來源可為主題、PDF、網頁、Wikipedia、投影片等。此功能限有 Kahoot AI 產生器權限的方案；官方未逐項標示功能發布日。</p>
+<div class="use"><b>課堂上可以這樣用</b>國中為主，社會、自然、國文閱讀理解等需要情境判斷的科目。老師把一頁課文或講義 PDF 丟進去，用 Deep Dive 生成 5 題情境題，花約 10 分鐘逐題檢查答案與誘答選項，再用 8 分鐘全班作答＋講解。官方也提醒 AI 內容可能不準確或有偏誤，題目一定要老師審過；免費方案不一定有 AI 產生器，先確認帳號權限。</div>
+<div class="src">來源：<a href="https://support.kahoot.com/hc/en-us/articles/40803785990675-How-to-generate-a-kahoot-with-AI" target="_blank" rel="noopener">https://support.kahoot.com/hc/en-us/articles/40803785990675-How-to-generate-a-kahoot-with-AI</a></div>
+</article>
+</section><section class="catsec" data-cat="Wayground">
+<h2 class="sec">Wayground<small>今日無重大更新</small></h2>
+<div class="none">今日無重大更新。</div>
+</section><section class="catsec" data-cat="Padlet">
+<h2 class="sec">Padlet<small>今日無重大更新</small></h2>
+<div class="none">今日無重大更新。</div>
+</section><section class="catsec" data-cat="LoiLoNote">
+<h2 class="sec">LoiLoNote<small>今日無重大更新</small></h2>
+<div class="none">今日無重大更新。</div>
+</section><section class="catsec" data-cat="Canva">
+<h2 class="sec">Canva</h2>
+<article class="card" data-date="2026-12-15" data-cat="Canva" data-rank="1" data-top="1">
+
+<h3>Canva Dream Lab 大改版：15+ 個 AI 模型一站生成圖片、影片與音樂</h3>
+<div class="meta"><span class="cat">Canva</span>Canva Dream Lab｜2026-12-15</div>
+<p>Canva 12/15 宣布（12/16 媒體報導）Dream Lab 從生圖擴充成圖片、影片、音訊一體的生成工作室，整合 15 個以上 Canva 與第三方模型，包含 OpenAI、ByteDance、ElevenLabs、MiniMax、Kling 等。可以先生成關鍵畫面，再轉成影片、加上音樂或音效，最後回到 Canva 編輯器剪輯、加字幕與調整尺寸。官方宣布目前開放 Free、Pro、Business 用戶，未把 Education 列入開放名單，學校帳號不一定看得到。</p>
+<div class="use"><b>課堂上可以這樣用</b>國小高年級到國中，國語／英語故事創作、自然科概念短片、社會科情境重現。老師先用個人 Free 帳號做一支 15–30 秒示範片（例如「水循環」分鏡圖轉影片），課堂花 10 分鐘播放並拆解分鏡與提示詞，學生再用紙本分鏡表設計自己的版本。先確認學校 Education 帳號是否真的有此功能，不要直接排成學生上機作業；不要上傳學生照片或個資；生成影片播出前老師要先看完。</div>
+<div class="src">來源：<a href="https://www.canva.com/newsroom/news/dream-lab-video-generation/" target="_blank" rel="noopener">https://www.canva.com/newsroom/news/dream-lab-video-generation/</a></div>
+</article>
+</section><section class="catsec" data-cat="AI 新功能">
+<h2 class="sec">AI 新功能</h2>
+<article class="card" data-date="2026-12-16" data-cat="AI 新功能" data-rank="4" data-top="0">
+
+<h3>Gemini Notebook 推出 Immersive Audio Overviews，可加音樂、音效與多位說話者</h3>
+<div class="meta"><span class="cat">AI 新功能</span>Gemini Notebook（原 NotebookLM）｜2026-12-16</div>
+<p>新的 beta 沉浸式音訊格式可自訂音樂、音效、多位說話者、語言與口音，系統也會依來源建議格式，例如把單字筆記變語言課、課堂筆記變紀錄片式解說。未來幾週在 web 與 mobile 推給符合資格的 consumer、Workspace 與 Education 帳號，限 18 歲以上；官方未單獨說明台灣或免費額度。</p>
+<div class="use"><b>課堂上可以這樣用</b>教師先把課文、講義或校外教學資料做成 3–5 分鐘音訊，國中英文、國小社會／自然課前暖身約 10 分鐘，再讓學生抓 3 個關鍵詞。注意限 18 歲以上，宜由老師生成後播放；音效別蓋過內容，事實仍要回來源核對。</div>
+<div class="src">來源：<a href="https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/" target="_blank" rel="noopener">https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/</a></div>
+</article><article class="card" data-date="2026-12-16" data-cat="AI 新功能" data-rank="5" data-top="0">
+
+<h3>Gemini Live 1 與 Duplex 1 登場：能邊看、邊聽、邊說，還可主動插話提醒</h3>
+<div class="meta"><span class="cat">AI 新功能</span>Gemini Live 1／Duplex 1｜2026-12-16</div>
+<p>Live 1 是全球規模的即時語音模型，支援 70+ 語言與 2000+ 聲音，強化多步驟工具呼叫時的旁白，並已進入 Gemini app 的 Gemini Live；Duplex 1 是 Google 首個全雙工模型，可同時看畫面、聽與說話，在 AI Studio／Live Interactions API 提供，主要針對英文最佳化。台灣可用性與免費額度，報導未明說。</p>
+<div class="use"><b>課堂上可以這樣用</b>國中英文口說、自然實驗觀察，教師示範用鏡頭對著圖表或作品邊問邊答，約 10–15 分鐘，學生記錄 AI 哪裡聽錯。注意 Duplex 英文較穩、中文效果未驗證；教室收音與學生隱私先處理，不要讓全班同時對它說話。</div>
+<div class="src">來源：<a href="https://9to5google.com/2026/12/16/gemini-live-duplex-1/" target="_blank" rel="noopener">https://9to5google.com/2026/12/16/gemini-live-duplex-1/</a></div>
+</article><article class="card" data-date="2026-12-16" data-cat="AI 新功能" data-rank="6" data-top="0">
+
+<h3>Chrome 側邊欄被發現可直接用 Nano Banana 3 生圖，Google 尚未正式宣布</h3>
+<div class="meta"><span class="cat">AI 新功能</span>Gemini in Chrome／Nano Banana 3｜2026-12-16</div>
+<p>報導者在 Chrome Stable 159 的 Gemini 附件選單看到「Create image」，生成時顯示使用 Nano Banana 3，並可查看 Thinking steps。Google 尚未宣布此整合，推測為漸進推出，帳號與地區可用性可能不同；台灣與免費額度未明說。</p>
+<div class="use"><b>課堂上可以這樣用</b>教師備課時在瀏覽教材網頁的同時，生成國小國語故事圖、自然分類圖或海報草稿，約 10 分鐘。注意這不是官方全面上線消息，課堂示範前先用自己的帳號確認；中文字與圖中資訊仍要逐字校對。</div>
+<div class="src">來源：<a href="https://searchenginewatch.com/gemini-in-chrome-gets-nano-banana-3-image-generation/" target="_blank" rel="noopener">https://searchenginewatch.com/gemini-in-chrome-gets-nano-banana-3-image-generation/</a></div>
+</article><article class="card" data-date="2026-12-15" data-cat="AI 新功能" data-rank="9" data-top="0">
+
+<h3>Claude Science 搬進 Claude 網頁與桌面版，付費 beta、舊專案需自行搬移</h3>
+<div class="meta"><span class="cat">AI 新功能</span>Claude Science｜2026-12-15</div>
+<p>Claude Science 從獨立 app 移入 Claude web／desktop，保留科學資料庫搜尋、長時間分析等核心功能，Team／Enterprise 可分享協作；仍為付費方案 beta、價格不變。舊 app 的專案、對話與檔案存在原電腦，不會自動搬移，Pro／Max／Ultra／Team 的獨立 app 可用到 12-16。</p>
+<div class="use"><b>課堂上可以這樣用</b>國中自然、高中探究教師可示範查資料、整理實驗數據與產生圖表，約 20–30 分鐘；中小學課堂宜教師操作、學生判讀結果。注意不是免費工具，引用與數據來源要再核對，舊專案先搬移備份。</div>
+<div class="src">來源：<a href="https://aigemscout.com/news/claude-science-moves-into-claude-web-and-desktop" target="_blank" rel="noopener">https://aigemscout.com/news/claude-science-moves-into-claude-web-and-desktop</a></div>
+</article>
+</section><section class="catsec" data-cat="AI 教學應用與 Agent">
+<h2 class="sec">AI 教學應用與 Agent</h2>
+<article class="card" data-date="2026-12-16" data-cat="AI 教學應用與 Agent" data-rank="0" data-top="1">
+
+<h3>Google 讓 K-12 學校可保留 Search、關掉 AI Overviews／AI Mode／Lens</h3>
+<div class="meta"><span class="cat">AI 教學應用與 Agent</span>Google Search／Gemini for Education｜2026-12-16</div>
+<p>未來幾個月，全球 K-12 管理員可依年級等學生群組，選擇不含 AI Overviews、AI Mode、Lens 的 Search，保留 Web、Images、Videos、News、Books 分頁；家長也能用 Family Link 設定。Google 同時試辦 Search 的 Guided Learning，逐步帶學生解題，但是否啟用由學校決定，Gemini 對學校仍預設關閉。台灣屬「全球 K-12」範圍，但官方未給台灣學校上線日期。</p>
+<div class="use"><b>課堂上可以這樣用</b>中小學資訊、國語、社會、自然查資料課，先用無 AI 摘要的 Search 練關鍵字與來源判讀，約 15–20 分鐘；高年級再對照 Guided Learning 的步驟。注意這是管理員設定，不是老師個人帳號按鈕，且尚未正式推出，不要先向家長承諾日期。</div>
+<div class="src">來源：<a href="https://blog.google/products-and-platforms/products/education/ai-products-controls/" target="_blank" rel="noopener">https://blog.google/products-and-platforms/products/education/ai-products-controls/</a></div>
+</article><article class="card" data-date="2026-12-17" data-cat="AI 教學應用與 Agent" data-rank="2" data-top="1">
+
+<h3>個人帳號 Gems 今天移除並轉成 Skills，教育帳號延至 2027 年 6 月</h3>
+<div class="meta"><span class="cat">AI 教學應用與 Agent</span>Gemini Gems／Skills｜2026-12-17</div>
+<p>18 歲以上個人 Google 帳號的 Gems 自 11-17 起唯讀，12-17 移除，Google 會自動轉成 Skills；Skills 不需 Google AI 訂閱即可使用，但每個 Skill 檔案上限 100MB，音訊、影片、舊 Office 格式與壓縮檔等可能不轉移。Workspace 教育帳號預計 2027 年 6 月才轉換。</p>
+<div class="use"><b>課堂上可以這樣用</b>有用個人帳號做「出題助教」「作文回饋」等 Gems 的中小學老師，今天先檢查 Customize → Skills 是否完整轉移，並備份指令與附件，約 15–30 分鐘。注意學校教育帳號不用跟著慌，但個人帳號未轉移的檔案在移除後可能拿不回。</div>
+<div class="src">來源：<a href="https://promptsaver.com/blog/gemini-gems-to-skills" target="_blank" rel="noopener">https://promptsaver.com/blog/gemini-gems-to-skills</a></div>
+</article><article class="card" data-date="2026-12-15" data-cat="AI 教學應用與 Agent" data-rank="7" data-top="0">
+
+<h3>ChatGPT 把 Chat 與 Work 合併：同一對話可問問題、做簡報、改雲端檔案與操作瀏覽器</h3>
+<div class="meta"><span class="cat">AI 教學應用與 Agent</span>ChatGPT｜2026-12-15</div>
+<p>新體驗會依問題複雜度自動提高推理層級；Medium 以上推理時，模型可使用內建瀏覽器執行網頁任務，並建立或編輯雲端檔案。先推給 Plus、Pro、Business，Enterprise 先以 beta 由管理員控制；報導未提免費版，台灣上線時間也未明說。</p>
+<div class="use"><b>課堂上可以這樣用</b>教師備課可先討論國中社會／自然單元，再在同一對話要求整理成 5 張簡報與學習單，約 20 分鐘。注意這是付費方案功能，Agent 操作網頁或檔案前要檢查權限與結果，不要把學生個資丟進去自動處理。</div>
+<div class="src">來源：<a href="https://www.neowin.net/news/openai-merges-chat-and-work-into-a-single-chatgpt-experience/" target="_blank" rel="noopener">https://www.neowin.net/news/openai-merges-chat-and-work-into-a-single-chatgpt-experience/</a></div>
+</article><article class="card" data-date="2026-12-16" data-cat="AI 教學應用與 Agent" data-rank="8" data-top="0">
+
+<h3>ChatGPT Dots 可代寄 email 並處理回覆，寄件時預設表明 AI 身分並副本給使用者</h3>
+<div class="meta"><span class="cat">AI 教學應用與 Agent</span>ChatGPT Dots／Dotmail｜2026-12-16</div>
+<p>Dotmail 原本讓使用者寄信或轉寄給自己的 Dot 交辦任務，現在 Plus、Pro、Business 使用者可要求 Dot 主動寄信給第三方並處理回覆，不需開放自己的收件匣。預設會自我介紹並讓使用者在副本中；報導稱提供給 select users，台灣與免費額度未明說。</p>
+<div class="use"><b>課堂上可以這樣用</b>教師行政可先試用於非敏感的場地、講師聯繫或活動詢問，擬好對象與內容後再交辦，約 10 分鐘。注意不要用來寄學生成績、輔導紀錄或家長敏感訊息；寄出前與回覆後都要人工確認。</div>
+<div class="src">來源：<a href="https://www.gadgets360.com/ai/news/openai-chatgpt-dots-send-emails-replies-update-12471229/amp" target="_blank" rel="noopener">https://www.gadgets360.com/ai/news/openai-chatgpt-dots-send-emails-replies-update-12471229/amp</a></div>
+</article>
+</section><section class="catsec" data-cat="教學方法">
+<h2 class="sec">教學方法</h2>
+<article class="card" data-date="2026-12-16" data-cat="教學方法" data-rank="10" data-top="0">
+
+<h3>幾何課做成無障礙迷你高爾夫，數學算錯立刻看得見</h3>
+<div class="meta"><span class="cat">教學方法</span>Education Week｜2026-12-16</div>
+<p>美國威斯康辛州 Stevens Point Area Senior High School 的「Geometry in Construction」由數學與科技教育老師合教，學生設計並建造符合無障礙規範的 18 洞迷你高爾夫，12 月開放社區約 3,000 人遊玩。斜率、角度、面積算錯，球就推不上坡或進不了洞，修正不是為了分數、是為了真的能用。限制：學校尚未正式評估學業成效；「與一般數學班表現相當」是任課老師說法，屬個案報導、非實驗證據。</p>
+<div class="use"><b>課堂上可以這樣用</b>國中／高中數學＋生活科技或綜合活動，縮小版做 1 洞紙板／木條迷你高爾夫或無障礙坡道模型，2–4 節課。先算坡度與入射角再動手，試打失敗必須回頭改計算並記錄。注意工具安全與材料成本；評量同時看計算過程與成品可用性，不要只看好不好看。</div>
+<div class="src">來源：<a href="https://www.edweek.org/teaching-learning/how-an-unconventional-math-class-created-a-beloved-community-tradition/2026/12" target="_blank" rel="noopener">https://www.edweek.org/teaching-learning/how-an-unconventional-math-class-created-a-beloved-community-tradition/2026/12</a></div>
+</article><article class="card" data-date="2026-12-17" data-cat="教學方法" data-rank="11" data-top="0">
+
+<h3>教學生選「做不同工作」的資料，而不是只湊數量</h3>
+<div class="meta"><span class="cat">教學方法</span>Edutopia｜2026-12-17</div>
+<p>高中探究專題老師要求學生先把主題拆成小問題，再分辨每份資料的工作：解釋名詞／背景、提供證據、呈現圖表趨勢、提出反方觀點；學期專題要求至少 16 份不同類型來源，含 1 位真人專家訪談。寫作前逐份自問「這份資料幫我懂了什麼、漏了什麼、還需要什麼補」。限制：單一老師的學期專題實例，無成效數據；16 份的量對一般課堂太重，需縮減。</p>
+<div class="use"><b>課堂上可以這樣用</b>國中／高中社會、自然、國文專題或自主學習，1 節課先教分類、後續查資料時套用。縮減版要求 4 份：1 份背景、1 份數據／研究、1 份新聞或案例、1 份反方觀點，每份寫一句「它負責什麼、缺什麼」。注意先確認學校可用的資料庫與影片來源，避免學生卡在付費牆；用 AI 只 brainstorm 關鍵字與同義詞，不代寫內容。</div>
+<div class="src">來源：<a href="https://www.edutopia.org/article/teaching-high-school-students-choose-research-sources" target="_blank" rel="noopener">https://www.edutopia.org/article/teaching-high-school-students-choose-research-sources</a></div>
+</article><article class="card" data-date="2026-12-17" data-cat="教學方法" data-rank="12" data-top="0">
+
+<h3>觀課不要只給感覺：四種可留下來討論的課堂證據</h3>
+<div class="meta"><span class="cat">教學方法</span>Edutopia｜2026-12-17</div>
+<p>教學教練分享四種資料蒐集法：逐字記錄師生對話（scripting）、在教室平面圖追蹤老師移動路線、分析學生作品、訪談或問卷蒐集學生回饋；重點是觀課前先約定焦點，課後用證據討論「注意到什麼、好奇什麼」，而不是憑印象評斷。限制：教練個人實務分享，無研究設計。</p>
+<div class="use"><b>課堂上可以這樣用</b>中小學各科共備／觀議課，1 節觀課＋20 分鐘議課。先選一個焦點就好，例如只記錄「誰發言、發言幾次」或只畫老師走動路線，議課時先讀證據再談改法。注意事先徵得授課老師同意、焦點由授課者共同決定，避免變成考核。</div>
+<div class="src">來源：<a href="https://www.edutopia.org/article/data-driven-instructional-coaching/" target="_blank" rel="noopener">https://www.edutopia.org/article/data-driven-instructional-coaching/</a></div>
+</article><article class="card" data-date="2026-12-16" data-cat="教學方法" data-rank="13" data-top="0">
+
+<h3>AI 不代寫教案、只挑毛病：師培生的信心與 TPACK 自評上升</h3>
+<div class="meta"><span class="cat">教學方法</span>MDPI《Education Sciences》｜2026-12-16</div>
+<p>澳洲準實驗研究比較使用「AI Lesson-Planning Coach」的 27 名師培生與 35 名對照組：這個 AI 依教學理論批評學生自己寫的教案、不代寫，結果 TPACK 自我效能與備課信心顯著較高（d＝0.69、0.86），多數人會選擇性接受、修改或拒絕 AI 建議。限制：樣本小、非隨機分派、量的是自評信心不是實際教學成效；對象是師培生，不是中小學學生。</p>
+<div class="use"><b>課堂上可以這樣用</b>教師共備或師培／實習指導，各科皆可，20–30 分鐘一輪。老師先自己寫完教案草稿，再下指令要 AI「不要重寫，只指出目標、活動、評量不一致之處，並各給一個修改選項」，最後由老師逐條決定接受或拒絕並寫理由。注意不要把含學生個資的資料貼給 AI；AI 建議可能不符合課綱與班級實況。</div>
+<div class="src">來源：<a href="https://www.mdpi.com/2227-7102/16/12/2162" target="_blank" rel="noopener">https://www.mdpi.com/2227-7102/16/12/2162</a></div>
+</article><article class="card" data-date="2026-12-15" data-cat="教學方法" data-rank="14" data-top="0">
+
+<h3>低年級現場調查：螢幕、測驗與「家長分心」一起進教室</h3>
+<div class="meta"><span class="cat">教學方法</span>Education Week 調查｜2026-12-15</div>
+<p>今年秋天調查 800 多名學前至小三教育人員：多數仍用科技輔助閱讀與數學、66% 認為用量剛好；約半數幼兒園與小一老師每天必須照逐字稿式課程上課；多數幼兒園一年做 3 次以上標準化測驗且多在電腦上進行；80% 學校已提供家長生活自理指導。限制：美國自陳式調查，反映觀感非因果；12/15 發布、12/16 更新。</p>
+<div class="use"><b>課堂上可以這樣用</b>國小低年級導師與行政，班親會或親師溝通 10 分鐘。把「生活自理清單」（綁鞋帶、用剪刀、整理書包）與「在家螢幕約定」做成一頁給家長，課堂測驗前先讓孩子用 5 分鐘熟悉操作介面，避免把不會用滑鼠誤判成不會作答。注意談家長螢幕時用邀請語氣、不要指責。</div>
+<div class="src">來源：<a href="https://www.edweek.org/teaching-learning/screens-tests-and-distracted-parents-6-key-insights-into-early-learning/2026/12" target="_blank" rel="noopener">https://www.edweek.org/teaching-learning/screens-tests-and-distracted-parents-6-key-insights-into-early-learning/2026/12</a></div>
+</article>
+</section></div>
+<div class="empty" id="empty">找不到符合的內容，換個關鍵字或分類試試。</div>
+<footer>
+<h2>往期列表</h2>
+<ul>
+<li><a href="archive/2026-12-17.html">2026-12-17（最新一期）</a></li>
+<li><a href="archive/2026-12-16.html">2026-12-16</a></li>
+<li><a href="archive/2026-12-15.html">2026-12-15</a></li>
+<li><a href="archive/2026-12-14.html">2026-12-14</a></li>
+<li><a href="archive/2026-12-13.html">2026-12-13</a></li>
+<li><a href="archive/2026-12-12.html">2026-12-12</a></li>
+<li><a href="archive/2026-12-11.html">2026-12-11</a></li>
+<li><a href="archive/2026-12-10.html">2026-12-10（第一期）</a></li>
+</ul>
+<p class="note">資料來源皆為各平台官方公告或可信報導，摘要為繁體中文編譯，原始連結附於每則下方。Wordwall、Wayground、Padlet、LoiLoNote 今日無重大更新，如實標示、不硬湊。Google Classroom 今天沒有獨立的新功能宣布；Nano Banana 只有 Chrome 側邊欄被發現整合、尚未正式宣布。</p>
+</footer>
+</div>
+<script>
+const ORDER = ["Wordwall", "Kahoot", "Wayground", "Padlet", "LoiLoNote", "Canva", "AI 新功能", "AI 教學應用與 Agent", "教學方法"];
+let activeCat = "全部";
+const chipsEl = document.getElementById("chips");
+["全部","今日重點",...ORDER].forEach(c=>{
+  const b=document.createElement("button"); b.className="chip"+(c==="全部"?" active":""); b.textContent=c;
+  b.onclick=()=>{activeCat=c; document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("active",x===b)); render();};
+  chipsEl.appendChild(b);
+});
+function render(){
+  const q=(document.getElementById("q").value||"").trim().toLowerCase();
+  const sort=document.getElementById("sort").value;
+  const showTop = activeCat==="全部"||activeCat==="今日重點";
+  document.getElementById("top3").style.display = showTop ? "" : "none";
+  let visible = 0;
+  document.querySelectorAll("article.card").forEach(card=>{
+    const inTop = card.dataset.top==="1";
+    const catOk = activeCat==="全部" || (activeCat==="今日重點" ? inTop : card.dataset.cat===activeCat);
+    const qOk = !q || card.textContent.toLowerCase().includes(q);
+    const show = catOk && qOk;
+    card.style.display = show ? "" : "none";
+    if(show) visible++;
+  });
+  document.querySelectorAll("section.catsec").forEach(sec=>{
+    const anyCard = [...sec.querySelectorAll("article.card")].some(c=>c.style.display!=="none");
+    const note = sec.querySelector(".none");
+    const inScope = activeCat==="全部" || activeCat===sec.dataset.cat;
+    let showSec = false;
+    if(inScope){
+      if(anyCard) showSec = true;
+      else if(note && !q) { note.style.display=""; showSec = true; }
+    }
+    if(note && (!showSec || anyCard)) note.style.display = anyCard ? "none" : note.style.display;
+    sec.style.display = showSec ? "" : "none";
+  });
+  document.querySelectorAll("#top3list article.card").forEach(card=>{
+    if(card.style.display==="none") return;
+  });
+  sortCards(document.getElementById("top3list"), sort);
+  document.querySelectorAll("section.catsec").forEach(sec=>sortCards(sec, sort));
+  document.getElementById("empty").style.display = visible ? "none" : "block";
+  document.getElementById("sections").style.display = (activeCat==="今日重點") ? "none" : "";
+}
+function sortCards(container, sort){
+  const cards=[...container.querySelectorAll("article.card")];
+  cards.sort((a,b)=>{
+    const d = a.dataset.date.localeCompare(b.dataset.date);
+    const r = (+a.dataset.rank) - (+b.dataset.rank);
+    return sort==="new" ? (-d || r) : (d || r);
+  });
+  cards.forEach(c=>container.appendChild(c));
+}
+document.getElementById("q").addEventListener("input",render);
+document.getElementById("sort").addEventListener("change",render);
+render();
+
+
+
+
+
+
+</script>
+</body>
+</html>
