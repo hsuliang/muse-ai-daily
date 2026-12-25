@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>教學科技與 AI 每日彙整｜2026-12-24</title>
+<title>教學科技與 AI 每日彙整｜2026-12-25</title>
 <style>
   :root { --ink:#1c1a17; --paper:#fffdf6; --accent:#b3261e; --gold:#e8a100; --card:#ffffff; --line:#e5ddd0; --muted:#6b6259; --use-bg:#f4efe4; }
   * { box-sizing:border-box; }
@@ -49,7 +49,7 @@
 <header class="masthead">
 <div class="kicker">MUSE 每日晨報</div>
 <h1>教學科技與 AI 每日彙整</h1>
-<div class="date">2026 年 12 月 24 日（星期四）｜過去 24 小時為主，重大消息放寬到 48 小時</div>
+<div class="date">2026 年 12 月 25 日（星期五）｜過去 24 小時為主，重大消息放寬到 48 小時</div>
 </header>
 <div class="toolbar">
 <input type="search" id="q" placeholder="搜尋標題與內文…" aria-label="搜尋">
@@ -58,35 +58,49 @@
 <div class="chips" id="chips"></div>
 <section id="top3">
 <h2 class="sec">今日最值得看的 3 則</h2>
-<div class="top3" id="top3list"><article class="card top" data-date="2026-12-23" data-cat="AI 新功能" data-rank="0" data-top="1">
+<div class="top3" id="top3list"><article class="card top" data-date="2026-12-24" data-cat="教學方法" data-rank="0" data-top="1">
 <span class="rank">今日重點 1</span>
-<h3>Gemini 釋出 research-visuals：深度研究報告自動配圖表、地圖與剖面圖</h3>
-<div class="meta"><span class="cat">AI 新功能</span>Gemini／Nano Banana 3｜2026-12-23</div>
-<p>Gemini 團隊成員 Phil Schmid 12/23 在 X 宣布 research-visuals，是 deep-research 的配套 agent skill，專為 Gemini 4 Neon 設計：圖表用 HTML/SVG 精確呈現數據與流程，剖面圖用 Nano Banana 3 做透明去背再加 HTML 標籤，地圖與科學視覺直接用 Nano Banana 3 生成。兩個 skill 都從 google-gemini/demolab repo 以 npx skills add 安裝；貼文稱 40 個主題盲測中 97.5% 被偏好，但未說明評測方法。來源未寫地區、付費方案、教育帳號或台灣是否可用。</p>
-<div class="use"><b>課堂上可以這樣用</b>國中、高中自然、社會、資訊專題，備課 15 分鐘先用深度研究做一份範例報告，讓學生看圖表與剖面圖怎麼幫忙理解，再要求他們的專題至少有一張自己查證過的圖。注意這是給進階使用者安裝的 skill，不是學生打開 Gemini 就有的按鈕，不要寫進學生操作步驟；圖上的數字與標籤一定要回頭核對原始資料，好看不等於正確。</div>
-<div class="src">來源：<a href="https://ai-tracker.rootstudio.io/news/2026-12-23-gemini-research-visuals-skill" target="_blank" rel="noopener">https://ai-tracker.rootstudio.io/news/2026-12-23-gemini-research-visuals-skill</a></div>
-</article><article class="card top" data-date="2026-12-22" data-cat="AI 新功能" data-rank="1" data-top="1">
+<h3>給老師用的生成式 AI，真的能拉高學生成績——美國全國性證據</h3>
+<div class="meta"><span class="cat">教學方法</span>NBER Working Paper 36146｜2026-12-24</div>
+<p>NBER 工作論文用學區採購紀錄連結學校層級成績，以交錯採用的差異中之差異法估計：學區導入「教師端」AI 平台（備課、做教材、依學生需求調整內容）兩年後，數學與英語成績提高 0.066 個標準差，國中階段最大、達 0.136。校長回報更多差異化／小組教學，平台紀錄也顯示老師常拿 AI 客製教材；同時有 AI 研習支援的學校進步較多。限制：這是工作論文、非隨機實驗，不能完全排除學區本身條件差異；絕對幅度仍屬 modest。</p>
+<div class="use"><b>課堂上可以這樣用</b>國中小各科都適用：與其讓學生直接用 AI 寫作業，先把 AI 用在備課端——花 20 分鐘請 AI 把同一份教材改成基礎／進階兩版，課堂分組發放，再觀察哪一組卡住。注意研究裡有效的是「老師客製教材＋差異化教學＋研習支援」的組合，不是買了工具就有效；改出來的教材要自己核對正確性與難度。</div>
+<div class="src">來源：<a href="https://www.rfberlin.com/network-paper/the-effects-of-teacher-facing-generative-ai-national-k-12-evidence/" target="_blank" rel="noopener">https://www.rfberlin.com/network-paper/the-effects-of-teacher-facing-generative-ai-national-k-12-evidence/</a></div>
+</article><article class="card top" data-date="2026-12-24" data-cat="AI 新功能" data-rank="1" data-top="1">
 <span class="rank">今日重點 2</span>
-<h3>Claude Artifacts 可申請相機與麥克風，免費版也能做體感小工具</h3>
-<div class="meta"><span class="cat">AI 新功能</span>Claude Artifacts｜2026-12-22</div>
-<p>Anthropic 12/22 宣布，Claude 產出的 artifacts（對話旁的互動小工具）現在可申請相機／麥克風權限，做跟隨身體動作、回應聲音或音樂的應用，官方示範是體感操控的滑雪遊戲，並明說不需要 Opus 5.6。權限逐個 artifact 申請，瀏覽器與作業系統權限仍在上層把關；官方未說明影音在哪處理、保留多久。網頁版與桌面版、全方案含 Free，Enterprise 須管理員 opt-in；來源未寫地區、教育帳號或台灣可用性，也未提手機 App。</p>
-<div class="use"><b>課堂上可以這樣用</b>國小高年級到高中體育、音樂、資訊、綜合活動，老師先做一個 5 分鐘暖身小工具（例如跟著動作計數、拍手節奏回應）投影全班一起玩，再讓學生想自己科目能做什麼。注意相機麥克風牽涉隱私，不要讓學生用自己的臉與聲音去試來路不明的 artifact；先用老師的電腦示範，並講清楚權限彈窗要看懂再按允許。</div>
-<div class="src">來源：<a href="https://www.midnightai.dev/2026/12/claude-artifacts-camera-microphone-launc.html" target="_blank" rel="noopener">https://www.midnightai.dev/2026/12/claude-artifacts-camera-microphone-launc.html</a></div>
-</article><article class="card top" data-date="2026-12-23" data-cat="教學方法" data-rank="2" data-top="1">
+<h3>Gemini 在印度推出 Connected Apps：對話中直接用 Canva、Adobe 等 8 個 App</h3>
+<div class="meta"><span class="cat">AI 新功能</span>Gemini／Canva／Adobe｜2026-12-24</div>
+<p>Google 搜尋 AI Mode 與 Gemini App 新增 Connected Apps，首波在印度以英文於 Android／iOS 推出，串接 Canva、Adobe、YouTube Music、Calm 與多個在地購物／服務 App。在 AI Mode 打「@」選 App，或在 Gemini 設定中連接帳號，即可用自然語言在對話中完成設計邀請函、做播放清單等任務，結帳再跳回合作平台。台灣尚未開放，來源未寫台灣或教育帳號上線時間。</p>
+<div class="use"><b>課堂上可以這樣用</b>先當趨勢知道就好：之後老師可能在 Gemini 對話裡直接叫 Canva 做海報、叫 Adobe 修圖，少切換 App。現在課堂上先教學生「一句話交代清楚要做什麼、給誰看、什麼尺寸」的提示習慣，10 分鐘練習即可。注意台灣還沒開放，不要寫進學生操作步驟；連接帳號前也要先想清楚授權範圍。</div>
+<div class="src">來源：<a href="https://www.news18.com/tech/google-gemini-adds-8-apps-in-india-how-to-shop-design-and-more-without-switching-apps-shil-ws-el-10481695.html" target="_blank" rel="noopener">https://www.news18.com/tech/google-gemini-adds-8-apps-in-india-how-to-shop-design-and-more-without-switching-apps-shil-ws-el-10481695.html</a></div>
+</article><article class="card top" data-date="2026-12-24" data-cat="AI 新功能" data-rank="2" data-top="1">
 <span class="rank">今日重點 3</span>
-<h3>日本學校生成式 AI 指引改定案：明列依賴與跳過學習歷程風險</h3>
-<div class="meta"><span class="cat">教學方法</span>日本文部科學省｜2026-12-23</div>
-<p>日本文部科學省 12/23 向專家會議提出小學、國中與高中生成式 AI 使用指引改定案，預計在 2026 學年度內完成修訂。草案肯定 AI 用於蒐集、分析資訊與深化思考，也新增學生把 AI 當成人格對象而過度信賴、把思考與判斷交給 AI 導致學習歷程被省略、偏見被放大等風險；教師須依學習目的區分使用與不使用 AI 的場景，並指導學生查證、不可直接採用 AI 回答。這仍是指引草案，不是成效研究。</p>
-<div class="use"><b>課堂上可以這樣用</b>各科老師備課 10 分鐘借這個框架檢查自己的 AI 活動：這一節的學習目的是什麼、哪一段故意不用 AI、學生要留下什麼思考痕跡（草稿、查證紀錄、自己的判斷）。班級經營可用 15 分鐘跟學生約定「AI 可以幫忙想，不可以代替你想完」。注意這是日本草案、不是台灣規定，引用時講清楚是參考做法。</div>
-<div class="src">來源：<a href="https://www.asahi.com/articles/ASVDR2TYYVDRUTIL01GM.html?iref=ogimage_rek" target="_blank" rel="noopener">https://www.asahi.com/articles/ASVDR2TYYVDRUTIL01GM.html?iref=ogimage_rek</a></div>
+<h3>ChatGPT 與 Codex 新增專用聲音模型：文字生成音效、環境音、配樂與對白</h3>
+<div class="meta"><span class="cat">AI 新功能</span>ChatGPT／Codex｜2026-12-24</div>
+<p>OpenAI 12/24 公告 ChatGPT 與 Codex 可呼叫專門的音訊模型，用文字描述生成並分層混音音效、背景環境音、純器樂與合成語音，高傳真立體聲。所有付費方案（Go 起）於網頁與桌面版可用，ChatGPT 需用 Work 模式＋較高推理，Instant 不支援，API 尚未開放。不支援完整歌曲／歌詞／演唱與聲音複製，產出帶 SynthID 浮水印。</p>
+<div class="use"><b>課堂上可以這樣用</b>做教學影片、廣播劇、遊戲化教材的老師可以直接試：備課 15 分鐘用文字描述場景（例如「雨天的教室、遠處鐘聲、輕鋼琴」）生成配樂與音效，剪進影片。國語、英語、音樂、綜合活動都可用。注意免費版用不到、不能生成有歌詞的完整歌曲，也不要拿來模仿真人聲音；公開發布前留意浮水印與授權說明。</div>
+<div class="src">來源：<a href="https://dealcredo.com/updates/2026-12-24-chatgpt-and-codex-get-a-new-sound-model-for-effects-music-an/" target="_blank" rel="noopener">https://dealcredo.com/updates/2026-12-24-chatgpt-and-codex-get-a-new-sound-model-for-effects-music-an/</a></div>
 </article></div>
 </section>
 <div id="sections"><section class="catsec" data-cat="Wordwall">
 <h2 class="sec">Wordwall<small>今日無重大更新</small></h2>
 <div class="none">今日無重大更新。</div>
 </section><section class="catsec" data-cat="Kahoot">
-<h2 class="sec">Kahoot<small>今日無重大更新</small></h2>
-<div class="none">今日無重大更新。</div>
+<h2 class="sec">Kahoot</h2>
+<article class="card" data-date="2026-12-24" data-cat="Kahoot" data-rank="3" data-top="0">
+
+<h3>Kahoot 回顧 2026 年加入的合作夥伴學習內容：現成題庫清單</h3>
+<div class="meta"><span class="cat">Kahoot</span>Kahoot｜2026-12-24</div>
+<p>Kahoot 官方部落格 12/24 整理 2026 年新加入的合作夥伴現成題庫，含 Apple Music Classical、大都會歌劇院、MLB Clubhouse、Wiktionary、Crash Course、氣候變遷 podcast 等，另有忍者龜與海綿寶寶 study buddies。這是年度盤點文，內容多為今年稍早已上線的收藏，不是 12/24 新上線功能；進階夥伴內容需 AccessPass（Kahoot!+）。</p>
+<div class="use"><b>課堂上可以這樣用</b>音樂、英語、自然、體育老師花 10 分鐘瀏覽清單，挑一組現成題庫當課前暖身或段考後複習，省自己出題時間。注意先確認免費帳號能不能開、題目語言與程度合不合學生；英文題庫用在國小要先篩過，不要整包直接丟給學生。</div>
+<div class="src">來源：<a href="https://kahoot.com/blog/2026/12/24/learning-content-partner-collaborations-in-2026/" target="_blank" rel="noopener">https://kahoot.com/blog/2026/12/24/learning-content-partner-collaborations-in-2026/</a></div>
+</article><article class="card" data-date="2026-12-23" data-cat="Kahoot" data-rank="4" data-top="0">
+
+<h3>Kahoot! Impact：2026 年遊戲化學習研究回顧</h3>
+<div class="meta"><span class="cat">Kahoot</span>Kahoot｜2026-12-23</div>
+<p>Kahoot 官方部落格 12/23 彙整今年探索過的遊戲化學習研究：低風險練習能降低高壓課程的焦慮、匿名參與讓學生更敢答難題；字彙與醫學訓練研究顯示效果可延續到數週後；競爭偏好高低的學生在低風險複習中學習成效無明顯差異。屬研究整理／教學方法類，不是產品更新，且為平台自家彙整，引用時宜留意立場。</p>
+<div class="use"><b>課堂上可以這樣用</b>各科複習課可用：把 Kahoot 定位成「低風險練習」而非排名比賽，10–15 分鐘一輪、答錯不扣平時成績，並善用匿名或暱稱讓不敢舉手的學生也作答。注意排行榜對競爭敏感的學生仍有壓力，可考慮關閉或弱化排名，重點放在答錯題的講解。</div>
+<div class="src">來源：<a href="https://kahoot.com/blog/2026/12/23/kahoot-impact-what-a-year-of-research-taught-us-about-game-based-learning/" target="_blank" rel="noopener">https://kahoot.com/blog/2026/12/23/kahoot-impact-what-a-year-of-research-taught-us-about-game-based-learning/</a></div>
+</article>
 </section><section class="catsec" data-cat="Wayground">
 <h2 class="sec">Wayground<small>今日無重大更新</small></h2>
 <div class="none">今日無重大更新。</div>
@@ -101,110 +115,104 @@
 <div class="none">今日無重大更新。</div>
 </section><section class="catsec" data-cat="AI 新功能">
 <h2 class="sec">AI 新功能</h2>
-<article class="card" data-date="2026-12-23" data-cat="AI 新功能" data-rank="0" data-top="1">
+<article class="card" data-date="2026-12-24" data-cat="AI 新功能" data-rank="1" data-top="1">
 
-<h3>Gemini 釋出 research-visuals：深度研究報告自動配圖表、地圖與剖面圖</h3>
-<div class="meta"><span class="cat">AI 新功能</span>Gemini／Nano Banana 3｜2026-12-23</div>
-<p>Gemini 團隊成員 Phil Schmid 12/23 在 X 宣布 research-visuals，是 deep-research 的配套 agent skill，專為 Gemini 4 Neon 設計：圖表用 HTML/SVG 精確呈現數據與流程，剖面圖用 Nano Banana 3 做透明去背再加 HTML 標籤，地圖與科學視覺直接用 Nano Banana 3 生成。兩個 skill 都從 google-gemini/demolab repo 以 npx skills add 安裝；貼文稱 40 個主題盲測中 97.5% 被偏好，但未說明評測方法。來源未寫地區、付費方案、教育帳號或台灣是否可用。</p>
-<div class="use"><b>課堂上可以這樣用</b>國中、高中自然、社會、資訊專題，備課 15 分鐘先用深度研究做一份範例報告，讓學生看圖表與剖面圖怎麼幫忙理解，再要求他們的專題至少有一張自己查證過的圖。注意這是給進階使用者安裝的 skill，不是學生打開 Gemini 就有的按鈕，不要寫進學生操作步驟；圖上的數字與標籤一定要回頭核對原始資料，好看不等於正確。</div>
-<div class="src">來源：<a href="https://ai-tracker.rootstudio.io/news/2026-12-23-gemini-research-visuals-skill" target="_blank" rel="noopener">https://ai-tracker.rootstudio.io/news/2026-12-23-gemini-research-visuals-skill</a></div>
-</article><article class="card" data-date="2026-12-22" data-cat="AI 新功能" data-rank="1" data-top="1">
+<h3>Gemini 在印度推出 Connected Apps：對話中直接用 Canva、Adobe 等 8 個 App</h3>
+<div class="meta"><span class="cat">AI 新功能</span>Gemini／Canva／Adobe｜2026-12-24</div>
+<p>Google 搜尋 AI Mode 與 Gemini App 新增 Connected Apps，首波在印度以英文於 Android／iOS 推出，串接 Canva、Adobe、YouTube Music、Calm 與多個在地購物／服務 App。在 AI Mode 打「@」選 App，或在 Gemini 設定中連接帳號，即可用自然語言在對話中完成設計邀請函、做播放清單等任務，結帳再跳回合作平台。台灣尚未開放，來源未寫台灣或教育帳號上線時間。</p>
+<div class="use"><b>課堂上可以這樣用</b>先當趨勢知道就好：之後老師可能在 Gemini 對話裡直接叫 Canva 做海報、叫 Adobe 修圖，少切換 App。現在課堂上先教學生「一句話交代清楚要做什麼、給誰看、什麼尺寸」的提示習慣，10 分鐘練習即可。注意台灣還沒開放，不要寫進學生操作步驟；連接帳號前也要先想清楚授權範圍。</div>
+<div class="src">來源：<a href="https://www.news18.com/tech/google-gemini-adds-8-apps-in-india-how-to-shop-design-and-more-without-switching-apps-shil-ws-el-10481695.html" target="_blank" rel="noopener">https://www.news18.com/tech/google-gemini-adds-8-apps-in-india-how-to-shop-design-and-more-without-switching-apps-shil-ws-el-10481695.html</a></div>
+</article><article class="card" data-date="2026-12-24" data-cat="AI 新功能" data-rank="2" data-top="1">
 
-<h3>Claude Artifacts 可申請相機與麥克風，免費版也能做體感小工具</h3>
-<div class="meta"><span class="cat">AI 新功能</span>Claude Artifacts｜2026-12-22</div>
-<p>Anthropic 12/22 宣布，Claude 產出的 artifacts（對話旁的互動小工具）現在可申請相機／麥克風權限，做跟隨身體動作、回應聲音或音樂的應用，官方示範是體感操控的滑雪遊戲，並明說不需要 Opus 5.6。權限逐個 artifact 申請，瀏覽器與作業系統權限仍在上層把關；官方未說明影音在哪處理、保留多久。網頁版與桌面版、全方案含 Free，Enterprise 須管理員 opt-in；來源未寫地區、教育帳號或台灣可用性，也未提手機 App。</p>
-<div class="use"><b>課堂上可以這樣用</b>國小高年級到高中體育、音樂、資訊、綜合活動，老師先做一個 5 分鐘暖身小工具（例如跟著動作計數、拍手節奏回應）投影全班一起玩，再讓學生想自己科目能做什麼。注意相機麥克風牽涉隱私，不要讓學生用自己的臉與聲音去試來路不明的 artifact；先用老師的電腦示範，並講清楚權限彈窗要看懂再按允許。</div>
-<div class="src">來源：<a href="https://www.midnightai.dev/2026/12/claude-artifacts-camera-microphone-launc.html" target="_blank" rel="noopener">https://www.midnightai.dev/2026/12/claude-artifacts-camera-microphone-launc.html</a></div>
-</article><article class="card" data-date="2026-12-23" data-cat="AI 新功能" data-rank="3" data-top="0">
-
-<h3>Gemini 開始 beta 讀取與搜尋 Google Messages 簡訊</h3>
-<div class="meta"><span class="cat">AI 新功能</span>Gemini（美國 beta）｜2026-12-23</div>
-<p>Gemini 新增 Google Messages 連接器 beta，可搜尋、摘要簡訊對話，並從訊息中撈出航班、門禁碼、餐廳推薦、計畫等資訊做個人化回答，也能與 Gmail、Calendar、Photos、Maps 等已連接服務合併使用；先前版本只有幫忙寫並送出。Google 稱訊息歷史留在 Private AI Compute、只取與請求相關的訊息，首次同步通常需數小時。僅限美國英文、未鎖機的 Android 17+ 旗艦手機，台灣不在此 beta 範圍。</p>
-<div class="use"><b>課堂上可以這樣用</b>國中、高中資訊科技或公民用 10 分鐘討論「AI 讀你的簡訊換方便，代價是什麼」，讓學生列出哪些訊息絕不該被 AI 搜尋（驗證碼、家人對話、學校通知）。注意台灣還不能用，課堂只當隱私與授權的討論案例，不要叫學生去綁定或開啟任何連接器。</div>
-<div class="src">來源：<a href="https://pivotnews.ai/five/google-begins-beta-letting-gemini-read-and-search-google" target="_blank" rel="noopener">https://pivotnews.ai/five/google-begins-beta-letting-gemini-read-and-search-google</a></div>
-</article><article class="card" data-date="2026-12-22" data-cat="AI 新功能" data-rank="4" data-top="0">
-
-<h3>ChatGPT Office 外掛新增跨裝置共享對話紀錄，免費版也有</h3>
-<div class="meta"><span class="cat">AI 新功能</span>ChatGPT for Microsoft Office｜2026-12-22</div>
-<p>OpenAI 更新 Excel、Word、PowerPoint 的 ChatGPT 外掛，新對話會同步到所有裝置的 ChatGPT 歷史紀錄，可在手機開始、到文件裡接續，反之亦然。限制包括 Excel 對話不能存取記憶（Word／PowerPoint 可以）、Google Sheets 外掛不在此更新內、複雜格式與圖表可能需手動修正。所有方案含 Free、逐步推出；來源未寫地區、台灣與教育帳號適用情形。</p>
-<div class="use"><b>課堂上可以這樣用</b>老師備課做講義、簡報、成績表時，可先在手機把想法聊出大綱，回電腦在 Word／PowerPoint 裡接著改，省去複製貼上，約省 5–10 分鐘。注意 Excel 版沒有記憶，重要設定每次要重講；產出的格式與圖表務必自己檢查，學生個資與成績不要貼進去。</div>
-<div class="src">來源：<a href="https://softwaredevelopment.hu/articles/chatgpt-office-shared-history/" target="_blank" rel="noopener">https://softwaredevelopment.hu/articles/chatgpt-office-shared-history/</a></div>
+<h3>ChatGPT 與 Codex 新增專用聲音模型：文字生成音效、環境音、配樂與對白</h3>
+<div class="meta"><span class="cat">AI 新功能</span>ChatGPT／Codex｜2026-12-24</div>
+<p>OpenAI 12/24 公告 ChatGPT 與 Codex 可呼叫專門的音訊模型，用文字描述生成並分層混音音效、背景環境音、純器樂與合成語音，高傳真立體聲。所有付費方案（Go 起）於網頁與桌面版可用，ChatGPT 需用 Work 模式＋較高推理，Instant 不支援，API 尚未開放。不支援完整歌曲／歌詞／演唱與聲音複製，產出帶 SynthID 浮水印。</p>
+<div class="use"><b>課堂上可以這樣用</b>做教學影片、廣播劇、遊戲化教材的老師可以直接試：備課 15 分鐘用文字描述場景（例如「雨天的教室、遠處鐘聲、輕鋼琴」）生成配樂與音效，剪進影片。國語、英語、音樂、綜合活動都可用。注意免費版用不到、不能生成有歌詞的完整歌曲，也不要拿來模仿真人聲音；公開發布前留意浮水印與授權說明。</div>
+<div class="src">來源：<a href="https://dealcredo.com/updates/2026-12-24-chatgpt-and-codex-get-a-new-sound-model-for-effects-music-an/" target="_blank" rel="noopener">https://dealcredo.com/updates/2026-12-24-chatgpt-and-codex-get-a-new-sound-model-for-effects-music-an/</a></div>
 </article>
 </section><section class="catsec" data-cat="AI 教學應用與 Agent">
 <h2 class="sec">AI 教學應用與 Agent</h2>
-<article class="card" data-date="2026-12-22" data-cat="AI 教學應用與 Agent" data-rank="5" data-top="0">
+<article class="card" data-date="2026-12-23" data-cat="AI 教學應用與 Agent" data-rank="5" data-top="0">
 
-<h3>Claude Projects 之間可互相傳訊息（beta，付費個人方案）</h3>
-<div class="meta"><span class="cat">AI 教學應用與 Agent</span>Claude Projects｜2026-12-22</div>
-<p>新版 Claude Projects（有 coordinator 加平行 threads 的版本）之間可傳訊息：傳遞決策、提問或交辦工作，接收方以自己的 instructions／memory／repo 回答，回復回到原對話。第一次傳訊給某專案需使用者核准（Allow once／Always allow／Deny），每專案可關閉此功能；Anthropic 未公布額外價格、配額或訊息上限，beta 期間行為可能變更。僅 Pro／Max／Ultra 個人付費方案 beta，Team／Enterprise 未列，來源未寫台灣與教育帳號條件。</p>
-<div class="use"><b>課堂上可以這樣用</b>教師研習或高中資訊用 15 分鐘示範 Agent 協作的概念：一個專案管課程大綱、一個管評量，出題前先互相問清楚範圍，人只在第一次授權與最後檢查把關。注意這是付費 beta、學生帳號多半沒有，不要設計成必做作業；「Always allow」要謹慎，專案裡若有學生資料更不能亂開。</div>
-<div class="src">來源：<a href="https://www.datastudios.org/post/claude-projects-message-each-other-beta-pro-max-ultra" target="_blank" rel="noopener">https://www.datastudios.org/post/claude-projects-message-each-other-beta-pro-max-ultra</a></div>
-</article><article class="card" data-date="2026-12-23" data-cat="AI 教學應用與 Agent" data-rank="6" data-top="0">
+<h3>Claude 新增 Saved Logins：可保存帳密、代使用者登入網站完成任務</h3>
+<div class="meta"><span class="cat">AI 教學應用與 Agent</span>Claude｜2026-12-23</div>
+<p>Anthropic 12/23 公告 Claude 執行任務遇到登入畫面時，使用者可透過安全卡片輸入帳密並選擇保存，之後 Claude 能代為登入繼續任務；預設每次登入都要批准，也可開 Always Allow。Beta 先給美國 Pro／Max／Ultra，支援 Web、macOS、iOS 與 Claude Duet。風險：登入後 Claude 能看見並操作帳號內內容，雲端瀏覽器最長可保持登入 7 天，Anthropic 也提醒 prompt injection 風險。</p>
+<div class="use"><b>課堂上可以這樣用</b>老師自己用 agent 處理行政時先知道這條界線：方便歸方便，學校帳號、成績系統、含學生資料的平台不要交給 agent 代登入。課堂上可花 10 分鐘用這個例子教資訊安全——「讓 AI 幫你登入」等於把鑰匙交出去，批准前先想它能看到什麼。注意目前僅美國付費方案 beta，台灣與教育帳號未公告。</div>
+<div class="src">來源：<a href="https://www.gadgets360.com/ai/news/5-claude-gets-saved-logins-feature-to-sign-in-to-websites-automatically-12507669" target="_blank" rel="noopener">https://www.gadgets360.com/ai/news/5-claude-gets-saved-logins-feature-to-sign-in-to-websites-automatically-12507669</a></div>
+</article><article class="card" data-date="2026-12-24" data-cat="AI 教學應用與 Agent" data-rank="6" data-top="0">
 
-<h3>Google Research：Gemini agents 提分子結構，模擬器驗證 NMR 證據</h3>
-<div class="meta"><span class="cat">AI 教學應用與 Agent</span>Google Research｜2026-12-23</div>
-<p>Google Research 12/23 發表一套系統，由 Gemini agents 提出分子結構候選，再由獨立模擬器檢查哪個符合證據；輸入為分子式、實驗溶劑與整理好的一維氫／碳 NMR 峰值清單。20 種化合物測試中，正確鍵結排列有 19 種排第一、20 種全進前三。這是研究發表，來源未寫是否開放使用、地區、付費或教育帳號條件。</p>
-<div class="use"><b>課堂上可以這樣用</b>高中化學、資訊科技用 15 分鐘講一個關鍵觀念：AI 負責提候選答案，另一個工具負責驗證，兩者分工才可靠；讓學生把自己的專題也拆成「生成」與「檢查」兩步。注意這不是課堂能直接用的工具，不要宣稱學生能拿它解題，重點在驗證流程的思維。</div>
-<div class="src">來源：<a href="https://runtimewire.com/article/google-pairs-gemini-agents-with-a-simulator-to-check-proposed-structures-against" target="_blank" rel="noopener">https://runtimewire.com/article/google-pairs-gemini-agents-with-a-simulator-to-check-proposed-structures-against</a></div>
-</article><article class="card" data-date="2026-12-23" data-cat="AI 教學應用與 Agent" data-rank="7" data-top="0">
+<h3>GitHub Copilot for JetBrains 新增 cron 排程自動化與 MCP elicitation</h3>
+<div class="meta"><span class="cat">AI 教學應用與 Agent</span>GitHub Copilot｜2026-12-24</div>
+<p>Copilot 的 JetBrains 外掛 12/24 推出預覽版 Automations，可用 cron 表達式排程 agent 任務、並可中途停止執行中的任務；遠端工作階段改為雙向共享。MCP 伺服器需要輸入時，agent 會在對話中跳出表單或瀏覽器連結讓人填答；assisted approvals 正式 GA，工具批准提示新增「附留言拒絕」與「複製指令」。</p>
+<div class="use"><b>課堂上可以這樣用</b>資訊老師或自己寫教學小工具的老師可參考這個趨勢：agent 任務可以排程自動跑、需要人決定時跳表單問你，而不是默默做完。課堂上教自動化概念時，用 10 分鐘示範「排程＋人工批准」這兩個觀念即可，不必真的裝 JetBrains。注意這是預覽版開發者功能，學生帳號與學校電腦未必可用。</div>
+<div class="src">來源：<a href="https://aicoder.com/news/news-20261225-github-copilot-jetbrains-cron-automations-mcp-elicitation" target="_blank" rel="noopener">https://aicoder.com/news/news-20261225-github-copilot-jetbrains-cron-automations-mcp-elicitation</a></div>
+</article><article class="card" data-date="2026-12-24" data-cat="AI 教學應用與 Agent" data-rank="7" data-top="0">
 
-<h3>開源個人 agent Nod 推出多 agent 團隊模式，行動前仍先問人</h3>
-<div class="meta"><span class="cat">AI 教學應用與 Agent</span>n8n Labs／Nod｜2026-12-23</div>
-<p>n8n Labs 的開源個人 agent Nod 12/23 新增 multi-agent Bots：每個工作一個專屬 bot，各有自己的對話、頭像、模型與 instructions，但共享同一份 memory 與 vault，且行動前仍會先詢問使用者。開源自架免費（自付基礎設施／模型成本），n8n 雲端方案另計；來源未寫地區、教育帳號或台灣限制。</p>
-<div class="use"><b>課堂上可以這樣用</b>高中資訊科技或教師研習用 20 分鐘對照「一個全能助理」與「一組分工 bot」的差別，讓學生為班級活動設計三個角色（蒐集、整理、檢查）並寫出各自的 instructions。注意自架需要技術能力與成本，不適合直接叫中小學生安裝；課堂用紙上設計即可，重點是分工與確認點。</div>
-<div class="src">來源：<a href="https://siloadout.com/releases/2026-12-23-nod-multi-agent-teams-n8n-labs/" target="_blank" rel="noopener">https://siloadout.com/releases/2026-12-23-nod-multi-agent-teams-n8n-labs/</a></div>
+<h3>OpenAI Agents SDK for Python v0.30.0：可即時插話修正執行中的 agent</h3>
+<div class="meta"><span class="cat">AI 教學應用與 Agent</span>OpenAI Agents SDK｜2026-12-24</div>
+<p>開源 Agents SDK 12/24 新增 RunInputQueue，開發者可在 agent 執行中途送入補充或修正指令，不必取消重跑。另有 beta 版 reasoning deadlines：思考逾時後可保留進度續跑；guardrail 輸入格式可設定，並修復 session、sandbox 快照與 handoff 等 40 多處穩定性問題。屬開發者工具，但「agent 跑到一半可以被導正」是自動化流程的重要趨勢。</p>
+<div class="use"><b>課堂上可以這樣用</b>高中資訊、專題課可借這個概念教「人機協作」：好的 agent 流程要能中途被修正，而不是一次下完指令就放生。花 15 分鐘讓學生討論：哪些步驟該讓 AI 自己跑、哪些一定要人插話確認。注意這是寫程式用的 SDK，不是學生打開就能用的產品，不要排進一般課堂操作。</div>
+<div class="src">來源：<a href="https://vibecoding.inc/articles/openai-ships-agents-sdk-for-python-v0-30-0-with-live-input-steering" target="_blank" rel="noopener">https://vibecoding.inc/articles/openai-ships-agents-sdk-for-python-v0-30-0-with-live-input-steering</a></div>
+</article><article class="card" data-date="2026-12-23" data-cat="AI 教學應用與 Agent" data-rank="8" data-top="0">
+
+<h3>Google Creative Lab 開源 GemJam：8 個教 agent 做音樂的 skills</h3>
+<div class="meta"><span class="cat">AI 教學應用與 Agent</span>Google Creative Lab／GemJam｜2026-12-23</div>
+<p>Google Creative Lab 12/22 於 X 公告、12/23 媒體報導：免費開源（Apache 2.0）的 8 個 agent skills，讓 coding agent 能做樂理與 MIDI、五線譜排版、piano roll、Web Audio 播放、互動鋼琴鍵盤、MIDI 錄製與演奏評分、Gemini 生成練習題、錄音和弦分析，並附 5 個範例 App。把 skill 資料夾複製到專案即可，repo 含 Antigravity 的 plugin manifest；Gemini 相關功能需自備 API key。</p>
+<div class="use"><b>課堂上可以這樣用</b>音樂老師或跨領域專題老師可先玩範例 App：互動鍵盤、和弦分析這類小工具，備課 20 分鐘試玩後挑一個進課堂當練習站。資訊＋音樂合科專題也能讓學生看 agent 怎麼用 skills 組出工具。注意需要 coding agent 環境與 API key，屬於老師先探索、不是學生直接操作的教材。</div>
+<div class="src">來源：<a href="https://muzer.ai/news/google-creative-lab-gemjam-agent-skills-music-theory-web-audio" target="_blank" rel="noopener">https://muzer.ai/news/google-creative-lab-gemjam-agent-skills-music-theory-web-audio</a></div>
+</article><article class="card" data-date="2026-12-23" data-cat="AI 教學應用與 Agent" data-rank="9" data-top="0">
+
+<h3>印度推出 3–8 年級「運算思維與 AI」教材＋NavneetAI 學習 App</h3>
+<div class="meta"><span class="cat">AI 教學應用與 Agent</span>Navneet／IIT Gandhinagar｜2026-12-23</div>
+<p>印度 Navneet 與 IIT Gandhinagar 12/23 推出對齊 CBSE 課程的 Thinking Machine – CT &amp; AI 系列教材，強調先懂 AI 怎麼運作、批判與負責任使用，而不只是操作工具，含 CT 技能對照、高層次思考題與解答。同時推出 NavneetAI (Learners) App，定位為「思考夥伴」而非答案機，支援 22 種印度語言。屬廠商新聞稿，成效未經獨立驗證。</p>
+<div class="use"><b>課堂上可以這樣用</b>國小高年級到國中資訊課可借它的課程邏輯：先教 AI 怎麼運作、再教怎麼用，練習題設計成「思考夥伴」式提問而不是直接給答案。花一節課讓學生比較「問答案」與「問提示」兩種問法的差別。注意這是印度教材與新聞稿，內容不能直接搬進台灣課堂，借架構就好。</div>
+<div class="src">來源：<a href="https://www.maharashtrasamachar.com/news/navneet-education-and-iit-gandhinagar-bring-computational-thinking-and-ai-learning-to-school-classrooms20261223134437/" target="_blank" rel="noopener">https://www.maharashtrasamachar.com/news/navneet-education-and-iit-gandhinagar-bring-computational-thinking-and-ai-learning-to-school-classrooms20261223134437/</a></div>
 </article>
 </section><section class="catsec" data-cat="教學方法">
 <h2 class="sec">教學方法</h2>
-<article class="card" data-date="2026-12-23" data-cat="教學方法" data-rank="2" data-top="1">
+<article class="card" data-date="2026-12-24" data-cat="教學方法" data-rank="0" data-top="1">
 
-<h3>日本學校生成式 AI 指引改定案：明列依賴與跳過學習歷程風險</h3>
-<div class="meta"><span class="cat">教學方法</span>日本文部科學省｜2026-12-23</div>
-<p>日本文部科學省 12/23 向專家會議提出小學、國中與高中生成式 AI 使用指引改定案，預計在 2026 學年度內完成修訂。草案肯定 AI 用於蒐集、分析資訊與深化思考，也新增學生把 AI 當成人格對象而過度信賴、把思考與判斷交給 AI 導致學習歷程被省略、偏見被放大等風險；教師須依學習目的區分使用與不使用 AI 的場景，並指導學生查證、不可直接採用 AI 回答。這仍是指引草案，不是成效研究。</p>
-<div class="use"><b>課堂上可以這樣用</b>各科老師備課 10 分鐘借這個框架檢查自己的 AI 活動：這一節的學習目的是什麼、哪一段故意不用 AI、學生要留下什麼思考痕跡（草稿、查證紀錄、自己的判斷）。班級經營可用 15 分鐘跟學生約定「AI 可以幫忙想，不可以代替你想完」。注意這是日本草案、不是台灣規定，引用時講清楚是參考做法。</div>
-<div class="src">來源：<a href="https://www.asahi.com/articles/ASVDR2TYYVDRUTIL01GM.html?iref=ogimage_rek" target="_blank" rel="noopener">https://www.asahi.com/articles/ASVDR2TYYVDRUTIL01GM.html?iref=ogimage_rek</a></div>
-</article><article class="card" data-date="2026-12-23" data-cat="教學方法" data-rank="8" data-top="0">
-
-<h3>AI 輔助 STEAM 課程準實驗：後測與專題較高，但僅單一學校</h3>
-<div class="meta"><span class="cat">教學方法</span>Humanities and Social Sciences Communications｜2026-12-23</div>
-<p>12/23 發表的研究在中國浙江一所中學進行（實際教學於 2024 年 3–5 月）：九年級 AI 輔助組 247 人、對照組 240 人，STEAM 內容與專題相同，AI 組用 GPT-3.5 做文獻探究、方案比較與作品修訂，對照組不用生成式 AI。控制前測後 AI 組客觀後測調整後高 1.39 分（95% CI 0.83–1.95），專題作品效果量 d=0.42，88.26% 表示滿意或非常滿意。限制是準實驗、單一學校與舊版 GPT-3.5，作者用「正相關」表述，不宜推論所有 STEAM 課程都一樣。</p>
-<div class="use"><b>課堂上可以這樣用</b>國中 STEAM／自然／生活科技專題可借它的用法分工：AI 只用在查資料、比較方案、修訂作品三個點，每次使用要留下「我採納了什麼、為什麼」，專題 2–3 節課。注意不要把分數差距講成保證有效；評分時把 AI 使用紀錄與學生自己的判斷分開看，並安排無 AI 的口頭答辯確認理解。</div>
-<div class="src">來源：<a href="https://www.nature.com/articles/s41599-026-10235-2" target="_blank" rel="noopener">https://www.nature.com/articles/s41599-026-10235-2</a></div>
-</article><article class="card" data-date="2026-12-21" data-cat="教學方法" data-rank="9" data-top="0">
-
-<h3>中學教師整合生成式 AI：備課多屬增益，學生活動分布較廣</h3>
-<div class="meta"><span class="cat">教學方法</span>Levy-Nadav 等研究｜2026-12-21</div>
-<p>12/21 整理頁介紹 Levy-Nadav、Shamir-Inbal 與 Blau 的研究：訪談 17 位自行採用生成式 AI 的中學教師，以 SAMR 框架分類 91 項教學活動；教師自己的備課與評量設計多落在「增益」層次，學生課堂活動則分布於替代、增益、修改與重新定義四層。教師普遍認為須檢查 AI 的不準確、偏見與倫理，也質疑學生在家可用 AI 時家庭作業作為總結性評量的意義。限制包括早期採用者自願樣本、單一時間點、活動多為自陳、未實際觀察課堂，資料來自 ChatGPT 3.5 推出約七個月後。</p>
-<div class="use"><b>課堂上可以這樣用</b>教師社群研習 30 分鐘：每位老師拿自己一項 AI 活動用 SAMR 分類，看看是不是都停在備課增益，再挑一項改成學生真正做新任務的版本。各科皆可。注意 SAMR 不是越高越好，重點是學習目的；家庭作業若學生能用 AI 代寫，就改成課堂完成或附過程紀錄。</div>
-<div class="src">來源：<a href="https://edtechdev.github.io/aied/articles/levy-nadav-teachers-perspectives-practices-regarding-integration-2026/" target="_blank" rel="noopener">https://edtechdev.github.io/aied/articles/levy-nadav-teachers-perspectives-practices-regarding-integration-2026/</a></div>
+<h3>給老師用的生成式 AI，真的能拉高學生成績——美國全國性證據</h3>
+<div class="meta"><span class="cat">教學方法</span>NBER Working Paper 36146｜2026-12-24</div>
+<p>NBER 工作論文用學區採購紀錄連結學校層級成績，以交錯採用的差異中之差異法估計：學區導入「教師端」AI 平台（備課、做教材、依學生需求調整內容）兩年後，數學與英語成績提高 0.066 個標準差，國中階段最大、達 0.136。校長回報更多差異化／小組教學，平台紀錄也顯示老師常拿 AI 客製教材；同時有 AI 研習支援的學校進步較多。限制：這是工作論文、非隨機實驗，不能完全排除學區本身條件差異；絕對幅度仍屬 modest。</p>
+<div class="use"><b>課堂上可以這樣用</b>國中小各科都適用：與其讓學生直接用 AI 寫作業，先把 AI 用在備課端——花 20 分鐘請 AI 把同一份教材改成基礎／進階兩版，課堂分組發放，再觀察哪一組卡住。注意研究裡有效的是「老師客製教材＋差異化教學＋研習支援」的組合，不是買了工具就有效；改出來的教材要自己核對正確性與難度。</div>
+<div class="src">來源：<a href="https://www.rfberlin.com/network-paper/the-effects-of-teacher-facing-generative-ai-national-k-12-evidence/" target="_blank" rel="noopener">https://www.rfberlin.com/network-paper/the-effects-of-teacher-facing-generative-ai-national-k-12-evidence/</a></div>
 </article><article class="card" data-date="2026-12-23" data-cat="教學方法" data-rank="10" data-top="0">
 
-<h3>亞洲大學發布 AI 高教行動倡議，教育部定位 AI 為助教與家教</h3>
-<div class="meta"><span class="cat">教學方法</span>中央社／亞洲大學｜2026-12-23</div>
-<p>亞洲大學 12/23 舉辦「AI時代創新教與學研討會」並發布行動倡議，教育部次長劉國偉表示 AI 不會取代教學現場，應定位為教師的「助教」、學生的 24 小時「家教」與校方的「行政助手」，並提到中小學教育型 AI、台灣學術網路數位柵欄與非資訊專業教師 AI 增能。此為政策與倡議宣示，報導未提供實施數據或學習成效證據。</p>
-<div class="use"><b>課堂上可以這樣用</b>中小學老師可用「助教／家教／行政助手」三個角色盤點自己一週的工作：哪些交給 AI 省時間、哪些必須自己來，10 分鐘列清單；家長會也可用這個說法溝通 AI 使用原則。注意這是倡議宣示、不是新工具或補助公告，不要誤傳成學校馬上有新系統可用。</div>
-<div class="src">來源：<a href="https://www.cna.com.tw/news/ahel/202612230044.aspx" target="_blank" rel="noopener">https://www.cna.com.tw/news/ahel/202612230044.aspx</a></div>
-</article><article class="card" data-date="2026-12-22" data-cat="教學方法" data-rank="11" data-top="0">
+<h3>基隆教師教學實踐研究發表：閱寫出版、戶外探究、AI 英語聊天機器人</h3>
+<div class="meta"><span class="cat">教學方法</span>基隆市教育處｜2026-12-23</div>
+<p>基隆市第 19 屆教師課程教學實踐與研究成果發表會 12/23 舉行，七所國中小團隊發表，2 件特優、4 件優等、1 件佳作。特優是建德國小「閱寫工作坊的微型社會出版體驗」與長興國小 TRACKS 戶外教育課程；優等含信義國中「人機協作於國中英語節日學習：AI 聊天機器人對學習成效與科技接受度之影響」、東光國小用學力檢測資料做教學診斷。報導未提供各研究樣本數與量化成效，定位為實例分享、非效果證據。</p>
+<div class="use"><b>課堂上可以這樣用</b>國語、英語、綜合活動老師可挑一個實例當備課靈感：例如英語課用 AI 聊天機器人練節日對話，一節課分三段——先學句型、再跟 AI 對話 10 分鐘、最後真人互練。注意報導沒有成效數據，別把得獎當保證有效；學生跟 AI 對話前先約法三章，不輸入個人資料。</div>
+<div class="src">來源：<a href="https://sunmedia.tw/news/collaborative/61y1WYZxLh8g1Tqf2NTBGRGxvbAJfHTVP8bQ7sNRD8fQ19C846gOMghIBL1LX" target="_blank" rel="noopener">https://sunmedia.tw/news/collaborative/61y1WYZxLh8g1Tqf2NTBGRGxvbAJfHTVP8bQ7sNRD8fQ19C846gOMghIBL1LX</a></div>
+</article><article class="card" data-date="2026-12-23" data-cat="教學方法" data-rank="11" data-top="0">
 
-<h3>UNESCO 與泰國推動科技支援開放學校，聚焦小校與教師數位能力</h3>
-<div class="meta"><span class="cat">教學方法</span>UNESCO／泰國教育部｜2026-12-22</div>
-<p>UNESCO 說明泰國「Technology-enabled Open Schools for All」第二期計畫（12/22 發布）：強化國家數位學習平台與學校連線、審查及推廣數位教材，並提供教師數位技能、AI 素養與線上／混成教學培訓。需求評估指出泰國學校平均約 17 名學生共用一台電腦，約半數為資源與合格教師較有限的小校，基礎教育委員會所屬教師僅約 2.4% 持有數位能力證書。這是計畫啟動與需求資料，尚無學習成效結果。</p>
-<div class="use"><b>課堂上可以這樣用</b>偏鄉小校或設備不足的班級可借鏡順序：先確保連線與共用設備排程，再挑少量審查過的教材，最後才是 AI 活動；設計活動時以「全班共用幾台」為前提做小組輪站，40 分鐘一節。各科皆可。注意不要假設每生一機的活動能直接搬進來，先盤點自己教室的真實設備再設計。</div>
-<div class="src">來源：<a href="https://www.unesco.org/en/articles/technology-enabled-open-schools-all" target="_blank" rel="noopener">https://www.unesco.org/en/articles/technology-enabled-open-schools-all</a></div>
-</article><article class="card" data-date="2026-12-23" data-cat="教學方法" data-rank="12" data-top="0">
+<h3>新北學習共同體 15 年：逾 5000 個基地班，公開課示範「慢就是快」</h3>
+<div class="meta"><span class="cat">教學方法</span>新北市學習共同體｜2026-12-23</div>
+<p>新北市學習共同體從 29 所先導學校擴到逾 5000 個基地班、逾 240 堂市級公開課，12/23–24 在鷺江國小、二重國小辦 6 堂公開課，佐藤學教授入班觀課回饋。做法包括國語課用核心提問加「慢就是快」引導不敢發言的孩子、六年級數學課鼓勵學生說「我不懂」靠同儕討論解題。核心是共同備課、公開觀課、專業議課；報導未附學習成效數據，屬推動歷程與課堂實例。</p>
+<div class="use"><b>課堂上可以這樣用</b>各科都可直接借一招：數學課先明講「說我不懂是好事」，給學生 5 分鐘同儕討論再全班分享；國語課核心提問後故意等久一點，讓慢的孩子跟上。注意學習共同體是長期校內共備文化，單堂模仿效果有限，先從一課一招開始，不要整套硬搬。</div>
+<div class="src">來源：<a href="https://sunmedia.tw/news/collaborative/37PnoorVSa5f1LfRamI1dz8T5RdLr89LmvJUoCXGBJxMqz44iYTF0WMOUc40pjbKjjFeCYZbduXfTDREBrUX" target="_blank" rel="noopener">https://sunmedia.tw/news/collaborative/37PnoorVSa5f1LfRamI1dz8T5RdLr89LmvJUoCXGBJxMqz44iYTF0WMOUc40pjbKjjFeCYZbduXfTDREBrUX</a></div>
+</article><article class="card" data-date="2026-12-24" data-cat="教學方法" data-rank="12" data-top="0">
 
-<h3>數學文字題的隱藏語言障礙：題目寫法本身可能讓學生卡住</h3>
-<div class="meta"><span class="cat">教學方法</span>Texas A&amp;M University｜2026-12-23</div>
-<p>12/23 新聞介紹 Texas A&amp;M University 研究（原研究發表於 2025 年期刊）：分析 56 道由職前教師撰寫、聚焦國小數學的兩步驟文字題，發現不清楚的情境、步驟間缺少連結或用字不精確，會增加與數學概念無關的理解障礙；寫出清楚且數學上成立的題目比表面困難，教師也需要能談論題目結構的後設語言。限制是樣本僅 56 道職前教師題目，未直接測量學生學習成效。</p>
-<div class="use"><b>課堂上可以這樣用</b>國小數學出題前花 10 分鐘檢查三件事：情境是否清楚、兩步驟之間有沒有連結句、用字會不會讓學生誤解；也可讓學生用 15 分鐘改寫一道爛題目，改完交換作答。注意學生答錯先別急著歸因於數學不好，先看是不是題目語言在擋路；用 AI 出題時同樣要逐題檢查這三點。</div>
-<div class="src">來源：<a href="https://phys.org/news/2026-12-hidden-language-barrier-math-word.html" target="_blank" rel="noopener">https://phys.org/news/2026-12-hidden-language-barrier-math-word.html</a></div>
+<h3>英文寫作批改：老師回饋與 GPT 回饋各擅勝場，AI 是補充不是取代</h3>
+<div class="meta"><span class="cat">教學方法</span>Perspectives in Social Sciences｜2026-12-24</div>
+<p>12/24 線上刊出的研究：巴基斯坦一所私立中學 60 名九、十年級 ESL 學生，準實驗前後測，同一批學生先後接受老師與 GPT 對相同寫作任務的書面糾錯回饋。兩者都顯著提升寫作正確性，但老師回饋在高層次寫作特徵（組織、論述）較有效，GPT 強在文法、字彙、拼字與句子層級錯誤。限制：單一私立學校、樣本僅 60 人，且同一學生接受兩種回饋需留意順序與練習效應。</p>
+<div class="use"><b>課堂上可以這樣用</b>國中、高中英語寫作課可分工：學生先用 AI 檢查文法拼字（10 分鐘），老師批改專攻組織與論述，省下逐字糾錯時間。國語作文同理，先機器檢查錯別字、老師看結構。注意 AI 回饋要教學生判斷對錯，不能照單全收；研究樣本小，別推論到所有寫作情境。</div>
+<div class="src">來源：<a href="https://doi.org/10.63468/pss.373" target="_blank" rel="noopener">https://doi.org/10.63468/pss.373</a></div>
+</article><article class="card" data-date="2026-12-24" data-cat="教學方法" data-rank="13" data-top="0">
+
+<h3>AI 數學家教的對話模式，預測不了之後不用 AI 的表現</h3>
+<div class="meta"><span class="cat">教學方法</span>Frontiers in Psychology｜2026-12-24</div>
+<p>12/24 線上刊出的二次分析：連結 2023 年兩種 GPT-4 家教介面的課堂資料，505 名學生、27 個班、4,265 筆紀錄，看對話序列是否與之後無 AI 輔助的同類題分數有關。結果家教版介面確實改變對話模式，但這些序列對模型解釋力增加極小（R² 只加 0.0006）。作者明說不能推論新一代生成式 AI 對學習有益或有害——價值在提醒「對話看起來很投入，不等於學會了」。</p>
+<div class="use"><b>課堂上可以這樣用</b>數學老師用 AI 家教後，記得留 10 分鐘「不用 AI 的同類題」當檢核，確認學生真的會，而不是只會跟 AI 聊。各科用 AI 練習後都適用這個收尾。注意這是 2023 年舊介面的資料，別拿來否定或肯定現在的工具；它提醒的是評量方式，不是工具好壞。</div>
+<div class="src">來源：<a href="https://doi.org/10.3389/fpsyg.2026.2016954" target="_blank" rel="noopener">https://doi.org/10.3389/fpsyg.2026.2016954</a></div>
 </article>
 </section></div>
 <div class="empty" id="empty">找不到符合的內容，換個關鍵字或分類試試。</div>
 <footer>
 <h2>往期列表</h2>
 <ul>
-<li><a href="archive/2026-12-24.html">2026-12-24（最新一期）</a></li>
+<li><a href="archive/2026-12-25.html">2026-12-25（最新一期）</a></li>
+<li><a href="archive/2026-12-24.html">2026-12-24</a></li>
 <li><a href="archive/2026-12-23.html">2026-12-23</a></li>
 <li><a href="archive/2026-12-22.html">2026-12-22</a></li>
 <li><a href="archive/2026-12-21.html">2026-12-21</a></li>
@@ -220,7 +228,7 @@
 <li><a href="archive/2026-12-11.html">2026-12-11</a></li>
 <li><a href="archive/2026-12-10.html">2026-12-10（第一期）</a></li>
 </ul>
-<p class="note">資料來源皆為各平台官方公告或可信報導，摘要為繁體中文編譯，原始連結附於每則下方。六個教學平台（Wordwall、Kahoot、Wayground、Padlet、LoiLoNote、Canva）今日都無重大更新，如實標示、不硬湊（逐一查過官方部落格／更新頁；Kahoot 12/22 只有職場研究文，非教學產品更新）。NotebookLM／Gemini Notebook、Google Classroom、Gemini for Education、Antigravity 近兩天也沒有新的官方發布。每則都標實際日期，不冒充今天的新聞。</p>
+<p class="note">資料來源皆為各平台官方公告或可信報導，摘要為繁體中文編譯，原始連結附於每則下方。聖誕節期間消息偏少：Wordwall、Wayground、Padlet、LoiLoNote、Canva 今日無重大更新，如實標示、不硬湊（逐一查過官方部落格／更新頁；Canva 的 Cora AI 代理是 12/8–12/9 推出、非本期新聞）。Kahoot 只有兩篇年度回顧文，非新功能。NotebookLM／Gemini Notebook、Google Classroom、Nano Banana、Antigravity 近兩天也沒有新的官方發布。每則都標實際日期，不冒充今天的新聞。</p>
 </footer>
 </div>
 <script>
@@ -278,6 +286,7 @@ function sortCards(container, sort){
 document.getElementById("q").addEventListener("input",render);
 document.getElementById("sort").addEventListener("change",render);
 render();
+
 
 
 

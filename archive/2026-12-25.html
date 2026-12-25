@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>教學科技與 AI 每日彙整｜2026-12-25</title>
+<style>
+  :root { --ink:#1c1a17; --paper:#fffdf6; --accent:#b3261e; --gold:#e8a100; --card:#ffffff; --line:#e5ddd0; --muted:#6b6259; --use-bg:#f4efe4; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif; line-height:1.7; }
+  .wrap { max-width:860px; margin:0 auto; padding:24px 18px 60px; }
+  header.masthead { border-bottom:4px double var(--ink); padding-bottom:14px; margin-bottom:8px; text-align:center; }
+  .masthead .kicker { font-size:13px; letter-spacing:.35em; color:var(--muted); }
+  .masthead h1 { font-size:34px; margin:6px 0 2px; line-height:1.25; }
+  .masthead .date { font-size:15px; color:var(--muted); }
+  .toolbar { display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin:18px 0 6px; }
+  .toolbar input[type="search"] { flex:1 1 220px; padding:9px 12px; font-size:15px; border:1.5px solid var(--line); border-radius:8px; background:#fff; }
+  .toolbar select { padding:9px 10px; font-size:14px; border:1.5px solid var(--line); border-radius:8px; background:#fff; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin:10px 0 4px; }
+  .chip { border:1.5px solid var(--line); background:#fff; border-radius:999px; padding:5px 13px; font-size:14px; cursor:pointer; }
+  .chip.active { background:var(--ink); color:#fff; border-color:var(--ink); }
+  h2.sec { font-size:22px; border-left:6px solid var(--accent); padding-left:10px; margin:30px 0 12px; }
+  h2.sec small { font-size:13px; color:var(--muted); font-weight:normal; margin-left:8px; }
+  .top3 { display:grid; gap:12px; }
+  .card { background:var(--card); border:1.5px solid var(--line); border-radius:12px; padding:18px 20px; margin-bottom:14px; }
+  .card.top { border:2px solid var(--accent); }
+  .card .rank { display:inline-block; background:var(--accent); color:#fff; font-size:12px; border-radius:6px; padding:2px 8px; margin-bottom:6px; }
+  .card h3 { margin:4px 0 8px; font-size:19px; line-height:1.45; }
+  .card .meta { font-size:13px; color:var(--muted); margin-bottom:8px; }
+  .card .meta .cat { display:inline-block; background:#f0e9dc; border-radius:6px; padding:1px 8px; margin-right:6px; }
+  .card p { margin:8px 0; }
+  .use { background:var(--use-bg); border-left:4px solid var(--gold); border-radius:0 8px 8px 0; padding:10px 14px; margin-top:12px; font-size:15px; }
+  .use b { display:block; font-size:14px; margin-bottom:2px; }
+  .src { font-size:14px; margin-top:10px; }
+  .src a { color:#1a5fb4; word-break:break-all; }
+  .none { color:var(--muted); border:1.5px dashed var(--line); border-radius:12px; padding:14px 18px; margin-bottom:14px; background:#fff; }
+  .empty { display:none; text-align:center; color:var(--muted); padding:30px 0; }
+  footer { border-top:3px double var(--ink); margin-top:40px; padding-top:16px; }
+  footer h2 { font-size:18px; margin:0 0 8px; }
+  footer ul { padding-left:20px; }
+  footer li { margin:4px 0; }
+  footer a { color:#1a5fb4; }
+  footer .note { font-size:13px; color:var(--muted); margin-top:12px; }
+  @media (max-width:600px){ .masthead h1{font-size:26px;} .card h3{font-size:17px;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="masthead">
+<div class="kicker">MUSE 每日晨報</div>
+<h1>教學科技與 AI 每日彙整</h1>
+<div class="date">2026 年 12 月 25 日（星期五）｜過去 24 小時為主，重大消息放寬到 48 小時</div>
+</header>
+<div class="toolbar">
+<input type="search" id="q" placeholder="搜尋標題與內文…" aria-label="搜尋">
+<select id="sort" aria-label="排序"><option value="new">日期：新到舊</option><option value="old">日期：舊到新</option></select>
+</div>
+<div class="chips" id="chips"></div>
+<section id="top3">
+<h2 class="sec">今日最值得看的 3 則</h2>
+<div class="top3" id="top3list"><article class="card top" data-date="2026-12-24" data-cat="教學方法" data-rank="0" data-top="1">
+<span class="rank">今日重點 1</span>
+<h3>給老師用的生成式 AI，真的能拉高學生成績——美國全國性證據</h3>
+<div class="meta"><span class="cat">教學方法</span>NBER Working Paper 36146｜2026-12-24</div>
+<p>NBER 工作論文用學區採購紀錄連結學校層級成績，以交錯採用的差異中之差異法估計：學區導入「教師端」AI 平台（備課、做教材、依學生需求調整內容）兩年後，數學與英語成績提高 0.066 個標準差，國中階段最大、達 0.136。校長回報更多差異化／小組教學，平台紀錄也顯示老師常拿 AI 客製教材；同時有 AI 研習支援的學校進步較多。限制：這是工作論文、非隨機實驗，不能完全排除學區本身條件差異；絕對幅度仍屬 modest。</p>
+<div class="use"><b>課堂上可以這樣用</b>國中小各科都適用：與其讓學生直接用 AI 寫作業，先把 AI 用在備課端——花 20 分鐘請 AI 把同一份教材改成基礎／進階兩版，課堂分組發放，再觀察哪一組卡住。注意研究裡有效的是「老師客製教材＋差異化教學＋研習支援」的組合，不是買了工具就有效；改出來的教材要自己核對正確性與難度。</div>
+<div class="src">來源：<a href="https://www.rfberlin.com/network-paper/the-effects-of-teacher-facing-generative-ai-national-k-12-evidence/" target="_blank" rel="noopener">https://www.rfberlin.com/network-paper/the-effects-of-teacher-facing-generative-ai-national-k-12-evidence/</a></div>
+</article><article class="card top" data-date="2026-12-24" data-cat="AI 新功能" data-rank="1" data-top="1">
+<span class="rank">今日重點 2</span>
+<h3>Gemini 在印度推出 Connected Apps：對話中直接用 Canva、Adobe 等 8 個 App</h3>
+<div class="meta"><span class="cat">AI 新功能</span>Gemini／Canva／Adobe｜2026-12-24</div>
+<p>Google 搜尋 AI Mode 與 Gemini App 新增 Connected Apps，首波在印度以英文於 Android／iOS 推出，串接 Canva、Adobe、YouTube Music、Calm 與多個在地購物／服務 App。在 AI Mode 打「@」選 App，或在 Gemini 設定中連接帳號，即可用自然語言在對話中完成設計邀請函、做播放清單等任務，結帳再跳回合作平台。台灣尚未開放，來源未寫台灣或教育帳號上線時間。</p>
+<div class="use"><b>課堂上可以這樣用</b>先當趨勢知道就好：之後老師可能在 Gemini 對話裡直接叫 Canva 做海報、叫 Adobe 修圖，少切換 App。現在課堂上先教學生「一句話交代清楚要做什麼、給誰看、什麼尺寸」的提示習慣，10 分鐘練習即可。注意台灣還沒開放，不要寫進學生操作步驟；連接帳號前也要先想清楚授權範圍。</div>
+<div class="src">來源：<a href="https://www.news18.com/tech/google-gemini-adds-8-apps-in-india-how-to-shop-design-and-more-without-switching-apps-shil-ws-el-10481695.html" target="_blank" rel="noopener">https://www.news18.com/tech/google-gemini-adds-8-apps-in-india-how-to-shop-design-and-more-without-switching-apps-shil-ws-el-10481695.html</a></div>
+</article><article class="card top" data-date="2026-12-24" data-cat="AI 新功能" data-rank="2" data-top="1">
+<span class="rank">今日重點 3</span>
+<h3>ChatGPT 與 Codex 新增專用聲音模型：文字生成音效、環境音、配樂與對白</h3>
+<div class="meta"><span class="cat">AI 新功能</span>ChatGPT／Codex｜2026-12-24</div>
+<p>OpenAI 12/24 公告 ChatGPT 與 Codex 可呼叫專門的音訊模型，用文字描述生成並分層混音音效、背景環境音、純器樂與合成語音，高傳真立體聲。所有付費方案（Go 起）於網頁與桌面版可用，ChatGPT 需用 Work 模式＋較高推理，Instant 不支援，API 尚未開放。不支援完整歌曲／歌詞／演唱與聲音複製，產出帶 SynthID 浮水印。</p>
+<div class="use"><b>課堂上可以這樣用</b>做教學影片、廣播劇、遊戲化教材的老師可以直接試：備課 15 分鐘用文字描述場景（例如「雨天的教室、遠處鐘聲、輕鋼琴」）生成配樂與音效，剪進影片。國語、英語、音樂、綜合活動都可用。注意免費版用不到、不能生成有歌詞的完整歌曲，也不要拿來模仿真人聲音；公開發布前留意浮水印與授權說明。</div>
+<div class="src">來源：<a href="https://dealcredo.com/updates/2026-12-24-chatgpt-and-codex-get-a-new-sound-model-for-effects-music-an/" target="_blank" rel="noopener">https://dealcredo.com/updates/2026-12-24-chatgpt-and-codex-get-a-new-sound-model-for-effects-music-an/</a></div>
+</article></div>
+</section>
+<div id="sections"><section class="catsec" data-cat="Wordwall">
+<h2 class="sec">Wordwall<small>今日無重大更新</small></h2>
+<div class="none">今日無重大更新。</div>
+</section><section class="catsec" data-cat="Kahoot">
+<h2 class="sec">Kahoot</h2>
+<article class="card" data-date="2026-12-24" data-cat="Kahoot" data-rank="3" data-top="0">
+
+<h3>Kahoot 回顧 2026 年加入的合作夥伴學習內容：現成題庫清單</h3>
+<div class="meta"><span class="cat">Kahoot</span>Kahoot｜2026-12-24</div>
+<p>Kahoot 官方部落格 12/24 整理 2026 年新加入的合作夥伴現成題庫，含 Apple Music Classical、大都會歌劇院、MLB Clubhouse、Wiktionary、Crash Course、氣候變遷 podcast 等，另有忍者龜與海綿寶寶 study buddies。這是年度盤點文，內容多為今年稍早已上線的收藏，不是 12/24 新上線功能；進階夥伴內容需 AccessPass（Kahoot!+）。</p>
+<div class="use"><b>課堂上可以這樣用</b>音樂、英語、自然、體育老師花 10 分鐘瀏覽清單，挑一組現成題庫當課前暖身或段考後複習，省自己出題時間。注意先確認免費帳號能不能開、題目語言與程度合不合學生；英文題庫用在國小要先篩過，不要整包直接丟給學生。</div>
+<div class="src">來源：<a href="https://kahoot.com/blog/2026/12/24/learning-content-partner-collaborations-in-2026/" target="_blank" rel="noopener">https://kahoot.com/blog/2026/12/24/learning-content-partner-collaborations-in-2026/</a></div>
+</article><article class="card" data-date="2026-12-23" data-cat="Kahoot" data-rank="4" data-top="0">
+
+<h3>Kahoot! Impact：2026 年遊戲化學習研究回顧</h3>
+<div class="meta"><span class="cat">Kahoot</span>Kahoot｜2026-12-23</div>
+<p>Kahoot 官方部落格 12/23 彙整今年探索過的遊戲化學習研究：低風險練習能降低高壓課程的焦慮、匿名參與讓學生更敢答難題；字彙與醫學訓練研究顯示效果可延續到數週後；競爭偏好高低的學生在低風險複習中學習成效無明顯差異。屬研究整理／教學方法類，不是產品更新，且為平台自家彙整，引用時宜留意立場。</p>
+<div class="use"><b>課堂上可以這樣用</b>各科複習課可用：把 Kahoot 定位成「低風險練習」而非排名比賽，10–15 分鐘一輪、答錯不扣平時成績，並善用匿名或暱稱讓不敢舉手的學生也作答。注意排行榜對競爭敏感的學生仍有壓力，可考慮關閉或弱化排名，重點放在答錯題的講解。</div>
+<div class="src">來源：<a href="https://kahoot.com/blog/2026/12/23/kahoot-impact-what-a-year-of-research-taught-us-about-game-based-learning/" target="_blank" rel="noopener">https://kahoot.com/blog/2026/12/23/kahoot-impact-what-a-year-of-research-taught-us-about-game-based-learning/</a></div>
+</article>
+</section><section class="catsec" data-cat="Wayground">
+<h2 class="sec">Wayground<small>今日無重大更新</small></h2>
+<div class="none">今日無重大更新。</div>
+</section><section class="catsec" data-cat="Padlet">
+<h2 class="sec">Padlet<small>今日無重大更新</small></h2>
+<div class="none">今日無重大更新。</div>
+</section><section class="catsec" data-cat="LoiLoNote">
+<h2 class="sec">LoiLoNote<small>今日無重大更新</small></h2>
+<div class="none">今日無重大更新。</div>
+</section><section class="catsec" data-cat="Canva">
+<h2 class="sec">Canva<small>今日無重大更新</small></h2>
+<div class="none">今日無重大更新。</div>
+</section><section class="catsec" data-cat="AI 新功能">
+<h2 class="sec">AI 新功能</h2>
+<article class="card" data-date="2026-12-24" data-cat="AI 新功能" data-rank="1" data-top="1">
+
+<h3>Gemini 在印度推出 Connected Apps：對話中直接用 Canva、Adobe 等 8 個 App</h3>
+<div class="meta"><span class="cat">AI 新功能</span>Gemini／Canva／Adobe｜2026-12-24</div>
+<p>Google 搜尋 AI Mode 與 Gemini App 新增 Connected Apps，首波在印度以英文於 Android／iOS 推出，串接 Canva、Adobe、YouTube Music、Calm 與多個在地購物／服務 App。在 AI Mode 打「@」選 App，或在 Gemini 設定中連接帳號，即可用自然語言在對話中完成設計邀請函、做播放清單等任務，結帳再跳回合作平台。台灣尚未開放，來源未寫台灣或教育帳號上線時間。</p>
+<div class="use"><b>課堂上可以這樣用</b>先當趨勢知道就好：之後老師可能在 Gemini 對話裡直接叫 Canva 做海報、叫 Adobe 修圖，少切換 App。現在課堂上先教學生「一句話交代清楚要做什麼、給誰看、什麼尺寸」的提示習慣，10 分鐘練習即可。注意台灣還沒開放，不要寫進學生操作步驟；連接帳號前也要先想清楚授權範圍。</div>
+<div class="src">來源：<a href="https://www.news18.com/tech/google-gemini-adds-8-apps-in-india-how-to-shop-design-and-more-without-switching-apps-shil-ws-el-10481695.html" target="_blank" rel="noopener">https://www.news18.com/tech/google-gemini-adds-8-apps-in-india-how-to-shop-design-and-more-without-switching-apps-shil-ws-el-10481695.html</a></div>
+</article><article class="card" data-date="2026-12-24" data-cat="AI 新功能" data-rank="2" data-top="1">
+
+<h3>ChatGPT 與 Codex 新增專用聲音模型：文字生成音效、環境音、配樂與對白</h3>
+<div class="meta"><span class="cat">AI 新功能</span>ChatGPT／Codex｜2026-12-24</div>
+<p>OpenAI 12/24 公告 ChatGPT 與 Codex 可呼叫專門的音訊模型，用文字描述生成並分層混音音效、背景環境音、純器樂與合成語音，高傳真立體聲。所有付費方案（Go 起）於網頁與桌面版可用，ChatGPT 需用 Work 模式＋較高推理，Instant 不支援，API 尚未開放。不支援完整歌曲／歌詞／演唱與聲音複製，產出帶 SynthID 浮水印。</p>
+<div class="use"><b>課堂上可以這樣用</b>做教學影片、廣播劇、遊戲化教材的老師可以直接試：備課 15 分鐘用文字描述場景（例如「雨天的教室、遠處鐘聲、輕鋼琴」）生成配樂與音效，剪進影片。國語、英語、音樂、綜合活動都可用。注意免費版用不到、不能生成有歌詞的完整歌曲，也不要拿來模仿真人聲音；公開發布前留意浮水印與授權說明。</div>
+<div class="src">來源：<a href="https://dealcredo.com/updates/2026-12-24-chatgpt-and-codex-get-a-new-sound-model-for-effects-music-an/" target="_blank" rel="noopener">https://dealcredo.com/updates/2026-12-24-chatgpt-and-codex-get-a-new-sound-model-for-effects-music-an/</a></div>
+</article>
+</section><section class="catsec" data-cat="AI 教學應用與 Agent">
+<h2 class="sec">AI 教學應用與 Agent</h2>
+<article class="card" data-date="2026-12-23" data-cat="AI 教學應用與 Agent" data-rank="5" data-top="0">
+
+<h3>Claude 新增 Saved Logins：可保存帳密、代使用者登入網站完成任務</h3>
+<div class="meta"><span class="cat">AI 教學應用與 Agent</span>Claude｜2026-12-23</div>
+<p>Anthropic 12/23 公告 Claude 執行任務遇到登入畫面時，使用者可透過安全卡片輸入帳密並選擇保存，之後 Claude 能代為登入繼續任務；預設每次登入都要批准，也可開 Always Allow。Beta 先給美國 Pro／Max／Ultra，支援 Web、macOS、iOS 與 Claude Duet。風險：登入後 Claude 能看見並操作帳號內內容，雲端瀏覽器最長可保持登入 7 天，Anthropic 也提醒 prompt injection 風險。</p>
+<div class="use"><b>課堂上可以這樣用</b>老師自己用 agent 處理行政時先知道這條界線：方便歸方便，學校帳號、成績系統、含學生資料的平台不要交給 agent 代登入。課堂上可花 10 分鐘用這個例子教資訊安全——「讓 AI 幫你登入」等於把鑰匙交出去，批准前先想它能看到什麼。注意目前僅美國付費方案 beta，台灣與教育帳號未公告。</div>
+<div class="src">來源：<a href="https://www.gadgets360.com/ai/news/5-claude-gets-saved-logins-feature-to-sign-in-to-websites-automatically-12507669" target="_blank" rel="noopener">https://www.gadgets360.com/ai/news/5-claude-gets-saved-logins-feature-to-sign-in-to-websites-automatically-12507669</a></div>
+</article><article class="card" data-date="2026-12-24" data-cat="AI 教學應用與 Agent" data-rank="6" data-top="0">
+
+<h3>GitHub Copilot for JetBrains 新增 cron 排程自動化與 MCP elicitation</h3>
+<div class="meta"><span class="cat">AI 教學應用與 Agent</span>GitHub Copilot｜2026-12-24</div>
+<p>Copilot 的 JetBrains 外掛 12/24 推出預覽版 Automations，可用 cron 表達式排程 agent 任務、並可中途停止執行中的任務；遠端工作階段改為雙向共享。MCP 伺服器需要輸入時，agent 會在對話中跳出表單或瀏覽器連結讓人填答；assisted approvals 正式 GA，工具批准提示新增「附留言拒絕」與「複製指令」。</p>
+<div class="use"><b>課堂上可以這樣用</b>資訊老師或自己寫教學小工具的老師可參考這個趨勢：agent 任務可以排程自動跑、需要人決定時跳表單問你，而不是默默做完。課堂上教自動化概念時，用 10 分鐘示範「排程＋人工批准」這兩個觀念即可，不必真的裝 JetBrains。注意這是預覽版開發者功能，學生帳號與學校電腦未必可用。</div>
+<div class="src">來源：<a href="https://aicoder.com/news/news-20261225-github-copilot-jetbrains-cron-automations-mcp-elicitation" target="_blank" rel="noopener">https://aicoder.com/news/news-20261225-github-copilot-jetbrains-cron-automations-mcp-elicitation</a></div>
+</article><article class="card" data-date="2026-12-24" data-cat="AI 教學應用與 Agent" data-rank="7" data-top="0">
+
+<h3>OpenAI Agents SDK for Python v0.30.0：可即時插話修正執行中的 agent</h3>
+<div class="meta"><span class="cat">AI 教學應用與 Agent</span>OpenAI Agents SDK｜2026-12-24</div>
+<p>開源 Agents SDK 12/24 新增 RunInputQueue，開發者可在 agent 執行中途送入補充或修正指令，不必取消重跑。另有 beta 版 reasoning deadlines：思考逾時後可保留進度續跑；guardrail 輸入格式可設定，並修復 session、sandbox 快照與 handoff 等 40 多處穩定性問題。屬開發者工具，但「agent 跑到一半可以被導正」是自動化流程的重要趨勢。</p>
+<div class="use"><b>課堂上可以這樣用</b>高中資訊、專題課可借這個概念教「人機協作」：好的 agent 流程要能中途被修正，而不是一次下完指令就放生。花 15 分鐘讓學生討論：哪些步驟該讓 AI 自己跑、哪些一定要人插話確認。注意這是寫程式用的 SDK，不是學生打開就能用的產品，不要排進一般課堂操作。</div>
+<div class="src">來源：<a href="https://vibecoding.inc/articles/openai-ships-agents-sdk-for-python-v0-30-0-with-live-input-steering" target="_blank" rel="noopener">https://vibecoding.inc/articles/openai-ships-agents-sdk-for-python-v0-30-0-with-live-input-steering</a></div>
+</article><article class="card" data-date="2026-12-23" data-cat="AI 教學應用與 Agent" data-rank="8" data-top="0">
+
+<h3>Google Creative Lab 開源 GemJam：8 個教 agent 做音樂的 skills</h3>
+<div class="meta"><span class="cat">AI 教學應用與 Agent</span>Google Creative Lab／GemJam｜2026-12-23</div>
+<p>Google Creative Lab 12/22 於 X 公告、12/23 媒體報導：免費開源（Apache 2.0）的 8 個 agent skills，讓 coding agent 能做樂理與 MIDI、五線譜排版、piano roll、Web Audio 播放、互動鋼琴鍵盤、MIDI 錄製與演奏評分、Gemini 生成練習題、錄音和弦分析，並附 5 個範例 App。把 skill 資料夾複製到專案即可，repo 含 Antigravity 的 plugin manifest；Gemini 相關功能需自備 API key。</p>
+<div class="use"><b>課堂上可以這樣用</b>音樂老師或跨領域專題老師可先玩範例 App：互動鍵盤、和弦分析這類小工具，備課 20 分鐘試玩後挑一個進課堂當練習站。資訊＋音樂合科專題也能讓學生看 agent 怎麼用 skills 組出工具。注意需要 coding agent 環境與 API key，屬於老師先探索、不是學生直接操作的教材。</div>
+<div class="src">來源：<a href="https://muzer.ai/news/google-creative-lab-gemjam-agent-skills-music-theory-web-audio" target="_blank" rel="noopener">https://muzer.ai/news/google-creative-lab-gemjam-agent-skills-music-theory-web-audio</a></div>
+</article><article class="card" data-date="2026-12-23" data-cat="AI 教學應用與 Agent" data-rank="9" data-top="0">
+
+<h3>印度推出 3–8 年級「運算思維與 AI」教材＋NavneetAI 學習 App</h3>
+<div class="meta"><span class="cat">AI 教學應用與 Agent</span>Navneet／IIT Gandhinagar｜2026-12-23</div>
+<p>印度 Navneet 與 IIT Gandhinagar 12/23 推出對齊 CBSE 課程的 Thinking Machine – CT &amp; AI 系列教材，強調先懂 AI 怎麼運作、批判與負責任使用，而不只是操作工具，含 CT 技能對照、高層次思考題與解答。同時推出 NavneetAI (Learners) App，定位為「思考夥伴」而非答案機，支援 22 種印度語言。屬廠商新聞稿，成效未經獨立驗證。</p>
+<div class="use"><b>課堂上可以這樣用</b>國小高年級到國中資訊課可借它的課程邏輯：先教 AI 怎麼運作、再教怎麼用，練習題設計成「思考夥伴」式提問而不是直接給答案。花一節課讓學生比較「問答案」與「問提示」兩種問法的差別。注意這是印度教材與新聞稿，內容不能直接搬進台灣課堂，借架構就好。</div>
+<div class="src">來源：<a href="https://www.maharashtrasamachar.com/news/navneet-education-and-iit-gandhinagar-bring-computational-thinking-and-ai-learning-to-school-classrooms20261223134437/" target="_blank" rel="noopener">https://www.maharashtrasamachar.com/news/navneet-education-and-iit-gandhinagar-bring-computational-thinking-and-ai-learning-to-school-classrooms20261223134437/</a></div>
+</article>
+</section><section class="catsec" data-cat="教學方法">
+<h2 class="sec">教學方法</h2>
+<article class="card" data-date="2026-12-24" data-cat="教學方法" data-rank="0" data-top="1">
+
+<h3>給老師用的生成式 AI，真的能拉高學生成績——美國全國性證據</h3>
+<div class="meta"><span class="cat">教學方法</span>NBER Working Paper 36146｜2026-12-24</div>
+<p>NBER 工作論文用學區採購紀錄連結學校層級成績，以交錯採用的差異中之差異法估計：學區導入「教師端」AI 平台（備課、做教材、依學生需求調整內容）兩年後，數學與英語成績提高 0.066 個標準差，國中階段最大、達 0.136。校長回報更多差異化／小組教學，平台紀錄也顯示老師常拿 AI 客製教材；同時有 AI 研習支援的學校進步較多。限制：這是工作論文、非隨機實驗，不能完全排除學區本身條件差異；絕對幅度仍屬 modest。</p>
+<div class="use"><b>課堂上可以這樣用</b>國中小各科都適用：與其讓學生直接用 AI 寫作業，先把 AI 用在備課端——花 20 分鐘請 AI 把同一份教材改成基礎／進階兩版，課堂分組發放，再觀察哪一組卡住。注意研究裡有效的是「老師客製教材＋差異化教學＋研習支援」的組合，不是買了工具就有效；改出來的教材要自己核對正確性與難度。</div>
+<div class="src">來源：<a href="https://www.rfberlin.com/network-paper/the-effects-of-teacher-facing-generative-ai-national-k-12-evidence/" target="_blank" rel="noopener">https://www.rfberlin.com/network-paper/the-effects-of-teacher-facing-generative-ai-national-k-12-evidence/</a></div>
+</article><article class="card" data-date="2026-12-23" data-cat="教學方法" data-rank="10" data-top="0">
+
+<h3>基隆教師教學實踐研究發表：閱寫出版、戶外探究、AI 英語聊天機器人</h3>
+<div class="meta"><span class="cat">教學方法</span>基隆市教育處｜2026-12-23</div>
+<p>基隆市第 19 屆教師課程教學實踐與研究成果發表會 12/23 舉行，七所國中小團隊發表，2 件特優、4 件優等、1 件佳作。特優是建德國小「閱寫工作坊的微型社會出版體驗」與長興國小 TRACKS 戶外教育課程；優等含信義國中「人機協作於國中英語節日學習：AI 聊天機器人對學習成效與科技接受度之影響」、東光國小用學力檢測資料做教學診斷。報導未提供各研究樣本數與量化成效，定位為實例分享、非效果證據。</p>
+<div class="use"><b>課堂上可以這樣用</b>國語、英語、綜合活動老師可挑一個實例當備課靈感：例如英語課用 AI 聊天機器人練節日對話，一節課分三段——先學句型、再跟 AI 對話 10 分鐘、最後真人互練。注意報導沒有成效數據，別把得獎當保證有效；學生跟 AI 對話前先約法三章，不輸入個人資料。</div>
+<div class="src">來源：<a href="https://sunmedia.tw/news/collaborative/61y1WYZxLh8g1Tqf2NTBGRGxvbAJfHTVP8bQ7sNRD8fQ19C846gOMghIBL1LX" target="_blank" rel="noopener">https://sunmedia.tw/news/collaborative/61y1WYZxLh8g1Tqf2NTBGRGxvbAJfHTVP8bQ7sNRD8fQ19C846gOMghIBL1LX</a></div>
+</article><article class="card" data-date="2026-12-23" data-cat="教學方法" data-rank="11" data-top="0">
+
+<h3>新北學習共同體 15 年：逾 5000 個基地班，公開課示範「慢就是快」</h3>
+<div class="meta"><span class="cat">教學方法</span>新北市學習共同體｜2026-12-23</div>
+<p>新北市學習共同體從 29 所先導學校擴到逾 5000 個基地班、逾 240 堂市級公開課，12/23–24 在鷺江國小、二重國小辦 6 堂公開課，佐藤學教授入班觀課回饋。做法包括國語課用核心提問加「慢就是快」引導不敢發言的孩子、六年級數學課鼓勵學生說「我不懂」靠同儕討論解題。核心是共同備課、公開觀課、專業議課；報導未附學習成效數據，屬推動歷程與課堂實例。</p>
+<div class="use"><b>課堂上可以這樣用</b>各科都可直接借一招：數學課先明講「說我不懂是好事」，給學生 5 分鐘同儕討論再全班分享；國語課核心提問後故意等久一點，讓慢的孩子跟上。注意學習共同體是長期校內共備文化，單堂模仿效果有限，先從一課一招開始，不要整套硬搬。</div>
+<div class="src">來源：<a href="https://sunmedia.tw/news/collaborative/37PnoorVSa5f1LfRamI1dz8T5RdLr89LmvJUoCXGBJxMqz44iYTF0WMOUc40pjbKjjFeCYZbduXfTDREBrUX" target="_blank" rel="noopener">https://sunmedia.tw/news/collaborative/37PnoorVSa5f1LfRamI1dz8T5RdLr89LmvJUoCXGBJxMqz44iYTF0WMOUc40pjbKjjFeCYZbduXfTDREBrUX</a></div>
+</article><article class="card" data-date="2026-12-24" data-cat="教學方法" data-rank="12" data-top="0">
+
+<h3>英文寫作批改：老師回饋與 GPT 回饋各擅勝場，AI 是補充不是取代</h3>
+<div class="meta"><span class="cat">教學方法</span>Perspectives in Social Sciences｜2026-12-24</div>
+<p>12/24 線上刊出的研究：巴基斯坦一所私立中學 60 名九、十年級 ESL 學生，準實驗前後測，同一批學生先後接受老師與 GPT 對相同寫作任務的書面糾錯回饋。兩者都顯著提升寫作正確性，但老師回饋在高層次寫作特徵（組織、論述）較有效，GPT 強在文法、字彙、拼字與句子層級錯誤。限制：單一私立學校、樣本僅 60 人，且同一學生接受兩種回饋需留意順序與練習效應。</p>
+<div class="use"><b>課堂上可以這樣用</b>國中、高中英語寫作課可分工：學生先用 AI 檢查文法拼字（10 分鐘），老師批改專攻組織與論述，省下逐字糾錯時間。國語作文同理，先機器檢查錯別字、老師看結構。注意 AI 回饋要教學生判斷對錯，不能照單全收；研究樣本小，別推論到所有寫作情境。</div>
+<div class="src">來源：<a href="https://doi.org/10.63468/pss.373" target="_blank" rel="noopener">https://doi.org/10.63468/pss.373</a></div>
+</article><article class="card" data-date="2026-12-24" data-cat="教學方法" data-rank="13" data-top="0">
+
+<h3>AI 數學家教的對話模式，預測不了之後不用 AI 的表現</h3>
+<div class="meta"><span class="cat">教學方法</span>Frontiers in Psychology｜2026-12-24</div>
+<p>12/24 線上刊出的二次分析：連結 2023 年兩種 GPT-4 家教介面的課堂資料，505 名學生、27 個班、4,265 筆紀錄，看對話序列是否與之後無 AI 輔助的同類題分數有關。結果家教版介面確實改變對話模式，但這些序列對模型解釋力增加極小（R² 只加 0.0006）。作者明說不能推論新一代生成式 AI 對學習有益或有害——價值在提醒「對話看起來很投入，不等於學會了」。</p>
+<div class="use"><b>課堂上可以這樣用</b>數學老師用 AI 家教後，記得留 10 分鐘「不用 AI 的同類題」當檢核，確認學生真的會，而不是只會跟 AI 聊。各科用 AI 練習後都適用這個收尾。注意這是 2023 年舊介面的資料，別拿來否定或肯定現在的工具；它提醒的是評量方式，不是工具好壞。</div>
+<div class="src">來源：<a href="https://doi.org/10.3389/fpsyg.2026.2016954" target="_blank" rel="noopener">https://doi.org/10.3389/fpsyg.2026.2016954</a></div>
+</article>
+</section></div>
+<div class="empty" id="empty">找不到符合的內容，換個關鍵字或分類試試。</div>
+<footer>
+<h2>往期列表</h2>
+<ul>
+<li><a href="2026-12-25.html">2026-12-25（最新一期，本期）</a></li>
+<li><a href="2026-12-24.html">2026-12-24</a></li>
+<li><a href="2026-12-23.html">2026-12-23</a></li>
+<li><a href="2026-12-22.html">2026-12-22</a></li>
+<li><a href="2026-12-21.html">2026-12-21</a></li>
+<li><a href="2026-12-20.html">2026-12-20</a></li>
+<li><a href="2026-12-19.html">2026-12-19</a></li>
+<li><a href="2026-12-18.html">2026-12-18</a></li>
+<li><a href="2026-12-17.html">2026-12-17</a></li>
+<li><a href="2026-12-16.html">2026-12-16</a></li>
+<li><a href="2026-12-15.html">2026-12-15</a></li>
+<li><a href="2026-12-14.html">2026-12-14</a></li>
+<li><a href="2026-12-13.html">2026-12-13</a></li>
+<li><a href="2026-12-12.html">2026-12-12</a></li>
+<li><a href="2026-12-11.html">2026-12-11</a></li>
+<li><a href="2026-12-10.html">2026-12-10（第一期）</a></li>
+<li><a href="../index.html">回首頁（最新一期）</a></li>
+</ul>
+<p class="note">資料來源皆為各平台官方公告或可信報導，摘要為繁體中文編譯，原始連結附於每則下方。聖誕節期間消息偏少：Wordwall、Wayground、Padlet、LoiLoNote、Canva 今日無重大更新，如實標示、不硬湊（逐一查過官方部落格／更新頁；Canva 的 Cora AI 代理是 12/8–12/9 推出、非本期新聞）。Kahoot 只有兩篇年度回顧文，非新功能。NotebookLM／Gemini Notebook、Google Classroom、Nano Banana、Antigravity 近兩天也沒有新的官方發布。每則都標實際日期，不冒充今天的新聞。</p>
+</footer>
+</div>
+<script>
+const ORDER = ["Wordwall", "Kahoot", "Wayground", "Padlet", "LoiLoNote", "Canva", "AI 新功能", "AI 教學應用與 Agent", "教學方法"];
+let activeCat = "全部";
+const chipsEl = document.getElementById("chips");
+["全部","今日重點",...ORDER].forEach(c=>{
+  const b=document.createElement("button"); b.className="chip"+(c==="全部"?" active":""); b.textContent=c;
+  b.onclick=()=>{activeCat=c; document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("active",x===b)); render();};
+  chipsEl.appendChild(b);
+});
+function render(){
+  const q=(document.getElementById("q").value||"").trim().toLowerCase();
+  const sort=document.getElementById("sort").value;
+  const showTop = activeCat==="全部"||activeCat==="今日重點";
+  document.getElementById("top3").style.display = showTop ? "" : "none";
+  let visible = 0;
+  document.querySelectorAll("article.card").forEach(card=>{
+    const inTop = card.dataset.top==="1";
+    const catOk = activeCat==="全部" || (activeCat==="今日重點" ? inTop : card.dataset.cat===activeCat);
+    const qOk = !q || card.textContent.toLowerCase().includes(q);
+    const show = catOk && qOk;
+    card.style.display = show ? "" : "none";
+    if(show) visible++;
+  });
+  document.querySelectorAll("section.catsec").forEach(sec=>{
+    const anyCard = [...sec.querySelectorAll("article.card")].some(c=>c.style.display!=="none");
+    const note = sec.querySelector(".none");
+    const inScope = activeCat==="全部" || activeCat===sec.dataset.cat;
+    let showSec = false;
+    if(inScope){
+      if(anyCard) showSec = true;
+      else if(note && !q) { note.style.display=""; showSec = true; }
+    }
+    if(note && (!showSec || anyCard)) note.style.display = anyCard ? "none" : note.style.display;
+    sec.style.display = showSec ? "" : "none";
+  });
+  document.querySelectorAll("#top3list article.card").forEach(card=>{
+    if(card.style.display==="none") return;
+  });
+  sortCards(document.getElementById("top3list"), sort);
+  document.querySelectorAll("section.catsec").forEach(sec=>sortCards(sec, sort));
+  document.getElementById("empty").style.display = visible ? "none" : "block";
+  document.getElementById("sections").style.display = (activeCat==="今日重點") ? "none" : "";
+}
+function sortCards(container, sort){
+  const cards=[...container.querySelectorAll("article.card")];
+  cards.sort((a,b)=>{
+    const d = a.dataset.date.localeCompare(b.dataset.date);
+    const r = (+a.dataset.rank) - (+b.dataset.rank);
+    return sort==="new" ? (-d || r) : (d || r);
+  });
+  cards.forEach(c=>container.appendChild(c));
+}
+document.getElementById("q").addEventListener("input",render);
+document.getElementById("sort").addEventListener("change",render);
+render();
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</script>
+</body>
+</html>
