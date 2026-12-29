@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>教學科技與 AI 每日彙整｜2026-12-29</title>
+<style>
+  :root { --ink:#1c1a17; --paper:#fffdf6; --accent:#b3261e; --gold:#e8a100; --card:#ffffff; --line:#e5ddd0; --muted:#6b6259; --use-bg:#f4efe4; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif; line-height:1.7; }
+  .wrap { max-width:860px; margin:0 auto; padding:24px 18px 60px; }
+  header.masthead { border-bottom:4px double var(--ink); padding-bottom:14px; margin-bottom:8px; text-align:center; }
+  .masthead .kicker { font-size:13px; letter-spacing:.35em; color:var(--muted); }
+  .masthead h1 { font-size:34px; margin:6px 0 2px; line-height:1.25; }
+  .masthead .date { font-size:15px; color:var(--muted); }
+  .toolbar { display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin:18px 0 6px; }
+  .toolbar input[type="search"] { flex:1 1 220px; padding:9px 12px; font-size:15px; border:1.5px solid var(--line); border-radius:8px; background:#fff; }
+  .toolbar select { padding:9px 10px; font-size:14px; border:1.5px solid var(--line); border-radius:8px; background:#fff; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin:10px 0 4px; }
+  .chip { border:1.5px solid var(--line); background:#fff; border-radius:999px; padding:5px 13px; font-size:14px; cursor:pointer; }
+  .chip.active { background:var(--ink); color:#fff; border-color:var(--ink); }
+  h2.sec { font-size:22px; border-left:6px solid var(--accent); padding-left:10px; margin:30px 0 12px; }
+  h2.sec small { font-size:13px; color:var(--muted); font-weight:normal; margin-left:8px; }
+  .top3 { display:grid; gap:12px; }
+  .card { background:var(--card); border:1.5px solid var(--line); border-radius:12px; padding:18px 20px; margin-bottom:14px; }
+  .card.top { border:2px solid var(--accent); }
+  .card .rank { display:inline-block; background:var(--accent); color:#fff; font-size:12px; border-radius:6px; padding:2px 8px; margin-bottom:6px; }
+  .card h3 { margin:4px 0 8px; font-size:19px; line-height:1.45; }
+  .card .meta { font-size:13px; color:var(--muted); margin-bottom:8px; }
+  .card .meta .cat { display:inline-block; background:#f0e9dc; border-radius:6px; padding:1px 8px; margin-right:6px; }
+  .card p { margin:8px 0; }
+  .use { background:var(--use-bg); border-left:4px solid var(--gold); border-radius:0 8px 8px 0; padding:10px 14px; margin-top:12px; font-size:15px; }
+  .use b { display:block; font-size:14px; margin-bottom:2px; }
+  .src { font-size:14px; margin-top:10px; }
+  .src a { color:#1a5fb4; word-break:break-all; }
+  .none { color:var(--muted); border:1.5px dashed var(--line); border-radius:12px; padding:14px 18px; margin-bottom:14px; background:#fff; }
+  .empty { display:none; text-align:center; color:var(--muted); padding:30px 0; }
+  footer { border-top:3px double var(--ink); margin-top:40px; padding-top:16px; }
+  footer h2 { font-size:18px; margin:0 0 8px; }
+  footer ul { padding-left:20px; }
+  footer li { margin:4px 0; }
+  footer a { color:#1a5fb4; }
+  footer .note { font-size:13px; color:var(--muted); margin-top:12px; }
+  @media (max-width:600px){ .masthead h1{font-size:26px;} .card h3{font-size:17px;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="masthead">
+<div class="kicker">MUSE 每日晨報</div>
+<h1>教學科技與 AI 每日彙整</h1>
+<div class="date">2026 年 12 月 29 日（星期二）｜過去 24 小時為主，重大消息放寬到 48 小時</div>
+</header>
+<div class="toolbar">
+<input type="search" id="q" placeholder="搜尋標題與內文…" aria-label="搜尋">
+<select id="sort" aria-label="排序"><option value="new">日期：新到舊</option><option value="old">日期：舊到新</option></select>
+</div>
+<div class="chips" id="chips"></div>
+<section id="top3">
+<h2 class="sec">今日最值得看的 3 則</h2>
+<div class="top3" id="top3list"><article class="card top" data-date="2026-12-28" data-cat="AI 教學應用與 Agent" data-rank="0" data-top="1">
+<span class="rank">今日重點 1</span>
+<h3>Antigravity 桌面版支援 30 種語言，含繁體中文介面</h3>
+<div class="meta"><span class="cat">AI 教學應用與 Agent</span>Google Antigravity｜2026-12-28</div>
+<p>Antigravity 桌面 App 不再預設英文，會依作業系統語言自動切換，支援 30 種語言含繁體中文、日文、韓文等，也可在 Settings &gt; Appearance &gt; Language 即時切換、免重啟。這是 12/28 的整理報導、作者未親自實測；與昨天收的 Antigravity Apps 遠端部署屬同一波更新，本則只補語言支援這個新點，部署仍限個人帳號 AI Pro／Ultra 與 Remote Agents。</p>
+<div class="use"><b>課堂上可以這樣用</b>帶零基礎老師第一次開 Antigravity 時，先花 5 分鐘確認介面已切繁體中文（沒自動切就到 Settings &gt; Appearance &gt; Language 手動選），降低英文介面門檻，後面講 Agent 操作會順很多。注意這是整理報導未實測，開課前講師先在自己的電腦確認一次語言選項真的出現再寫進講義。</div>
+<div class="src">來源：<a href="https://socalaihub.org/news/google-antigravity-gets-full-stack-app-deployment-and-30-language-support-4gp4qkt5" target="_blank" rel="noopener">https://socalaihub.org/news/google-antigravity-gets-full-stack-app-deployment-and-30-language-support-4gp4qkt5</a></div>
+</article><article class="card top" data-date="2026-12-28" data-cat="AI 教學應用與 Agent" data-rank="1" data-top="1">
+<span class="rank">今日重點 2</span>
+<h3>亞洲大學「一生一 Agent」，教育部擬徵選 100 件教師 AI 創新教學、每件補助 12 萬</h3>
+<div class="meta"><span class="cat">AI 教學應用與 Agent</span>亞洲大學／教育部｜2026-12-28</div>
+<p>亞洲大學 12/23 研討會發布「AI 時代教育行動倡議」，主張「人先思考，AI 協作，人做判斷」，目標是每位學生不論科系都能建置自己的 AI 代理，學會交付任務、設定界線、驗證結果，畢業帶著走（12/28 報導）。教育部政務次長劉國偉同場透露：中小學端將推教師 AI 創新教學實踐計畫，預計徵選 100 件、每件補助 12 萬元；高教端規劃付費型 AI 工具補助與公益算力共享。這些都還是規劃方向，尚未公告申請辦法。</p>
+<div class="use"><b>課堂上可以這樣用</b>中小學老師可先花 30 分鐘把自己現有的 AI 教學案例（教案、學生作品、成效紀錄）整理成一份可投稿的成果檔，等正式徵選公告出來就能快速送件。注意補助金額與件數是研討會上透露的規劃數字，申請資格、時程、核銷方式都還沒公告，不要先承諾學校或家長。</div>
+<div class="src">來源：<a href="https://www.1111opt.com.tw/campus-news/34639842" target="_blank" rel="noopener">https://www.1111opt.com.tw/campus-news/34639842</a></div>
+</article><article class="card top" data-date="2026-12-28" data-cat="AI 教學應用與 Agent" data-rank="2" data-top="1">
+<span class="rank">今日重點 3</span>
+<h3>美國研究：老師用的 AI 工具與學生數學、英文成績進步有關聯</h3>
+<div class="meta"><span class="cat">AI 教學應用與 Agent</span>NBER 工作論文（Campos、Chyn、Lee、Singleton）｜2026-12-28</div>
+<p>研究把美國學區採購「教師用 AI 平台」（生教案、測驗、學習單、分級教材）的紀錄與學校成績連結，發現採用兩年後數學與英文成績平均提升 0.066 個標準差，國中階段最大、達 0.136（12/28 報導，論文 12 月釋出，尚未經期刊同儕審查）。要注意這是關聯性證據，且研究對象是老師用的工具，不等於讓學生無限制用聊天機器人也會進步。</p>
+<div class="use"><b>課堂上可以這樣用</b>國中小各科都適用：優先把 AI 用在備課端生成分級教材與練習題，老師把關內容正確性，一節課的教材約可省下部分出題時間。注意證據支持的是「老師用 AI 備課」，不是「學生直接問 AI 答案」；學校採購 AI 工具時可把這則當參考，但別把關聯講成保證提升成績。</div>
+<div class="src">來源：<a href="https://headlinesxtra.com/2026/12/28/us-study-teacher-facing-ai-tools-improved-school-test-scores-2026/" target="_blank" rel="noopener">https://headlinesxtra.com/2026/12/28/us-study-teacher-facing-ai-tools-improved-school-test-scores-2026/</a></div>
+</article></div>
+</section>
+<div id="sections"><section class="catsec" data-cat="Wordwall">
+<h2 class="sec">Wordwall<small>今日無重大更新</small></h2>
+<div class="none">今日無重大更新。</div>
+</section><section class="catsec" data-cat="Kahoot">
+<h2 class="sec">Kahoot<small>今日無重大更新</small></h2>
+<div class="none">今日無重大更新。</div>
+</section><section class="catsec" data-cat="Wayground">
+<h2 class="sec">Wayground<small>今日無重大更新</small></h2>
+<div class="none">今日無重大更新。</div>
+</section><section class="catsec" data-cat="Padlet">
+<h2 class="sec">Padlet<small>今日無重大更新</small></h2>
+<div class="none">今日無重大更新。</div>
+</section><section class="catsec" data-cat="LoiLoNote">
+<h2 class="sec">LoiLoNote<small>今日無重大更新</small></h2>
+<div class="none">今日無重大更新。</div>
+</section><section class="catsec" data-cat="Canva">
+<h2 class="sec">Canva<small>今日無重大更新</small></h2>
+<div class="none">今日無重大更新。</div>
+</section><section class="catsec" data-cat="AI 新功能">
+<h2 class="sec">AI 新功能</h2>
+<div class="none">今日無重大更新。</div>
+</section><section class="catsec" data-cat="AI 教學應用與 Agent">
+<h2 class="sec">AI 教學應用與 Agent</h2>
+<article class="card" data-date="2026-12-28" data-cat="AI 教學應用與 Agent" data-rank="0" data-top="1">
+
+<h3>Antigravity 桌面版支援 30 種語言，含繁體中文介面</h3>
+<div class="meta"><span class="cat">AI 教學應用與 Agent</span>Google Antigravity｜2026-12-28</div>
+<p>Antigravity 桌面 App 不再預設英文，會依作業系統語言自動切換，支援 30 種語言含繁體中文、日文、韓文等，也可在 Settings &gt; Appearance &gt; Language 即時切換、免重啟。這是 12/28 的整理報導、作者未親自實測；與昨天收的 Antigravity Apps 遠端部署屬同一波更新，本則只補語言支援這個新點，部署仍限個人帳號 AI Pro／Ultra 與 Remote Agents。</p>
+<div class="use"><b>課堂上可以這樣用</b>帶零基礎老師第一次開 Antigravity 時，先花 5 分鐘確認介面已切繁體中文（沒自動切就到 Settings &gt; Appearance &gt; Language 手動選），降低英文介面門檻，後面講 Agent 操作會順很多。注意這是整理報導未實測，開課前講師先在自己的電腦確認一次語言選項真的出現再寫進講義。</div>
+<div class="src">來源：<a href="https://socalaihub.org/news/google-antigravity-gets-full-stack-app-deployment-and-30-language-support-4gp4qkt5" target="_blank" rel="noopener">https://socalaihub.org/news/google-antigravity-gets-full-stack-app-deployment-and-30-language-support-4gp4qkt5</a></div>
+</article><article class="card" data-date="2026-12-28" data-cat="AI 教學應用與 Agent" data-rank="1" data-top="1">
+
+<h3>亞洲大學「一生一 Agent」，教育部擬徵選 100 件教師 AI 創新教學、每件補助 12 萬</h3>
+<div class="meta"><span class="cat">AI 教學應用與 Agent</span>亞洲大學／教育部｜2026-12-28</div>
+<p>亞洲大學 12/23 研討會發布「AI 時代教育行動倡議」，主張「人先思考，AI 協作，人做判斷」，目標是每位學生不論科系都能建置自己的 AI 代理，學會交付任務、設定界線、驗證結果，畢業帶著走（12/28 報導）。教育部政務次長劉國偉同場透露：中小學端將推教師 AI 創新教學實踐計畫，預計徵選 100 件、每件補助 12 萬元；高教端規劃付費型 AI 工具補助與公益算力共享。這些都還是規劃方向，尚未公告申請辦法。</p>
+<div class="use"><b>課堂上可以這樣用</b>中小學老師可先花 30 分鐘把自己現有的 AI 教學案例（教案、學生作品、成效紀錄）整理成一份可投稿的成果檔，等正式徵選公告出來就能快速送件。注意補助金額與件數是研討會上透露的規劃數字，申請資格、時程、核銷方式都還沒公告，不要先承諾學校或家長。</div>
+<div class="src">來源：<a href="https://www.1111opt.com.tw/campus-news/34639842" target="_blank" rel="noopener">https://www.1111opt.com.tw/campus-news/34639842</a></div>
+</article><article class="card" data-date="2026-12-28" data-cat="AI 教學應用與 Agent" data-rank="2" data-top="1">
+
+<h3>美國研究：老師用的 AI 工具與學生數學、英文成績進步有關聯</h3>
+<div class="meta"><span class="cat">AI 教學應用與 Agent</span>NBER 工作論文（Campos、Chyn、Lee、Singleton）｜2026-12-28</div>
+<p>研究把美國學區採購「教師用 AI 平台」（生教案、測驗、學習單、分級教材）的紀錄與學校成績連結，發現採用兩年後數學與英文成績平均提升 0.066 個標準差，國中階段最大、達 0.136（12/28 報導，論文 12 月釋出，尚未經期刊同儕審查）。要注意這是關聯性證據，且研究對象是老師用的工具，不等於讓學生無限制用聊天機器人也會進步。</p>
+<div class="use"><b>課堂上可以這樣用</b>國中小各科都適用：優先把 AI 用在備課端生成分級教材與練習題，老師把關內容正確性，一節課的教材約可省下部分出題時間。注意證據支持的是「老師用 AI 備課」，不是「學生直接問 AI 答案」；學校採購 AI 工具時可把這則當參考，但別把關聯講成保證提升成績。</div>
+<div class="src">來源：<a href="https://headlinesxtra.com/2026/12/28/us-study-teacher-facing-ai-tools-improved-school-test-scores-2026/" target="_blank" rel="noopener">https://headlinesxtra.com/2026/12/28/us-study-teacher-facing-ai-tools-improved-school-test-scores-2026/</a></div>
+</article><article class="card" data-date="2026-12-28" data-cat="AI 教學應用與 Agent" data-rank="3" data-top="0">
+
+<h3>臺師大 2026 版 AI 教學指引：AI 代理能代讀拿學位，評量要看過程</h3>
+<div class="meta"><span class="cat">AI 教學應用與 Agent</span>國立臺灣師範大學｜2026-12-28</div>
+<p>美國工程師自製 AI 代理完成 22 門線上課作業、視訊口試照念 AI 即時答案，拿到副學士學位後自承作弊；臺師大以此對照自家 2026 年版《人工智慧應用教學指引》（12/28 發布）。指引要求課綱明定 AI 使用範圍與揭露方式（全面鼓勵／有限度開放／不開放由教師選），作業先請 AI 試做、太容易就改過程導向或口頭／實作評量，且不得只憑 AI 偵測工具認定違規。</p>
+<div class="use"><b>課堂上可以這樣用</b>中小學作業可借這個原則：收草稿歷程＋課堂口頭說明一句「你改了哪裡、為什麼」，每位學生約 1 分鐘，比只收成品更能確認學習。注意不要只靠 AI 偵測工具抓作弊（指引明說不行），先把「這份作業 AI 可以用到哪一步」寫清楚給學生和家長看。</div>
+<div class="src">來源：<a href="https://pr.ntnu.edu.tw/news/index.php?mode=data&amp;id=25282" target="_blank" rel="noopener">https://pr.ntnu.edu.tw/news/index.php?mode=data&amp;id=25282</a></div>
+</article><article class="card" data-date="2026-12-28" data-cat="AI 教學應用與 Agent" data-rank="4" data-top="0">
+
+<h3>Codex Cloud 新增 iPhone／iPad App 即時預覽，免 Mac 也能先試玩</h3>
+<div class="meta"><span class="cat">AI 教學應用與 Agent</span>OpenAI Codex（9to5Mac 報導）｜2026-12-28</div>
+<p>Codex Cloud 新增 iPhone／iPad App 即時預覽：在 ChatGPT 裡描述想要的 iOS App，對話旁就出現可實際點按的預覽，改完馬上再試，不需 Xcode 設定（OpenAI Developers 12/28 公告）。限制要講清楚：預覽跑在瀏覽器、只支援部分 SwiftUI，點連結不會把 App 裝進手機；正式建置、簽章、安裝仍需 Mac + Xcode。僅限 ChatGPT Plus、Pro、Business 且有 Codex Cloud 權限者，免費版沒有。</p>
+<div class="use"><b>課堂上可以這樣用</b>高中資訊科技或程式社團可讓學生用一句話做小遊戲／小工具原型、即時試玩改版，一節課完成 2–3 輪迭代，重點放在「描述需求→看結果→修改」而非上架。注意需要付費方案，學校帳號或學生免費帳號用不到，課前先確認誰的帳號能開。</div>
+<div class="src">來源：<a href="https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/" target="_blank" rel="noopener">https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/</a></div>
+</article><article class="card" data-date="2026-12-28" data-cat="AI 教學應用與 Agent" data-rank="5" data-top="0">
+
+<h3>印度 Tripura 州引進 Google AI Educator Series，免費培訓教師</h3>
+<div class="meta"><span class="cat">AI 教學應用與 Agent</span>Google／印度 Tripura 邦政府｜2026-12-28</div>
+<p>印度 Tripura 邦與 Google 簽署意向書，將 Google AI Educator Series 帶進學校：教師免費自學 Gemini for Education 與 NotebookLM 的備課、教材、評量應用，完成模組可拿數位徽章與 Google 認證，課程由 ISTE+ASCD 協作開發。先在部分學校試辦、90 天後檢討再擴大。這是印度地方政府的導入案，台灣教師無法直接參加，但顯示 Google 把教師培訓模組化推廣的模式。</p>
+<div class="use"><b>課堂上可以這樣用</b>當國際對照看就好，約 10 分鐘：國外用「免費模組＋徽章＋試辦 90 天檢討」推動教師增能，台灣學校規劃校內 AI 研習時可借這個結構（先小規模試辦、收集回饋再擴大）。注意台灣老師不能直接報名這個計畫，別寫進校內研習計畫當資源。</div>
+<div class="src">來源：<a href="https://newsable.asianetnews.com/india/tripura-partners-with-iit-madras-and-google-to-transform-education-articleshow-848gcss" target="_blank" rel="noopener">https://newsable.asianetnews.com/india/tripura-partners-with-iit-madras-and-google-to-transform-education-articleshow-848gcss</a></div>
+</article><article class="card" data-date="2026-12-28" data-cat="AI 教學應用與 Agent" data-rank="6" data-top="0">
+
+<h3>AWS 把 OpenAI 的 Codex Agent 迴圈做成託管服務（預覽）</h3>
+<div class="meta"><span class="cat">AI 教學應用與 Agent</span>Amazon Web Services｜2026-12-28</div>
+<p>Amazon Bedrock Managed Agents for OpenAI 進入預覽：在 AWS 上跑 OpenAI Codex 的 agent harness，推論與工作階段狀態留在 Bedrock、工具執行留在使用者自己的電腦，用 AWS IAM 權限登入而非 OpenAI 金鑰，預覽期不另收服務費（模型推論與 AWS 資源照常計費），僅開放 4 個區域（不含台灣）。AWS 特別提醒 agent 讀到的文件可能藏提示注入，對外動作要保留人工確認。</p>
+<div class="use"><b>課堂上可以這樣用</b>這是給開發者的基礎設施，中小學老師知道趨勢即可，約 5 分鐘掃過：agent 正從聊天視窗變成可託管、可稽核的後台服務，學校未來採購 AI 服務時「權限怎麼管、動作誰確認」會變成基本問題。課堂上不用教，資訊組長或行政規劃時再深入。</div>
+<div class="src">來源：<a href="https://www.pymnts.com/news/artificial-intelligence/2026/aws-and-openai-launch-managed-agents-service/" target="_blank" rel="noopener">https://www.pymnts.com/news/artificial-intelligence/2026/aws-and-openai-launch-managed-agents-service/</a></div>
+</article>
+</section><section class="catsec" data-cat="教學方法">
+<h2 class="sec">教學方法</h2>
+<article class="card" data-date="2026-12-28" data-cat="教學方法" data-rank="7" data-top="0">
+
+<h3>虎林國中國文課：AI 只做寫作檢核，不代寫</h3>
+<div class="meta"><span class="cat">教學方法</span>新竹市教育新聞網／虎林國中李道涵老師｜2026-12-28</div>
+<p>虎林國中七年級國文課以「觀察、想像、突發事件」三階段帶學生讀〈兒時記趣〉完成短文，再生成明信片、組內分享與組間互評（12/28 發布，課堂實施於 12/22）。「AI 沈復小助教」只檢核字數、比喻、轉折詞、個人感受，以及與範例的相似度，超過 80% 就提醒改寫。這是單一班級的教學實例分享，沒有前後測或對照組，不能據此宣稱寫作能力已提升。</p>
+<div class="use"><b>課堂上可以這樣用</b>國中國文或國小高年級寫作課可直接借：AI 只檢查「有沒有寫到指定要素」（字數、修辭、轉折），內容由學生自己寫，一節課完成短文＋互評。注意相似度門檻是提醒改寫、不是抓作弊定罪，規準要先講清楚再讓學生用。</div>
+<div class="src">來源：<a href="https://schnews.hc.edu.tw/News/Details/222729" target="_blank" rel="noopener">https://schnews.hc.edu.tw/News/Details/222729</a></div>
+</article><article class="card" data-date="2026-12-28" data-cat="教學方法" data-rank="8" data-top="0">
+
+<h3>「芳香英雄」幼老共學教案：故事串聯多感官探索</h3>
+<div class="meta"><span class="cat">教學方法</span>ETtoday 新聞雲／嘉南藥理大學團隊｜2026-12-28</div>
+<p>嘉南藥理大學高齡福祉與嬰幼兒保育跨系 5 名學生，以「芳香英雄」幼老共學教案奪全國冠軍：用天然香草的嗅覺、觸覺體驗，結合長者的生活智慧與孫悟空故事，最後以「芳香市集」共同展示成果。報導屬競賽得獎與教案介紹，尚未提供幼兒或長者學習成效的實證資料，教案也還在規劃導入示範基地。</p>
+<div class="use"><b>課堂上可以這樣用</b>幼兒園或國小低年級生活課可邀請長者分享植物、飲食或生活器物經驗，孩子用感官觀察後共同創作與發表，一次約 40 分鐘。注意香草植物先確認過敏與食用安全，長者參與的時間與體力也要先協調好。</div>
+<div class="src">來源：<a href="https://www.ettoday.net/news/20261228/3296096.htm" target="_blank" rel="noopener">https://www.ettoday.net/news/20261228/3296096.htm</a></div>
+</article><article class="card" data-date="2026-12-28" data-cat="教學方法" data-rank="9" data-top="0">
+
+<h3>ChatGPT 輔助翻轉閱讀：小樣本顯示較高閱讀理解分數</h3>
+<div class="meta"><span class="cat">教學方法</span>International Journal of Information and Education Technology｜2026-12-28</div>
+<p>研究對象為約旦伊爾比德一所私立學校 36 名九年級女生，實驗組與對照組各 18 人；實驗組接受 9 週 ChatGPT 輔助翻轉教學，後測閱讀理解分數較高，字面理解與掃讀、略讀等文字處理技巧差異較明顯。限制是樣本小、只有女生、採既有班級分組，且測驗由研究者自編，結果不能直接推論到台灣所有國中生。</p>
+<div class="use"><b>課堂上可以這樣用</b>國中英語閱讀課可先讓學生在家用 AI 找關鍵句與生字線索（約 15 分鐘），回教室由老師帶推論題與批判理解，避免只練表面擷取。注意研究效果主要在字面理解，深層推論仍要靠課堂教學，不要把閱讀課全外包給 AI。</div>
+<div class="src">來源：<a href="https://www.ijiet.org/show-248-3480-1.html" target="_blank" rel="noopener">https://www.ijiet.org/show-248-3480-1.html</a></div>
+</article><article class="card" data-date="2026-12-28" data-cat="教學方法" data-rank="10" data-top="0">
+
+<h3>化學平衡課用 ChatGPT 畫微觀圖：有助呈現可逆性，動態概念仍困難</h3>
+<div class="meta"><span class="cat">教學方法</span>Journal of Chemical Education｜2026-12-28</div>
+<p>46 名 11 年級學生依教師設計的活動指引，兩人一組與 ChatGPT 互動並修改化學平衡的微觀圖；其中 40 人後續參與平衡常數 Kc 表達式活動。修改後圖像較常呈現反應物與產物共存及可逆性，但配對分析只有「可逆性」達統計顯著，動態平衡與 Kc 形式化仍是難點。研究屬探索性設計，沒有宣稱整體化學成績提升。</p>
+<div class="use"><b>課堂上可以這樣用</b>高中化學或國中理化可要求學生先自己畫粒子圖（10 分鐘），再用 AI 提出質疑並修圖，最後由老師專門講解 AI 沒處理好的動態概念。注意 AI 生成的微觀圖常有科學錯誤，修圖過程要學生逐項說明改了什麼、依據是什麼。</div>
+<div class="src">來源：<a href="https://pubs.acs.org/jceda8/article-abstract/doi/10.1021/acs.jchemed.6c00663/5501768/Representational-Mediation-in-an-Introductory?redirectedFrom=fulltext" target="_blank" rel="noopener">https://pubs.acs.org/jceda8/article-abstract/doi/10.1021/acs.jchemed.6c00663/5501768/Representational-Mediation-in-an-Introductory?redirectedFrom=fulltext</a></div>
+</article><article class="card" data-date="2026-12-28" data-cat="教學方法" data-rank="11" data-top="0">
+
+<h3>AI 與語言自我調節學習系統性回顧：證據偏向有幫助，但強度低</h3>
+<div class="meta"><span class="cat">教學方法</span>MDPI 期刊（土耳其 Çanakkale Onsekiz Mart University）｜2026-12-28</div>
+<p>系統性回顧納入 54 篇 2022–2025 年實證研究，AI 較一致地支持語言學習的監控、回饋採用、策略使用與反思修改；16 項與非 AI 教學的比較中，14 項在自我調節相關結果上偏向 AI。但證據強度被評為低，且 45/54 來自高等教育、50/54 是英語學習、27/54 來自中國，中小學證據很少，也缺長期保留與遷移資料。</p>
+<div class="use"><b>課堂上可以這樣用</b>國中小英語課使用 AI 時，先讓學生寫目標與自評（5 分鐘），再看 AI 回饋並決定採不採用，避免把目標、檢查與修改全交給工具。注意這份回顧的中小學證據很少，做法可借、成效別講太滿。</div>
+<div class="src">來源：<a href="https://www.mdpi.com/2079-3200/15/1/1" target="_blank" rel="noopener">https://www.mdpi.com/2079-3200/15/1/1</a></div>
+</article><article class="card" data-date="2026-12-28" data-cat="教學方法" data-rank="12" data-top="0">
+
+<h3>教學領導與學生學習：教師自我效能是關鍵中介</h3>
+<div class="meta"><span class="cat">教學方法</span>Journal of Educational Administration｜2026-12-28</div>
+<p>研究整合 103 篇研究、104,621 名參與者的相關效果量，模型顯示校長教學領導與學生學習成果的關係，主要透過教師自我效能傳遞；教師信任則與自我效能有關。作者明確指出，納入研究以橫斷面與彙總相關資料為主，不能作因果推論，也不能分析個別教師或學生的變化。</p>
+<div class="use"><b>課堂上可以這樣用</b>學校推動新教學法（例如 AI 融入教學）時，除了辦研習，也要安排觀課、試教與具體回饋，每月一次 30 分鐘社群共備，讓老師真的累積「我做得到」的經驗。注意這是相關性統合分析，不能推論「校長做什麼就保證成績提升」。</div>
+<div class="src">來源：<a href="https://doi.org/10.1108/jea-05-2026-0247" target="_blank" rel="noopener">https://doi.org/10.1108/jea-05-2026-0247</a></div>
+</article><article class="card" data-date="2026-12-28" data-cat="教學方法" data-rank="13" data-top="0">
+
+<h3>UNESCO 推動媒體素養與和平教育融入吉爾吉斯教科書</h3>
+<div class="meta"><span class="cat">教學方法</span>UNESCO｜2026-12-28</div>
+<p>UNESCO 支援將媒體與資訊素養、和平建構融入吉爾吉斯學校教科書（12/28 發布，培訓活動於 11/25–27 舉行）：45 多名教科書作者、方法專家與教師培訓人員分析現有教材，設計素養導向作業與示範章節，涵蓋資訊、語言、文學、自然科學與地理等領域。後續兩年將由五所大學實驗室支援教科書作者與師培人員；目前是課程與教材建置進度，尚無學生學習成效資料。</p>
+<div class="use"><b>課堂上可以這樣用</b>國中小各科教材都可加入一題「資訊來源可信嗎、不同立場怎麼說」，約 10 分鐘，把媒體素養放進學科任務，而非只在資訊課教。注意這是他國教材建置進度分享，借的是做法不是成效證據。</div>
+<div class="src">來源：<a href="https://www.unesco.org/en/articles/unesco-supports-integration-mil-and-peacebuilding-school-textbooks-kyrgyzstan" target="_blank" rel="noopener">https://www.unesco.org/en/articles/unesco-supports-integration-mil-and-peacebuilding-school-textbooks-kyrgyzstan</a></div>
+</article>
+</section></div>
+<div class="empty" id="empty">找不到符合的內容，換個關鍵字或分類試試。</div>
+<footer>
+<h2>往期列表</h2>
+<ul>
+<li><a href="archive/2026-12-29.html">2026-12-29（最新一期）</a></li>
+<li><a href="archive/2026-12-28.html">2026-12-28</a></li>
+<li><a href="archive/2026-12-27.html">2026-12-27</a></li>
+<li><a href="archive/2026-12-26.html">2026-12-26</a></li>
+<li><a href="archive/2026-12-25.html">2026-12-25</a></li>
+<li><a href="archive/2026-12-24.html">2026-12-24</a></li>
+<li><a href="archive/2026-12-23.html">2026-12-23</a></li>
+<li><a href="archive/2026-12-22.html">2026-12-22</a></li>
+<li><a href="archive/2026-12-21.html">2026-12-21</a></li>
+<li><a href="archive/2026-12-20.html">2026-12-20</a></li>
+<li><a href="archive/2026-12-19.html">2026-12-19</a></li>
+<li><a href="archive/2026-12-18.html">2026-12-18</a></li>
+<li><a href="archive/2026-12-17.html">2026-12-17</a></li>
+<li><a href="archive/2026-12-16.html">2026-12-16</a></li>
+<li><a href="archive/2026-12-15.html">2026-12-15</a></li>
+<li><a href="archive/2026-12-14.html">2026-12-14</a></li>
+<li><a href="archive/2026-12-13.html">2026-12-13</a></li>
+<li><a href="archive/2026-12-12.html">2026-12-12</a></li>
+<li><a href="archive/2026-12-11.html">2026-12-11</a></li>
+<li><a href="archive/2026-12-10.html">2026-12-10（第一期）</a></li>
+</ul>
+<p class="note">資料來源皆為各平台官方公告或可信報導，摘要為繁體中文編譯，原始連結附於每則下方。Wordwall、Kahoot、Wayground、Padlet、LoiLoNote、Canva 今日無重大更新，如實標示、不硬湊（Canva 12/28 有媒體重報 AI 控制設定，經查為 11 月已宣布功能，未收為今日新消息）。每則都標實際日期；整理型或未實測的消息（Antigravity 繁中介面、Gemini Skills 轉換時程）已在摘要註明，研究類則數的樣本與限制也一併寫出。另提醒：Padlet 舊網域 padlet.org 資料將於 2026-12-31 永久刪除（先前已知期限，非今日新消息），仍在舊網域的班級看板請在年底前備份。</p>
+</footer>
+</div>
+<script>
+const ORDER = ["Wordwall", "Kahoot", "Wayground", "Padlet", "LoiLoNote", "Canva", "AI 新功能", "AI 教學應用與 Agent", "教學方法"];
+let activeCat = "全部";
+const chipsEl = document.getElementById("chips");
+["全部","今日重點",...ORDER].forEach(c=>{
+  const b=document.createElement("button"); b.className="chip"+(c==="全部"?" active":""); b.textContent=c;
+  b.onclick=()=>{activeCat=c; document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("active",x===b)); render();};
+  chipsEl.appendChild(b);
+});
+function render(){
+  const q=(document.getElementById("q").value||"").trim().toLowerCase();
+  const sort=document.getElementById("sort").value;
+  const showTop = activeCat==="全部"||activeCat==="今日重點";
+  document.getElementById("top3").style.display = showTop ? "" : "none";
+  let visible = 0;
+  document.querySelectorAll("article.card").forEach(card=>{
+    const inTop = card.dataset.top==="1";
+    const catOk = activeCat==="全部" || (activeCat==="今日重點" ? inTop : card.dataset.cat===activeCat);
+    const qOk = !q || card.textContent.toLowerCase().includes(q);
+    const show = catOk && qOk;
+    card.style.display = show ? "" : "none";
+    if(show) visible++;
+  });
+  document.querySelectorAll("section.catsec").forEach(sec=>{
+    const anyCard = [...sec.querySelectorAll("article.card")].some(c=>c.style.display!=="none");
+    const note = sec.querySelector(".none");
+    const inScope = activeCat==="全部" || activeCat===sec.dataset.cat;
+    let showSec = false;
+    if(inScope){
+      if(anyCard) showSec = true;
+      else if(note && !q) { note.style.display=""; showSec = true; }
+    }
+    if(note && (!showSec || anyCard)) note.style.display = anyCard ? "none" : note.style.display;
+    sec.style.display = showSec ? "" : "none";
+  });
+  document.querySelectorAll("#top3list article.card").forEach(card=>{
+    if(card.style.display==="none") return;
+  });
+  sortCards(document.getElementById("top3list"), sort);
+  document.querySelectorAll("section.catsec").forEach(sec=>sortCards(sec, sort));
+  document.getElementById("empty").style.display = visible ? "none" : "block";
+  document.getElementById("sections").style.display = (activeCat==="今日重點") ? "none" : "";
+}
+function sortCards(container, sort){
+  const cards=[...container.querySelectorAll("article.card")];
+  cards.sort((a,b)=>{
+    const d = a.dataset.date.localeCompare(b.dataset.date);
+    const r = (+a.dataset.rank) - (+b.dataset.rank);
+    return sort==="new" ? (-d || r) : (d || r);
+  });
+  cards.forEach(c=>container.appendChild(c));
+}
+document.getElementById("q").addEventListener("input",render);
+document.getElementById("sort").addEventListener("change",render);
+render();
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</script>
+</body>
+</html>
